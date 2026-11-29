@@ -41,12 +41,14 @@ async function statusOf(url) {
 export async function assertChosenThumbnails(videos) {
   const problems = [];
   const portrait = videos.filter((video) => isPortraitSlug(video.collection_slug));
+  const rows = [];
   const queue = [...portrait];
   async function next() {
     const video = queue.shift();
     if (!video) return;
     const file = chosenThumbnailFile(video);
     const chosenUrl = thumbnailUrlFor(video.youtube_id, file);
+    const row = { video, oar: null };
     try {
       const chosen = await statusOf(chosenUrl);
       if (chosen !== 200) {
@@ -58,18 +60,37 @@ export async function assertChosenThumbnails(videos) {
     if (video.thumbnail && video.thumbnail !== 'oardefault.jpg') {
       const oarUrl = thumbnailUrlFor(video.youtube_id, 'oardefault.jpg');
       try {
-        const oar = await statusOf(oarUrl);
-        if (oar === 200) {
-          problems.push(
-            `${video.youtube_id} sets thumbnail ${video.thumbnail}, but oardefault.jpg returns 200`,
-          );
-        }
+        row.oar = await statusOf(oarUrl);
       } catch (error) {
         problems.push(`${video.youtube_id} ${oarUrl} request failed: ${error.message}`);
       }
     }
+    rows.push(row);
     await next();
   }
   await Promise.all(Array.from({ length: 6 }, () => next()));
+  const byLesson = new Map();
+  for (const row of rows) {
+    const key = `${row.video.collection_slug}\n${row.video.id}`;
+    const group = byLesson.get(key) ?? [];
+    group.push(row);
+    byLesson.set(key, group);
+  }
+  for (const row of rows) {
+    if (!row.video.thumbnail || row.video.thumbnail === 'oardefault.jpg' || row.oar !== 200) continue;
+    const key = `${row.video.collection_slug}\n${row.video.id}`;
+    const shared = (byLesson.get(key) ?? []).some(
+      (other) =>
+        other.video.youtube_id !== row.video.youtube_id &&
+        other.video.thumbnail === row.video.thumbnail &&
+        other.oar != null &&
+        other.oar !== 200,
+    );
+    if (!shared) {
+      problems.push(
+        `${row.video.youtube_id} sets thumbnail ${row.video.thumbnail}, but oardefault.jpg returns 200`,
+      );
+    }
+  }
   return problems;
 }

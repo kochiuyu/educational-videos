@@ -294,8 +294,8 @@ const financeLessonIds = new Set(
 if (accountingLessonIds.size !== 6 || financeLessonIds.size !== 10) {
   fail('Micro Cases must stay at six Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 138 || summary.versions !== 432) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 138 and 432.`);
+if (summary.lessons !== 139 || summary.versions !== 435) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 139 and 435.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -311,8 +311,8 @@ for (const [slug, lessons, versions] of [
     fail(`${slug} must stay ${lessons} lessons and ${versions} recordings.`);
   }
 }
-if (summary.byCollection['tea-shorts']?.lessons !== 4 || summary.byCollection['tea-shorts']?.versions !== 12) {
-  fail('Tea Shorts must be four lessons and twelve recordings.');
+if (summary.byCollection['tea-shorts']?.lessons !== 5 || summary.byCollection['tea-shorts']?.versions !== 15) {
+  fail('Tea Shorts must be five lessons and fifteen recordings.');
 }
 const statLanguageIds = new Set(['en+zh', 'zh+en', 'hk+en', 'zh']);
 const teaExpected = [
@@ -419,22 +419,49 @@ const tea04Expected = [
     sha256: '4f2877cda146c449812bbdee558197b4c1bd00fa59757a1edfb3bbbab9d23855',
   },
 ];
+const tea05Expected = [
+  {
+    language: 'tea-en',
+    label: 'English',
+    youtube_id: 'bbhWvGYwE8E',
+    title: 'Orange Pekoe is a size word',
+    source: 'https://kochiuyu.github.io/tea-companion/tea-labels.html#grades',
+    sha256: '199e86814025447cd9b9c51f39e53cbdd56761c406d4e7784c09fb620d778cde',
+  },
+  {
+    language: 'tea-cmn',
+    label: '普通话',
+    youtube_id: '24BkM_rgxcU',
+    title: '橙白毫是大小等级词',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#grades',
+    sha256: '65279321275be710d4e5e446323f9ca72edffb9a4f884ecc058729cc0bdc843d',
+  },
+  {
+    language: 'tea-yue',
+    label: '粵語',
+    youtube_id: 'CWaDeud1LPI',
+    title: '橙白毫是大小等級詞',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#grades',
+    sha256: '682f10b4e7993015c7cf49bb237031b71bb17c44005c88ef2bf0e9c5cf3f3371',
+  },
+];
 const tea = catalog.videos.filter((item) => item.collection_slug === 'tea-shorts');
 const teaIds = new Set(tea.map((item) => item.id));
 if (
-  tea.length !== 12 ||
-  teaIds.size !== 4 ||
+  tea.length !== 15 ||
+  teaIds.size !== 5 ||
   !teaIds.has('TEA-T01') ||
   !teaIds.has('TEA-T02') ||
   !teaIds.has('TEA-T03') ||
-  !teaIds.has('TEA-T04')
+  !teaIds.has('TEA-T04') ||
+  !teaIds.has('TEA-T05')
 ) {
-  fail('Tea Shorts must be T01, T02, T03, and T04, each with three recordings.');
+  fail('Tea Shorts must be T01 through T05, each with three recordings.');
 }
-for (const topic of ['T05', 'T06', 'T07']) {
+for (const topic of ['T06', 'T07']) {
   if (tea.some((item) => item.topic === topic)) fail(`${topic} is not part of this catalog.`);
 }
-for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
+for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
   if (catalog.videos.some((item) => item.youtube_id === id)) fail(`${id} is not part of this catalog.`);
 }
 for (const expected of teaExpected) {
@@ -547,10 +574,38 @@ for (const expected of tea04Expected) {
     fail(`${expected.youtube_id} must use hq720.jpg because oardefault.jpg is not on i.ytimg.`);
   }
 }
+for (const expected of tea05Expected) {
+  const item = tea.find((video) => video.youtube_id === expected.youtube_id);
+  if (!item) {
+    fail(`Tea Shorts is missing ${expected.youtube_id}.`);
+    continue;
+  }
+  if (item.id !== 'TEA-T05' || item.topic !== 'T05' || item.module != null) {
+    fail(`${expected.youtube_id} is not T05.`);
+  }
+  if (item.language !== expected.language || item.language_label !== expected.label) {
+    fail(`${expected.youtube_id} language does not match its recording.`);
+  }
+  if (statLanguageIds.has(item.language)) fail(`${expected.youtube_id} uses a STAT language track.`);
+  if (item.title !== expected.title) fail(`${expected.youtube_id} title is not the public title.`);
+  if (item.duration != null) fail(`${expected.youtube_id} duration must stay null.`);
+  if (item.youtube_url !== `https://www.youtube.com/watch?v=${expected.youtube_id}`) {
+    fail(`${expected.youtube_id} watch URL is not the canonical watch URL.`);
+  }
+  if (!item.description?.includes(expected.source)) fail(`${expected.youtube_id} description dropped its source page.`);
+  if (item.description?.endsWith('\n')) fail(`${expected.youtube_id} description must not have a trailing newline.`);
+  if (crypto.createHash('sha256').update(item.description ?? '').digest('hex') !== expected.sha256) {
+    fail(`${expected.youtube_id} description is not the public player text.`);
+  }
+  if (lessonKey(item) !== 'tea-shorts\nTEA-T05') fail(`${expected.youtube_id} is not grouped as Tea Shorts T05.`);
+  if (item.thumbnail !== 'hq720.jpg') {
+    fail(`${expected.youtube_id} must use hq720.jpg so the lesson covers match.`);
+  }
+}
 const thumbnailOverrides = catalog.videos.filter((item) => item.thumbnail != null);
-const overrideIds = new Set([...tea02Expected, ...tea03Expected, ...tea04Expected].map((item) => item.youtube_id));
-if (thumbnailOverrides.length !== 9 || thumbnailOverrides.some((item) => !overrideIds.has(item.youtube_id))) {
-  fail('Only the T02, T03, and T04 recordings may set a thumbnail override.');
+const overrideIds = new Set([...tea02Expected, ...tea03Expected, ...tea04Expected, ...tea05Expected].map((item) => item.youtube_id));
+if (thumbnailOverrides.length !== 12 || thumbnailOverrides.some((item) => !overrideIds.has(item.youtube_id))) {
+  fail('Only the T02, T03, T04, and T05 recordings may set a thumbnail override.');
 }
 for (const expected of accExpected) {
   const item = acc.find((video) => video.youtube_id === expected.youtube_id);
