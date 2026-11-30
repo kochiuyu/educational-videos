@@ -321,6 +321,9 @@ for (const video of catalog.videos) {
       '836txUdAYk0': 'https://kochiuyu.github.io/micro-cases/machine-cost.html',
       x0Plb73Qps0: 'https://kochiuyu.github.io/micro-cases/zh-cn/machine-cost.html',
       REG4dYnymhY: 'https://kochiuyu.github.io/micro-cases/zh-hk/machine-cost.html',
+      jPho32GIRtU: 'https://kochiuyu.github.io/micro-cases/machine-hours.html',
+      agT5O7_fLvk: 'https://kochiuyu.github.io/micro-cases/zh-cn/machine-hours.html',
+      BihWYLiPDtc: 'https://kochiuyu.github.io/micro-cases/zh-hk/machine-hours.html',
       'GA8-62W4ptQ': 'https://kochiuyu.github.io/micro-cases/match.html',
       'r8poa-aQMtc': 'https://kochiuyu.github.io/micro-cases/zh-cn/match.html',
       xqgkTiDSTv4: 'https://kochiuyu.github.io/micro-cases/zh-hk/match.html',
@@ -549,15 +552,15 @@ function assertLanguageFilter(rel, html) {
 
 const accountingHtml = byRel.get('micro-cases/accounting/index.html') ?? '';
 const accountingRows = [...accountingHtml.matchAll(/<li\b[^>]*\bdata-lang-group="[^"]*"[^>]*>/g)];
-if (accountingRows.length !== 21) {
-  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 21`);
+if (accountingRows.length !== 24) {
+  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 24`);
 }
 for (const row of accountingRows) {
   if (/\shidden(?:="[^"]*")?(?=[\s>])/.test(row[0])) {
     fail('Accounting page hides a recording before JavaScript runs');
   }
 }
-for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY']) {
+for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc']) {
   if (!accountingHtml.includes(`data-preview="${id}"`)) {
     fail(`Accounting static HTML is missing ${id}`);
   }

@@ -282,8 +282,8 @@ const accExpected = [
 ];
 const acc = catalog.videos.filter((item) => item.id === 'ACC-01');
 if (acc.length !== 3) fail('ACC-01 must stay one lesson with three recordings.');
-if (summary.byCollection['micro-cases']?.lessons !== 17 || summary.byCollection['micro-cases']?.versions !== 51) {
-  fail('Micro Cases must be seventeen lessons and fifty-one recordings.');
+if (summary.byCollection['micro-cases']?.lessons !== 18 || summary.byCollection['micro-cases']?.versions !== 54) {
+  fail('Micro Cases must be eighteen lessons and fifty-four recordings.');
 }
 const accountingLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Accounting').map((item) => item.id),
@@ -291,11 +291,11 @@ const accountingLessonIds = new Set(
 const financeLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Finance').map((item) => item.id),
 );
-if (accountingLessonIds.size !== 7 || financeLessonIds.size !== 10) {
-  fail('Micro Cases must stay at seven Accounting lessons and ten Finance lessons.');
+if (accountingLessonIds.size !== 8 || financeLessonIds.size !== 10) {
+  fail('Micro Cases must stay at eight Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 141 || summary.versions !== 441) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 141 and 441.`);
+if (summary.lessons !== 142 || summary.versions !== 444) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 142 and 444.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -304,7 +304,7 @@ for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
   ['lae-what-is', 5, 25],
-  ['micro-cases', 17, 51],
+  ['micro-cases', 18, 54],
 ]) {
   const row = summary.byCollection[slug];
   if (row?.lessons !== lessons || row?.versions !== versions) {
@@ -1144,11 +1144,37 @@ const acc07Expected = [
     sha256: '5e507da5bdc0bd8e375bba08d5579ad4af2117f90c1b0aeb3c521e5a55b9c3b1',
   },
 ];
+const acc08Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'jPho32GIRtU',
+    title: 'ACC-08 · A quiet year. Less machine used? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/machine-hours.html',
+    sha256: 'b610f6596c9ec931ab07626e4545c449ac8dc0980293cf5e515439dba0382e61',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'agT5O7_fLvk',
+    title: 'ACC-08 · 首年业务淡，机器的消耗就一定更少吗？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/machine-hours.html',
+    sha256: '0db2a2285f9d628d46a89eb80e735bde504b7966d21129771c01b149eef0e95f',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'BihWYLiPDtc',
+    title: 'ACC-08 · 淡季少開工，機器就耗用得少嗎？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/machine-hours.html',
+    sha256: '2cfcb33c6e51dc775aa1ef1b18af4b2b999c0f9f2ea9390a71fdfd4ea0791423',
+  },
+];
 const acc04 = catalog.videos.filter((item) => item.id === 'ACC-04');
 if (acc04.length !== 3) fail('ACC-04 must be one lesson with three recordings.');
 if (
   microIds.join(',') !==
-  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
+  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
     .map((item) => item.youtube_id)
     .join(',')
 ) {
@@ -1221,7 +1247,7 @@ for (const [caseId, expectedRows] of [
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected]]) {
+for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected]]) {
   const rows = catalog.videos.filter((item) => item.id === caseId);
   if (rows.length !== 3) fail(`${caseId} must be one lesson with three recordings.`);
   for (const expected of expectedRows) {
@@ -1251,7 +1277,7 @@ for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc0
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const id of ['ACC-08', 'ACC-09', 'ACC-10']) {
+for (const id of ['ACC-09', 'ACC-10']) {
   if (catalog.videos.some((item) => item.id === id)) fail(`${id} is not part of this catalog.`);
 }
 const excludedDrafts = ['w-ZNJWfxFts', 'BkosxidgHCk', 'z11xephERog', 'aloL8N9SWKU'];
