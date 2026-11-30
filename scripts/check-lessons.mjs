@@ -294,8 +294,8 @@ const financeLessonIds = new Set(
 if (accountingLessonIds.size !== 6 || financeLessonIds.size !== 10) {
   fail('Micro Cases must stay at six Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 139 || summary.versions !== 435) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 139 and 435.`);
+if (summary.lessons !== 140 || summary.versions !== 438) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 140 and 438.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -311,8 +311,8 @@ for (const [slug, lessons, versions] of [
     fail(`${slug} must stay ${lessons} lessons and ${versions} recordings.`);
   }
 }
-if (summary.byCollection['tea-shorts']?.lessons !== 5 || summary.byCollection['tea-shorts']?.versions !== 15) {
-  fail('Tea Shorts must be five lessons and fifteen recordings.');
+if (summary.byCollection['tea-shorts']?.lessons !== 6 || summary.byCollection['tea-shorts']?.versions !== 18) {
+  fail('Tea Shorts must be six lessons and eighteen recordings.');
 }
 const statLanguageIds = new Set(['en+zh', 'zh+en', 'hk+en', 'zh']);
 const teaExpected = [
@@ -445,23 +445,50 @@ const tea05Expected = [
     sha256: '682f10b4e7993015c7cf49bb237031b71bb17c44005c88ef2bf0e9c5cf3f3371',
   },
 ];
+const tea06Expected = [
+  {
+    language: 'tea-en',
+    label: 'English',
+    youtube_id: 'ikVUoSm1cxY',
+    title: 'Assam, Earl Grey, and Orange Pekoe are different kinds of words',
+    source: 'https://kochiuyu.github.io/tea-companion/tea-labels.html#how-to-read-a-tea-label',
+    sha256: '9d4736dac4909ae52465302e95de6cfa5511a53d6329cdec2a387ef563b91d56',
+  },
+  {
+    language: 'tea-cmn',
+    label: '普通话',
+    youtube_id: 'yuhJjscVLB0',
+    title: '阿萨姆、伯爵茶、橙白毫是三种不同的词',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#怎样读一张茶标签',
+    sha256: '200c640cc022d94ad1731745b912484ecfff68adadbf0c7b5d07c9d549564e2b',
+  },
+  {
+    language: 'tea-yue',
+    label: '粵語',
+    youtube_id: '-5BxARc20rY',
+    title: '阿薩姆、伯爵茶、橙白毫是三種不同的詞',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#怎樣讀一張茶標籤',
+    sha256: '7804f9acb4fd96f01e65aec9cec62fd141bb504f4187ab31f1d3adc045ad50dd',
+  },
+];
 const tea = catalog.videos.filter((item) => item.collection_slug === 'tea-shorts');
 const teaIds = new Set(tea.map((item) => item.id));
 if (
-  tea.length !== 15 ||
-  teaIds.size !== 5 ||
+  tea.length !== 18 ||
+  teaIds.size !== 6 ||
   !teaIds.has('TEA-T01') ||
   !teaIds.has('TEA-T02') ||
   !teaIds.has('TEA-T03') ||
   !teaIds.has('TEA-T04') ||
-  !teaIds.has('TEA-T05')
+  !teaIds.has('TEA-T05') ||
+  !teaIds.has('TEA-T06')
 ) {
-  fail('Tea Shorts must be T01 through T05, each with three recordings.');
+  fail('Tea Shorts must be T01 through T06, each with three recordings.');
 }
-for (const topic of ['T06', 'T07']) {
+for (const topic of ['T07']) {
   if (tea.some((item) => item.topic === topic)) fail(`${topic} is not part of this catalog.`);
 }
-for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
+for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', '2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
   if (catalog.videos.some((item) => item.youtube_id === id)) fail(`${id} is not part of this catalog.`);
 }
 for (const expected of teaExpected) {
@@ -601,6 +628,32 @@ for (const expected of tea05Expected) {
   if (item.thumbnail !== 'hq720.jpg') {
     fail(`${expected.youtube_id} must use hq720.jpg so the lesson covers match.`);
   }
+}
+for (const expected of tea06Expected) {
+  const item = tea.find((video) => video.youtube_id === expected.youtube_id);
+  if (!item) {
+    fail(`Tea Shorts is missing ${expected.youtube_id}.`);
+    continue;
+  }
+  if (item.id !== 'TEA-T06' || item.topic !== 'T06' || item.module != null) {
+    fail(`${expected.youtube_id} is not T06.`);
+  }
+  if (item.language !== expected.language || item.language_label !== expected.label) {
+    fail(`${expected.youtube_id} language does not match its recording.`);
+  }
+  if (statLanguageIds.has(item.language)) fail(`${expected.youtube_id} uses a STAT language track.`);
+  if (item.title !== expected.title) fail(`${expected.youtube_id} title is not the public title.`);
+  if (item.duration != null) fail(`${expected.youtube_id} duration must stay null.`);
+  if (item.youtube_url !== `https://www.youtube.com/watch?v=${expected.youtube_id}`) {
+    fail(`${expected.youtube_id} watch URL is not the canonical watch URL.`);
+  }
+  if (!item.description?.includes(expected.source)) fail(`${expected.youtube_id} description dropped its source page.`);
+  if (item.description?.endsWith('\n')) fail(`${expected.youtube_id} description must not have a trailing newline.`);
+  if (crypto.createHash('sha256').update(item.description ?? '').digest('hex') !== expected.sha256) {
+    fail(`${expected.youtube_id} description is not the public player text.`);
+  }
+  if (lessonKey(item) !== 'tea-shorts\nTEA-T06') fail(`${expected.youtube_id} is not grouped as Tea Shorts T06.`);
+  if (item.thumbnail != null) fail(`${expected.youtube_id} must keep the oardefault.jpg Shorts cover.`);
 }
 const thumbnailOverrides = catalog.videos.filter((item) => item.thumbnail != null);
 const overrideIds = new Set([...tea02Expected, ...tea03Expected, ...tea04Expected, ...tea05Expected].map((item) => item.youtube_id));

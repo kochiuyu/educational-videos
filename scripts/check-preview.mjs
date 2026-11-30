@@ -471,7 +471,7 @@ export function assertPreviewMarkup(pages, catalog) {
     }
   }
   if (tea03Page.includes('data-portrait="false"')) bad('Tea Shorts T03 has a landscape preview');
-  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'fPrJK_iyzRw', 'Nfp_ROBqnbU', 'TwdVAeKZWA4']) {
+  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'fPrJK_iyzRw', 'Nfp_ROBqnbU', 'TwdVAeKZWA4', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
     if (tea03Page.includes(id)) bad(`Tea Shorts T03 includes excluded id ${id}`);
   }
 
@@ -494,7 +494,7 @@ export function assertPreviewMarkup(pages, catalog) {
     if (!tea04Page.includes(`/vi/${id}/hq720.jpg`)) bad(`Tea Shorts T04 cover for ${id} is not hq720.jpg`);
   }
   if (tea04Page.includes('data-portrait="false"')) bad('Tea Shorts T04 has a landscape preview');
-  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
+  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY', '2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
     if (tea04Page.includes(id)) bad(`Tea Shorts T04 includes excluded id ${id}`);
   }
 
@@ -518,8 +518,32 @@ export function assertPreviewMarkup(pages, catalog) {
     if (tea05Page.includes(`/vi/${id}/oardefault.jpg`)) bad(`Tea Shorts T05 cover for ${id} still uses oardefault.jpg`);
   }
   if (tea05Page.includes('data-portrait="false"')) bad('Tea Shorts T05 has a landscape preview');
-  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
+  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY', '2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
     if (tea05Page.includes(id)) bad(`Tea Shorts T05 includes excluded id ${id}`);
+  }
+
+  const tea06Page = pages.get('tea-shorts/t06/index.html') ?? '';
+  const tea06Ids = ['ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY'];
+  const tea06Previews = tea06Page.match(/data-preview="/g) ?? [];
+  if (tea06Previews.length !== tea06Ids.length) {
+    bad(`Tea Shorts T06 has ${tea06Previews.length} previews for ${tea06Ids.length} recordings`);
+  }
+  if (!tea06Page.includes('class="video-grid shorts"') || !tea06Page.includes('video-card portrait')) {
+    bad('Tea Shorts T06 is not a portrait Shorts grid');
+  }
+  for (const id of tea06Ids) {
+    if (!tea06Page.includes(`data-preview="${id}"`) || !tea06Page.includes('data-portrait="true"')) {
+      bad(`Tea Shorts cannot preview ${id} as a portrait Short`);
+    }
+    if (!tea06Page.includes(`href="/educational-videos/videos/${id}/"`)) {
+      bad(`Tea Shorts title link for ${id} is missing`);
+    }
+    if (!tea06Page.includes(`/vi/${id}/oardefault.jpg`)) bad(`Tea Shorts T06 cover for ${id} is not oardefault.jpg`);
+    if (tea06Page.includes(`/vi/${id}/hq720.jpg`)) bad(`Tea Shorts T06 cover for ${id} uses hq720.jpg`);
+  }
+  if (tea06Page.includes('data-portrait="false"')) bad('Tea Shorts T06 has a landscape preview');
+  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI', '2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
+    if (tea06Page.includes(id)) bad(`Tea Shorts T06 includes excluded id ${id}`);
   }
 
   const accounting = pages.get('micro-cases/accounting/index.html') ?? '';

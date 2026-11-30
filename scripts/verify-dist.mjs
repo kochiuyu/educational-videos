@@ -407,6 +407,9 @@ for (const video of catalog.videos) {
       bbhWvGYwE8E: 'https://kochiuyu.github.io/tea-companion/tea-labels.html#grades',
       '24BkM_rgxcU': 'https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#grades',
       CWaDeud1LPI: 'https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#grades',
+      ikVUoSm1cxY: 'https://kochiuyu.github.io/tea-companion/tea-labels.html#how-to-read-a-tea-label',
+      yuhJjscVLB0: 'https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#怎样读一张茶标签',
+      '-5BxARc20rY': 'https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#怎樣讀一張茶標籤',
     };
     const ownSource = sources[video.youtube_id];
     if (!ownSource || !html.includes(`href="${ownSource}"`)) fail(`${rel} is missing its source page`);
@@ -674,6 +677,7 @@ if (!searchPage.includes('>T02</option>')) fail('search topic filter is missing 
 if (!searchPage.includes('>T03</option>')) fail('search topic filter is missing Tea Shorts T03');
 if (!searchPage.includes('>T04</option>')) fail('search topic filter is missing Tea Shorts T04');
 if (!searchPage.includes('>T05</option>')) fail('search topic filter is missing Tea Shorts T05');
+if (!searchPage.includes('>T06</option>')) fail('search topic filter is missing Tea Shorts T06');
 const teaCollection = byRel.get('collections/tea-shorts/index.html') ?? '';
 if (!teaCollection.includes('>Tea Companion<')) fail('Tea Shorts page dropped the companion link');
 if (!teaCollection.includes('class="video-grid shorts"') || !teaCollection.includes('video-card portrait')) {
@@ -684,6 +688,7 @@ if (!home.includes('tea-shorts/t02/')) fail('home page is missing the Tea Shorts
 if (!home.includes('tea-shorts/t03/')) fail('home page is missing the Tea Shorts T03 topic');
 if (!home.includes('tea-shorts/t04/')) fail('home page is missing the Tea Shorts T04 topic');
 if (!home.includes('tea-shorts/t05/')) fail('home page is missing the Tea Shorts T05 topic');
+if (!home.includes('tea-shorts/t06/')) fail('home page is missing the Tea Shorts T06 topic');
 if (!home.includes('/vi/PXyUCfLHOf8/oardefault.jpg')) fail('home page is missing the Tea Shorts cover');
 if (home.includes('/vi/PXyUCfLHOf8/hq720.jpg')) fail('home page changed the T01 Shorts cover');
 if (!home.includes('/vi/0IUvlR4wEeY/hq720.jpg')) fail('home page T02 cover is not hq720.jpg');
@@ -694,8 +699,13 @@ if (!home.includes('/vi/fPrJK_iyzRw/hq720.jpg')) fail('home page T04 cover is no
 if (home.includes('/vi/fPrJK_iyzRw/oardefault.jpg')) fail('home page T04 cover still uses oardefault.jpg');
 if (!home.includes('/vi/bbhWvGYwE8E/hq720.jpg')) fail('home page T05 cover is not hq720.jpg');
 if (home.includes('/vi/bbhWvGYwE8E/oardefault.jpg')) fail('home page T05 cover still uses oardefault.jpg');
+if (!home.includes('/vi/ikVUoSm1cxY/oardefault.jpg')) fail('home page T06 cover is not oardefault.jpg');
+if (home.includes('/vi/ikVUoSm1cxY/hq720.jpg')) fail('home page T06 cover uses hq720.jpg');
 for (const id of ['PXyUCfLHOf8', 'EZk3qvma1aU', 'DaQ19k9U6To']) {
   if (!teaCollection.includes(`/vi/${id}/oardefault.jpg`)) fail(`Tea Shorts page dropped the T01 cover ${id}`);
+}
+for (const id of ['ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY']) {
+  if (!teaCollection.includes(`/vi/${id}/oardefault.jpg`)) fail(`Tea Shorts page dropped the T06 cover ${id}`);
 }
 for (const id of ['0IUvlR4wEeY', '7wqlXKwPN5c', 'XqEDrAEpoKM', 'SlbhVTvJZiE', 'F4K7oFns_ac', '27uXuCviBz4', 'fPrJK_iyzRw', 'Nfp_ROBqnbU', 'TwdVAeKZWA4', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI']) {
   if (!teaCollection.includes(`/vi/${id}/hq720.jpg`)) fail(`Tea Shorts page is missing hq720.jpg for ${id}`);

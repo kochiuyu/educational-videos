@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-11-29** (Asia/Hong_Kong): **435** videos, **139** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-11-30** (Asia/Hong_Kong): **438** videos, **140** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -15,7 +15,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 5 | 25 |
 | Micro Cases | 16 | 48 |
-| Tea Shorts | 5 | 15 |
+| Tea Shorts | 6 | 18 |
 
 STAT lessons by module:
 
@@ -49,7 +49,9 @@ T03, Black tea is 紅茶, not 黑茶, is the third Tea Shorts lesson. Its three 
 
 T04, Is Houjicha black tea?, is the fourth Tea Shorts lesson. Its three portrait recordings are English (`fPrJK_iyzRw`, `tea-en`, title `Is Houjicha black tea?`, https://kochiuyu.github.io/tea-companion/tea-labels.html#japanese-names-you-will-see), 普通话 (`Nfp_ROBqnbU`, `tea-cmn`, title `焙茶是红茶吗？`, https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#常见日文名), and 粵語 (`TwdVAeKZWA4`, `tea-yue`, title `焙茶是紅茶嗎？`, https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#常見日文名). They share catalog id `TEA-T04` and topic `T04`. Each description is the public watch-page text from 28 Nov 2026, with no trailing newline. The watch page truncated the source URLs, so the stored text uses the full URLs from those description link targets. The Cantonese source fragment on the page and in the player is `#常見日文名`. `oardefault.jpg` is not published for these three ids, so each sets `thumbnail` to `hq720.jpg`. Reported lengths are 18s, 16s, and 18s, and `duration` stays null. There is no quiz.
 
-T05, Orange Pekoe is a size word, is the fifth Tea Shorts lesson. Its three portrait recordings are English (`bbhWvGYwE8E`, `tea-en`, title `Orange Pekoe is a size word`, https://kochiuyu.github.io/tea-companion/tea-labels.html#grades), 普通话 (`24BkM_rgxcU`, `tea-cmn`, title `橙白毫是大小等级词`, https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#grades), and 粵語 (`CWaDeud1LPI`, `tea-yue`, title `橙白毫是大小等級詞`, https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#grades). They share catalog id `TEA-T05` and topic `T05`. Each description is the public player-response text from 29 Nov 2026, with no trailing newline. `duration` stays null. Reported lengths are 19s, 17s, and 19s. English `oardefault.jpg` returns 200, and the Mandarin and Cantonese files return 404, so each recording sets `thumbnail` to `hq720.jpg` and the portrait cards share that cover. There is no quiz. `EvkN-c9pn2g`, `QztZN6gktzg`, `ikVUoSm1cxY`, `yuhJjscVLB0`, and `-5BxARc20rY` are not in this catalog. T06–T07 are not in this catalog.
+T05, Orange Pekoe is a size word, is the fifth Tea Shorts lesson. Its three portrait recordings are English (`bbhWvGYwE8E`, `tea-en`, title `Orange Pekoe is a size word`, https://kochiuyu.github.io/tea-companion/tea-labels.html#grades), 普通话 (`24BkM_rgxcU`, `tea-cmn`, title `橙白毫是大小等级词`, https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#grades), and 粵語 (`CWaDeud1LPI`, `tea-yue`, title `橙白毫是大小等級詞`, https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#grades). They share catalog id `TEA-T05` and topic `T05`. Each description is the public player-response text from 29 Nov 2026, with no trailing newline. `duration` stays null. Reported lengths are 19s, 17s, and 19s. English `oardefault.jpg` returns 200, and the Mandarin and Cantonese files return 404, so each recording sets `thumbnail` to `hq720.jpg` and the portrait cards share that cover. There is no quiz. `EvkN-c9pn2g` and `QztZN6gktzg` are not in this catalog.
+
+T06, Assam, Earl Grey, and Orange Pekoe are different kinds of words, is the sixth Tea Shorts lesson. Its three portrait recordings are English (`ikVUoSm1cxY`, `tea-en`, title `Assam, Earl Grey, and Orange Pekoe are different kinds of words`, https://kochiuyu.github.io/tea-companion/tea-labels.html#how-to-read-a-tea-label), 普通话 (`yuhJjscVLB0`, `tea-cmn`, title `阿萨姆、伯爵茶、橙白毫是三种不同的词`, https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#怎样读一张茶标签), and 粵語 (`-5BxARc20rY`, `tea-yue`, title `阿薩姆、伯爵茶、橙白毫是三種不同的詞`, https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#怎樣讀一張茶標籤). They share catalog id `TEA-T06` and topic `T06`. Each description is the public player-response text from 30 Nov 2026, with no trailing newline. `oardefault.jpg` and `hq720.jpg` both return 200, so `thumbnail` stays unset and the portrait card uses `oardefault.jpg`. Reported lengths are 37s, 32s, and 35s, and `duration` stays null. There is no quiz. `EvkN-c9pn2g`, `QztZN6gktzg`, `2Y2wDy8XKw8`, `nVXjKbugI8U`, `EMSaGbmz-9Q`, `f_ANwlY4r2k`, and `u2FaZG1MGhc` are not in this catalog. T07 is not in this catalog.
 
 ACC-02, Close the loss-making branch?, is the second Accounting case. Its three landscape recordings are English (`1Qik16ZYE14`), 普通话 (`WjCDkMI3uZc`), and 廣東話 (`LADYnu4OCug`). They share catalog id `ACC-02`. Each description is the approved source description and links that language’s `branch-loss.html` page. `duration` is null because a YouTube duration was not verified. Visibility Public was last observed at upload completion on 23 Nov 2026 (Taipei time): English 10:35, 普通话 10:42:25, and 廣東話 10:52. That observation was not repeated afterward.
 
@@ -207,4 +209,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 435 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 438 videos.
