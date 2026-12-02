@@ -282,8 +282,8 @@ const accExpected = [
 ];
 const acc = catalog.videos.filter((item) => item.id === 'ACC-01');
 if (acc.length !== 3) fail('ACC-01 must stay one lesson with three recordings.');
-if (summary.byCollection['micro-cases']?.lessons !== 18 || summary.byCollection['micro-cases']?.versions !== 54) {
-  fail('Micro Cases must be eighteen lessons and fifty-four recordings.');
+if (summary.byCollection['micro-cases']?.lessons !== 19 || summary.byCollection['micro-cases']?.versions !== 57) {
+  fail('Micro Cases must be nineteen lessons and fifty-seven recordings.');
 }
 const accountingLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Accounting').map((item) => item.id),
@@ -291,11 +291,11 @@ const accountingLessonIds = new Set(
 const financeLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Finance').map((item) => item.id),
 );
-if (accountingLessonIds.size !== 8 || financeLessonIds.size !== 10) {
-  fail('Micro Cases must stay at eight Accounting lessons and ten Finance lessons.');
+if (accountingLessonIds.size !== 9 || financeLessonIds.size !== 10) {
+  fail('Micro Cases must stay at nine Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 142 || summary.versions !== 444) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 142 and 444.`);
+if (summary.lessons !== 143 || summary.versions !== 447) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 143 and 447.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -304,7 +304,7 @@ for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
   ['lae-what-is', 5, 25],
-  ['micro-cases', 18, 54],
+  ['micro-cases', 19, 57],
 ]) {
   const row = summary.byCollection[slug];
   if (row?.lessons !== lessons || row?.versions !== versions) {
@@ -1170,11 +1170,37 @@ const acc08Expected = [
     sha256: '2cfcb33c6e51dc775aa1ef1b18af4b2b999c0f9f2ea9390a71fdfd4ea0791423',
   },
 ];
+const acc09Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: '_eGzwAtDmj8',
+    title: 'ACC-09 · Two balances. One payment. (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/two-balances-one-payment.html',
+    sha256: 'f4909b31144756d9109e8fe480b2597f7b14567c93a7730f0e28217e8c52c244',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: '37flgQggt_0',
+    title: 'ACC-09 · 两个余额，一笔付款（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/two-balances-one-payment.html',
+    sha256: '9aa4c861eb382dd2ab48c97d657b2114ef7cd410ab261222a74dd2134f23dc94',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'tGxtwlHpzkM',
+    title: 'ACC-09 · 兩個結餘，一筆付款（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/two-balances-one-payment.html',
+    sha256: '579120f062652d347d557a444b00671a60bd6b433c8897c1955fee1d0e09187c',
+  },
+];
 const acc04 = catalog.videos.filter((item) => item.id === 'ACC-04');
 if (acc04.length !== 3) fail('ACC-04 must be one lesson with three recordings.');
 if (
   microIds.join(',') !==
-  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
+  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
     .map((item) => item.youtube_id)
     .join(',')
 ) {
@@ -1247,7 +1273,7 @@ for (const [caseId, expectedRows] of [
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected]]) {
+for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected]]) {
   const rows = catalog.videos.filter((item) => item.id === caseId);
   if (rows.length !== 3) fail(`${caseId} must be one lesson with three recordings.`);
   for (const expected of expectedRows) {
@@ -1277,7 +1303,7 @@ for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc0
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const id of ['ACC-09', 'ACC-10']) {
+for (const id of ['ACC-10']) {
   if (catalog.videos.some((item) => item.id === id)) fail(`${id} is not part of this catalog.`);
 }
 const excludedDrafts = ['w-ZNJWfxFts', 'BkosxidgHCk', 'z11xephERog', 'aloL8N9SWKU'];
