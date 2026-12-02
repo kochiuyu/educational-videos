@@ -294,8 +294,8 @@ const financeLessonIds = new Set(
 if (accountingLessonIds.size !== 9 || financeLessonIds.size !== 10) {
   fail('Micro Cases must stay at nine Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 143 || summary.versions !== 447) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 143 and 447.`);
+if (summary.lessons !== 144 || summary.versions !== 450) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 144 and 450.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -311,8 +311,8 @@ for (const [slug, lessons, versions] of [
     fail(`${slug} must stay ${lessons} lessons and ${versions} recordings.`);
   }
 }
-if (summary.byCollection['tea-shorts']?.lessons !== 6 || summary.byCollection['tea-shorts']?.versions !== 18) {
-  fail('Tea Shorts must be six lessons and eighteen recordings.');
+if (summary.byCollection['tea-shorts']?.lessons !== 7 || summary.byCollection['tea-shorts']?.versions !== 21) {
+  fail('Tea Shorts must be seven lessons and twenty-one recordings.');
 }
 const statLanguageIds = new Set(['en+zh', 'zh+en', 'hk+en', 'zh']);
 const teaExpected = [
@@ -471,24 +471,51 @@ const tea06Expected = [
     sha256: '7804f9acb4fd96f01e65aec9cec62fd141bb504f4187ab31f1d3adc045ad50dd',
   },
 ];
+const tea07Expected = [
+  {
+    language: 'tea-en',
+    label: 'English',
+    youtube_id: '2Y2wDy8XKw8',
+    title: 'In matcha, you drink the leaf',
+    source: 'https://kochiuyu.github.io/tea-companion/tea-labels.html#japanese-names-you-will-see',
+    sha256: '8489fee07a45f67cf9f58724f025f2993de7b8aa6268513f8ee06ec8980b3a12',
+  },
+  {
+    language: 'tea-cmn',
+    label: '普通话',
+    youtube_id: 'nVXjKbugI8U',
+    title: '抹茶是连叶子一起喝的',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hans/tea-labels.html#常见日文名',
+    sha256: '75a255134f25a9802cd2cd6015ad4ea1dc6b041b537b096d806ea288419f139c',
+  },
+  {
+    language: 'tea-yue',
+    label: '粵語',
+    youtube_id: 'EMSaGbmz-9Q',
+    title: '抹茶是連葉子一起喝的',
+    source: 'https://kochiuyu.github.io/tea-companion/zh-hant-hk/tea-labels.html#常見日文名',
+    sha256: '7a38ada3256f960f98a2f425011ffbf71a8ef429776fd8946eb553c052ce69cd',
+  },
+];
 const tea = catalog.videos.filter((item) => item.collection_slug === 'tea-shorts');
 const teaIds = new Set(tea.map((item) => item.id));
 if (
-  tea.length !== 18 ||
-  teaIds.size !== 6 ||
+  tea.length !== 21 ||
+  teaIds.size !== 7 ||
   !teaIds.has('TEA-T01') ||
   !teaIds.has('TEA-T02') ||
   !teaIds.has('TEA-T03') ||
   !teaIds.has('TEA-T04') ||
   !teaIds.has('TEA-T05') ||
-  !teaIds.has('TEA-T06')
+  !teaIds.has('TEA-T06') ||
+  !teaIds.has('TEA-T07')
 ) {
-  fail('Tea Shorts must be T01 through T06, each with three recordings.');
+  fail('Tea Shorts must be T01 through T07, each with three recordings.');
 }
-for (const topic of ['T07']) {
+for (const topic of ['T08']) {
   if (tea.some((item) => item.topic === topic)) fail(`${topic} is not part of this catalog.`);
 }
-for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', '2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
+for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
   if (catalog.videos.some((item) => item.youtube_id === id)) fail(`${id} is not part of this catalog.`);
 }
 for (const expected of teaExpected) {
@@ -655,10 +682,38 @@ for (const expected of tea06Expected) {
   if (lessonKey(item) !== 'tea-shorts\nTEA-T06') fail(`${expected.youtube_id} is not grouped as Tea Shorts T06.`);
   if (item.thumbnail != null) fail(`${expected.youtube_id} must keep the oardefault.jpg Shorts cover.`);
 }
+for (const expected of tea07Expected) {
+  const item = tea.find((video) => video.youtube_id === expected.youtube_id);
+  if (!item) {
+    fail(`Tea Shorts is missing ${expected.youtube_id}.`);
+    continue;
+  }
+  if (item.id !== 'TEA-T07' || item.topic !== 'T07' || item.module != null) {
+    fail(`${expected.youtube_id} is not T07.`);
+  }
+  if (item.language !== expected.language || item.language_label !== expected.label) {
+    fail(`${expected.youtube_id} language does not match its recording.`);
+  }
+  if (statLanguageIds.has(item.language)) fail(`${expected.youtube_id} uses a STAT language track.`);
+  if (item.title !== expected.title) fail(`${expected.youtube_id} title is not the public title.`);
+  if (item.duration != null) fail(`${expected.youtube_id} duration must stay null.`);
+  if (item.youtube_url !== `https://www.youtube.com/watch?v=${expected.youtube_id}`) {
+    fail(`${expected.youtube_id} watch URL is not the canonical watch URL.`);
+  }
+  if (!item.description?.includes(expected.source)) fail(`${expected.youtube_id} description dropped its source page.`);
+  if (item.description?.endsWith('\n')) fail(`${expected.youtube_id} description must not have a trailing newline.`);
+  if (crypto.createHash('sha256').update(item.description ?? '').digest('hex') !== expected.sha256) {
+    fail(`${expected.youtube_id} description is not the public player text.`);
+  }
+  if (lessonKey(item) !== 'tea-shorts\nTEA-T07') fail(`${expected.youtube_id} is not grouped as Tea Shorts T07.`);
+  if (item.thumbnail !== 'hq720.jpg') {
+    fail(`${expected.youtube_id} must use hq720.jpg so the lesson covers match.`);
+  }
+}
 const thumbnailOverrides = catalog.videos.filter((item) => item.thumbnail != null);
-const overrideIds = new Set([...tea02Expected, ...tea03Expected, ...tea04Expected, ...tea05Expected].map((item) => item.youtube_id));
-if (thumbnailOverrides.length !== 12 || thumbnailOverrides.some((item) => !overrideIds.has(item.youtube_id))) {
-  fail('Only the T02, T03, T04, and T05 recordings may set a thumbnail override.');
+const overrideIds = new Set([...tea02Expected, ...tea03Expected, ...tea04Expected, ...tea05Expected, ...tea07Expected].map((item) => item.youtube_id));
+if (thumbnailOverrides.length !== 15 || thumbnailOverrides.some((item) => !overrideIds.has(item.youtube_id))) {
+  fail('Only the T02, T03, T04, T05, and T07 recordings may set a thumbnail override.');
 }
 for (const expected of accExpected) {
   const item = acc.find((video) => video.youtube_id === expected.youtube_id);
