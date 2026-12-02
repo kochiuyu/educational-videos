@@ -546,6 +546,30 @@ export function assertPreviewMarkup(pages, catalog) {
     if (tea06Page.includes(id)) bad(`Tea Shorts T06 includes excluded id ${id}`);
   }
 
+  const tea07Page = pages.get('tea-shorts/t07/index.html') ?? '';
+  const tea07Ids = ['2Y2wDy8XKw8', 'nVXjKbugI8U', 'EMSaGbmz-9Q'];
+  const tea07Previews = tea07Page.match(/data-preview="/g) ?? [];
+  if (tea07Previews.length !== tea07Ids.length) {
+    bad(`Tea Shorts T07 has ${tea07Previews.length} previews for ${tea07Ids.length} recordings`);
+  }
+  if (!tea07Page.includes('class="video-grid shorts"') || !tea07Page.includes('video-card portrait')) {
+    bad('Tea Shorts T07 is not a portrait Shorts grid');
+  }
+  for (const id of tea07Ids) {
+    if (!tea07Page.includes(`data-preview="${id}"`) || !tea07Page.includes('data-portrait="true"')) {
+      bad(`Tea Shorts cannot preview ${id} as a portrait Short`);
+    }
+    if (!tea07Page.includes(`href="/educational-videos/videos/${id}/"`)) {
+      bad(`Tea Shorts title link for ${id} is missing`);
+    }
+    if (!tea07Page.includes(`/vi/${id}/hq720.jpg`)) bad(`Tea Shorts T07 cover for ${id} is not hq720.jpg`);
+    if (tea07Page.includes(`/vi/${id}/oardefault.jpg`)) bad(`Tea Shorts T07 cover for ${id} still uses oardefault.jpg`);
+  }
+  if (tea07Page.includes('data-portrait="false"')) bad('Tea Shorts T07 has a landscape preview');
+  for (const id of ['EvkN-c9pn2g', 'QztZN6gktzg', 'bbhWvGYwE8E', '24BkM_rgxcU', 'CWaDeud1LPI', 'ikVUoSm1cxY', 'yuhJjscVLB0', '-5BxARc20rY', 'f_ANwlY4r2k', 'u2FaZG1MGhc']) {
+    if (tea07Page.includes(id)) bad(`Tea Shorts T07 includes excluded id ${id}`);
+  }
+
   const accounting = pages.get('micro-cases/accounting/index.html') ?? '';
   const caseIds = ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', '1Qik16ZYE14', 'WjCDkMI3uZc', 'LADYnu4OCug', 'kc97t9pCO-I', 'heYTMobTncY', 'l5ug7pz-ZrM', 'j1Mqyo9azI0', 'clafASuRNBg', 'p98piMHwA8Y', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM'];
   const casePreviews = accounting.match(/data-preview="/g) ?? [];
