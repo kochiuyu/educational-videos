@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-02** (Asia/Hong_Kong): **453** videos, **145** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-03** (Asia/Hong_Kong): **456** videos, **146** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 5 | 25 |
-| Micro Cases | 20 | 60 |
+| Micro Cases | 21 | 63 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -72,6 +72,8 @@ ACC-08, A quiet year. Less machine used?, is the eighth Accounting case. Its thr
 ACC-09, Two balances. One payment., is the ninth Accounting case. Its three landscape recordings are English (`_eGzwAtDmj8`, https://kochiuyu.github.io/micro-cases/two-balances-one-payment.html), 普通话 (`37flgQggt_0`, https://kochiuyu.github.io/micro-cases/zh-cn/two-balances-one-payment.html), and 廣東話 (`tGxtwlHpzkM`, https://kochiuyu.github.io/micro-cases/zh-hk/two-balances-one-payment.html). They share catalog id `ACC-09`. Each description is the official description text, including one trailing newline, and links that language’s `two-balances-one-payment.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from the watch-page player response on 2 Dec 2026.
 
 ACC-10, Through our till. All our revenue?, is the tenth Accounting case. Its three landscape recordings are English (`RFH0UfoozFg`, https://kochiuyu.github.io/micro-cases/through-our-till.html), 普通话 (`0VzNLUK4gWQ`, https://kochiuyu.github.io/micro-cases/zh-cn/through-our-till.html), and 廣東話 (`klNPdKA18Vk`, https://kochiuyu.github.io/micro-cases/zh-hk/through-our-till.html). They share catalog id `ACC-10`. Each description is the official description text, including one trailing newline, and links that language’s `through-our-till.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 2 Dec 2026.
+
+ACC-11, Same units. Same overhead?, is the eleventh Accounting case. Its three landscape recordings are English (`F5JKBVSgNik`, https://kochiuyu.github.io/micro-cases/same-units-different-setups.html), 普通话 (`JtYyGW816pM`, https://kochiuyu.github.io/micro-cases/zh-cn/same-units-different-setups.html), and 廣東話 (`fJlIN7cHw9w`, https://kochiuyu.github.io/micro-cases/zh-hk/same-units-different-setups.html). They share catalog id `ACC-11`. Each description is the official description text, including one trailing newline, and links that language’s `same-units-different-setups.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -219,4 +221,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 453 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 456 videos.
