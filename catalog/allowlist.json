@@ -118,7 +118,7 @@
       "label": "粵語"
     }
   ],
-  "video_count": 456,
+  "video_count": 459,
   "videos": [
     {
       "id": "LAE101-01",
@@ -6598,6 +6598,54 @@
       "youtube_id": "fJlIN7cHw9w",
       "youtube_url": "https://www.youtube.com/watch?v=fJlIN7cHw9w",
       "source": "ACC-11 廣東話 official description text, including one trailing newline. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026: playability OK, isPrivate false, isUnlisted false, channel UC0Amh8UkHvIVxPbxsrEBRMg. Duration is null because a hosted YouTube duration was not verified. hq720.jpg returns 200, so no thumbnail override is set.",
+      "module_title": null
+    },
+    {
+      "id": "ACC-12",
+      "collection": "Micro Cases",
+      "collection_slug": "micro-cases",
+      "module": null,
+      "topic": "Accounting",
+      "language": "mc-en",
+      "language_label": "English",
+      "title": "ACC-12 · The best margin. Per what? (English)",
+      "description": "The best margin. Per what? (ACC-12) is a Micro Cases classroom video on ranking orders by contribution per scarce finishing minute, not only by contribution per order.\n\nFictional classroom situation. A Hong Kong print-finishing shop has 180 productive skilled-finishing minutes available tomorrow after existing commitments, breaks and required checks. Printing, materials and dispatch have enough capacity. Finishing time is the only scarce production resource for these additional requests.\n\nCustomers have confirmed they will buy up to six presentation-folder orders, A, and twelve simple-booklet orders, B, at the quoted terms if the shop accepts them today. Each order is a standard batch. The shop may accept any whole number within each limit; there are no minimum quantities, linked orders or prior delivery promises for these new requests. Customers can use another supplier for requests the shop declines.\n\nA contributes HK$90 per completed order; B contributes HK$40. Contribution means sales less all costs that vary with the accepted order, before unchanged rent and scheduled staff pay. Those fixed costs are the same for either mix. Quality and safety requirements are identical whichever requests are selected.\n\nThe owner prefers A because each order contributes more. The supervisor wants to check finishing time before allocating the shift. Choose a provisional priority; no new order has been accepted and the checked time sheet arrives before the decision deadline.\n\nYour decision Which order type would you provisionally prioritise, A or B? Explain why contribution per order may not settle the choice, and name the missing comparison.\n\nThe teaching format is pause, vote, and reveal. Pause at each decision, vote, compare your reasons, then continue for the debrief. A later fact changes what you know, and you vote again.\n\nThe shop, the two order types, the minutes and the contribution figures are invented teaching assumptions, not a news report about any real company.\n\nRead the case page:\nhttps://kochiuyu.github.io/micro-cases/margin-per-minute.html\n\nBrowse the Micro Cases collection:\nhttps://kochiuyu.github.io/micro-cases/\n\nA Micro Cases classroom video by Prof. Chiu Yu KO.\n",
+      "duration": null,
+      "youtube_id": "dKcS6phCYjk",
+      "youtube_url": "https://www.youtube.com/watch?v=dKcS6phCYjk",
+      "source": "ACC-12 English official description text, including one trailing newline. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026: playability OK, isPrivate false, isUnlisted false, channel UC0Amh8UkHvIVxPbxsrEBRMg. Duration is null because a hosted YouTube duration was not verified. hq720.jpg returns 200, so no thumbnail override is set.",
+      "module_title": null
+    },
+    {
+      "id": "ACC-12",
+      "collection": "Micro Cases",
+      "collection_slug": "micro-cases",
+      "module": null,
+      "topic": "Accounting",
+      "language": "mc-cmn",
+      "language_label": "普通话",
+      "title": "ACC-12 · 哪种订单贡献更高？先看按什么算（普通话）",
+      "description": "哪种订单贡献更高？先看按什么算（ACC-12）是 Micro Cases 的课堂短片，用来讨论应按每分钟边际贡献，而不是只按每张订单的边际贡献，来安排订单。\n\n虚构课堂情境。 香港一家印后加工车间在扣除原有承诺、休息与必要检查后，明天还可安排180分钟由熟练人员完成的有效加工。印刷、材料和发货能力充足，新订单唯一的瓶颈是印后加工时间。\n\n客户确认，只要车间今天接受订单，就会按报价条款购买最多6批演示文件夹（A）和12批普通薄册（B）。每单都是标准批次，车间可在各上限内承接任意整数批。这些新需求没有最低数量、捆绑要求或既有交货承诺；未被接受的订单可交给其他供应商。\n\n每完成一单A，边际贡献为HK$90；B为HK$40。边际贡献是销售收入扣除随订单变化的全部成本，尚未扣除不变的租金及已排班工资。这些固定成本不随订单组合改变，质量与安全要求也一致。\n\n负责人倾向A，因为每单的边际贡献更高。主管想先弄清加工用时，再安排这班工作。请选择暂定优先顺序：尚未接单，经核对的工时表会在决定截止前送达。\n\n请作决策 你会暂时优先安排A还是B？仅凭每单边际贡献为什么还不能定案？请指出仍需做的比较。\n\n短片采用先暂停、再投票、再讲评的课堂形式。请在每个决策点暂停、投票、比较理由，然后再继续观看讲评。后面会补充新的资料，请再投一次票。\n\n车间、这两种订单、分钟和边际贡献数字都是虚构的课堂假设，不是对任何真实公司的新闻报道。\n\n阅读个案页面：\nhttps://kochiuyu.github.io/micro-cases/zh-cn/margin-per-minute.html\n\n浏览 Micro Cases 个案集：\nhttps://kochiuyu.github.io/micro-cases/\n\nMicro Cases 课堂短片，由 Prof. Chiu Yu KO 设计。\n",
+      "duration": null,
+      "youtube_id": "e4l72B3pvrM",
+      "youtube_url": "https://www.youtube.com/watch?v=e4l72B3pvrM",
+      "source": "ACC-12 普通话 official description text, including one trailing newline. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026: playability OK, isPrivate false, isUnlisted false, channel UC0Amh8UkHvIVxPbxsrEBRMg. Duration is null because a hosted YouTube duration was not verified. hq720.jpg returns 200, so no thumbnail override is set.",
+      "module_title": null
+    },
+    {
+      "id": "ACC-12",
+      "collection": "Micro Cases",
+      "collection_slug": "micro-cases",
+      "module": null,
+      "topic": "Accounting",
+      "language": "mc-yue",
+      "language_label": "廣東話",
+      "title": "ACC-12 · 哪張單貢獻最大？先問按甚麼計（廣東話）",
+      "description": "哪張單貢獻最大？先問按甚麼計（ACC-12）是 Micro Cases 的課堂短片，用來討論應按每分鐘邊際貢獻，而不是只按每張訂單的邊際貢獻，來安排訂單。\n\n虛構課堂情境。 香港一家印後加工工場，扣除現有承諾、休息及必要檢查後，明天尚有180分鐘可由熟練員工進行加工。印刷、物料和出貨都足以應付，這批新增要求只受印後加工時間限制。\n\n只要工場今天接單，客戶確認願以現有報價訂最多6張簡報文件夾訂單（A）及12張普通薄冊訂單（B）。每張單均為標準批次，可在上限內按整批接單，沒有最低接單量、綑綁要求或既有交付承諾。工場不接的訂單，客戶可找其他供應商。\n\nA每完成一張單的邊際貢獻為HK$90，B為HK$40。這是銷售收入扣去隨接單而變動的一切成本，但未扣不變的租金和已排班薪金。選哪種組合，固定成本都一樣，質量及安全要求亦不變。\n\n老闆看中A每張單的貢獻較高，主管則想先查清加工工時，再分配人手。請先暫定優先次序。新單尚未接下，核實的工時表會在決策限期前送達。\n\n請你決定 你暫時會優先接A還是B？說明單看每張單的邊際貢獻為甚麼未必足夠，以及還要比較甚麼。\n\n短片採用先暫停、再投票、再講評的課堂形式。請在每個決策點暫停、投票、比較理由，然後再繼續觀看講評。後面會補充新的資料，請再投一次票。\n\n工場、這兩種訂單、分鐘和邊際貢獻數字都是虛構的課堂假設，不是對任何真實公司的新聞報道。\n\n閱讀個案頁面：\nhttps://kochiuyu.github.io/micro-cases/zh-hk/margin-per-minute.html\n\n瀏覽 Micro Cases 個案集：\nhttps://kochiuyu.github.io/micro-cases/\n\nMicro Cases 課堂短片，由 Prof. Chiu Yu KO 設計。\n",
+      "duration": null,
+      "youtube_id": "pooKZR64oYk",
+      "youtube_url": "https://www.youtube.com/watch?v=pooKZR64oYk",
+      "source": "ACC-12 廣東話 official description text, including one trailing newline. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026: playability OK, isPrivate false, isUnlisted false, channel UC0Amh8UkHvIVxPbxsrEBRMg. Duration is null because a hosted YouTube duration was not verified. hq720.jpg returns 200, so no thumbnail override is set.",
       "module_title": null
     },
     {
