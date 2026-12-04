@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-04** (Asia/Hong_Kong): **462** videos, **148** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-04** (Asia/Hong_Kong): **465** videos, **149** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 5 | 25 |
-| Micro Cases | 23 | 69 |
+| Micro Cases | 24 | 72 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -78,6 +78,8 @@ ACC-11, Same units. Same overhead?, is the eleventh Accounting case. Its three l
 ACC-12, The best margin. Per what?, is the twelfth Accounting case. Its three landscape recordings are English (`dKcS6phCYjk`, https://kochiuyu.github.io/micro-cases/margin-per-minute.html), 普通话 (`e4l72B3pvrM`, https://kochiuyu.github.io/micro-cases/zh-cn/margin-per-minute.html), and 廣東話 (`pooKZR64oYk`, https://kochiuyu.github.io/micro-cases/zh-hk/margin-per-minute.html). They share catalog id `ACC-12`. Each description is the official description text, including one trailing newline, and links that language’s `margin-per-minute.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026.
 
 ACC-13, Cheaper material. A dearer batch?, is the thirteenth Accounting case. Its three landscape recordings are English (`GX6EImJKFg4`, https://kochiuyu.github.io/micro-cases/cheaper-material-dearer-batch.html), 普通话 (`c7c0xpKGmlk`, https://kochiuyu.github.io/micro-cases/zh-cn/cheaper-material-dearer-batch.html), and 廣東話 (`N6u-3Z8e2rI`, https://kochiuyu.github.io/micro-cases/zh-hk/cheaper-material-dearer-batch.html). They share catalog id `ACC-13`. Each description is the official description text, including one trailing newline, and links that language’s `cheaper-material-dearer-batch.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 4 Dec 2026.
+
+ACC-14, An invoice issued. Cash likely?, is the fourteenth Accounting case. Its three landscape recordings are English (`0hhMFjvS-Gw`, https://kochiuyu.github.io/micro-cases/an-invoice-not-a-receipt.html), 普通话 (`4_Pgoj9pp2w`, https://kochiuyu.github.io/micro-cases/zh-cn/an-invoice-not-a-receipt.html), and 廣東話 (`zZKMWGs-Jjk`, https://kochiuyu.github.io/micro-cases/zh-hk/an-invoice-not-a-receipt.html). They share catalog id `ACC-14`. Each description is the official description text, including one trailing newline, and links that language’s `an-invoice-not-a-receipt.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 4 Dec 2026.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -225,4 +227,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 462 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 465 videos.
