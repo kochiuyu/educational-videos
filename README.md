@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-03** (Asia/Hong_Kong): **459** videos, **147** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-04** (Asia/Hong_Kong): **462** videos, **148** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 5 | 25 |
-| Micro Cases | 22 | 66 |
+| Micro Cases | 23 | 69 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -76,6 +76,8 @@ ACC-10, Through our till. All our revenue?, is the tenth Accounting case. Its th
 ACC-11, Same units. Same overhead?, is the eleventh Accounting case. Its three landscape recordings are English (`F5JKBVSgNik`, https://kochiuyu.github.io/micro-cases/same-units-different-setups.html), 普通话 (`JtYyGW816pM`, https://kochiuyu.github.io/micro-cases/zh-cn/same-units-different-setups.html), and 廣東話 (`fJlIN7cHw9w`, https://kochiuyu.github.io/micro-cases/zh-hk/same-units-different-setups.html). They share catalog id `ACC-11`. Each description is the official description text, including one trailing newline, and links that language’s `same-units-different-setups.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026.
 
 ACC-12, The best margin. Per what?, is the twelfth Accounting case. Its three landscape recordings are English (`dKcS6phCYjk`, https://kochiuyu.github.io/micro-cases/margin-per-minute.html), 普通话 (`e4l72B3pvrM`, https://kochiuyu.github.io/micro-cases/zh-cn/margin-per-minute.html), and 廣東話 (`pooKZR64oYk`, https://kochiuyu.github.io/micro-cases/zh-hk/margin-per-minute.html). They share catalog id `ACC-12`. Each description is the official description text, including one trailing newline, and links that language’s `margin-per-minute.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 3 Dec 2026.
+
+ACC-13, Cheaper material. A dearer batch?, is the thirteenth Accounting case. Its three landscape recordings are English (`GX6EImJKFg4`, https://kochiuyu.github.io/micro-cases/cheaper-material-dearer-batch.html), 普通话 (`c7c0xpKGmlk`, https://kochiuyu.github.io/micro-cases/zh-cn/cheaper-material-dearer-batch.html), and 廣東話 (`N6u-3Z8e2rI`, https://kochiuyu.github.io/micro-cases/zh-hk/cheaper-material-dearer-batch.html). They share catalog id `ACC-13`. Each description is the official description text, including one trailing newline, and links that language’s `cheaper-material-dearer-batch.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 4 Dec 2026.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -223,4 +225,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 459 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 462 videos.
