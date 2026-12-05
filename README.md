@@ -6,14 +6,14 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-04** (Asia/Hong_Kong): **465** videos, **149** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-05** (Asia/Hong_Kong): **485** videos, **153** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
 | STAT lessons | 78 | 312 |
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
-| LAE What-is | 5 | 25 |
+| LAE What-is | 9 | 45 |
 | Micro Cases | 24 | 72 |
 | Tea Shorts | 7 | 21 |
 
@@ -103,7 +103,9 @@ FIN-10, Twenty per cent. Only once?, is the tenth Finance case. Its three landsc
 
 `oVODqhnkkPg` is in the Game Theory in daily life group. It is a public Short on the channel and was not in that playlist when the list was checked. `econ-shorts-11` (`3C_-2iME2vk`) has no verified duration, so `duration` is null. Descriptions are null. Watch URLs are `https://www.youtube.com/watch?v=` plus the id, not Shorts URLs and not playlist URLs.
 
-LAE What-is is a separate collection from LAE 101. It has five topics: What is LAE?, What is the 1,000-metre band?, What is a drone?, What is an SUA?, and What is an eVTOL?. Each topic has five language mixes that are not the four STAT tracks: English, 普通话, 粵語, English narration with bilingual 简体 slides, and English narration with bilingual 繁體 slides. The five T01 watch links were faculty-approved for this public catalog on 20 Nov 2026 and remain Unlisted on YouTube. The five T02 watch links were replaced on 21 Nov 2026 at faculty request and remain Unlisted on YouTube. The 15 T03–T05 watch links were approved for this public catalog on 20 Nov 2026 through the LAE-Concept-Video confirmation and also remain Unlisted on YouTube. These LAE What-is lists, and the 60 STAT M06 recordings catalogued on 23 Nov 2026 while Unlisted, are the unlisted exceptions. That is not permission to add other unlisted or private videos. Descriptions and durations are null. The collection description names CUHK DOTE5891, Business Analysis of Low-Altitude Economy, and links to https://kochiuyu.github.io/lae-companion/ for context.
+LAE What-is is a separate collection from LAE 101. It has nine topics: What is LAE?, What is the 1,000-metre band?, What is a drone?, What is an SUA?, What is an eVTOL?, What is VLOS?, What is BVLOS?, What is a vertiport?, and What is UTM?. Each topic has five language mixes that are not the four STAT tracks: English, 普通话, 粵語, English narration with bilingual 简体 slides, and English narration with bilingual 繁體 slides. The five T01 watch links were faculty-approved for this public catalog on 20 Nov 2026 and remain Unlisted on YouTube. The five T02 watch links were replaced on 21 Nov 2026 at faculty request and remain Unlisted on YouTube. The 15 T03–T05 watch links were approved for this public catalog on 20 Nov 2026 through the LAE-Concept-Video confirmation and also remain Unlisted on YouTube. These LAE What-is lists, and the 60 STAT M06 recordings catalogued on 23 Nov 2026 while Unlisted, are the unlisted exceptions. That is not permission to add other unlisted or private videos. Descriptions and durations are null. The collection description names CUHK DOTE5891, Business Analysis of Low-Altitude Economy, and links to https://kochiuyu.github.io/lae-companion/ for context.
+
+T06, What is VLOS?, T07, What is BVLOS?, T08, What is a vertiport?, and T09, What is UTM?, are four more LAE What-is lessons. Each has five language recordings: English, 普通话, 粵語, English narration with bilingual 简体 slides, and English narration with bilingual 繁體 slides. They share catalog ids `LAE-WHAT-T06` through `LAE-WHAT-T09`. Each description is the official YouTube description, with no trailing newline, and is the DOTE5891 companion-site blurb. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 5 Dec 2026, Hong Kong time. T10 is not in this catalog.
 
 On that date the catalog left out:
 
@@ -168,7 +170,7 @@ npm run preview
 - STAT modules: `/stat-lessons/m01/` through `/stat-lessons/m06/`
 - STAT topics: `/stat-lessons/m03/t01/`
 - Economics Shorts topics: `/economics-shorts/experimental-economics/` and `/economics-shorts/game-theory-in-daily-life/`
-- LAE What-is topics: `/lae-what-is/what-is-lae/`, `/lae-what-is/what-is-the-1-000-metre-band/`, `/lae-what-is/what-is-a-drone/`, `/lae-what-is/what-is-an-sua/`, and `/lae-what-is/what-is-an-evtol/`
+- LAE What-is topics: `/lae-what-is/what-is-lae/`, `/lae-what-is/what-is-the-1-000-metre-band/`, `/lae-what-is/what-is-a-drone/`, `/lae-what-is/what-is-an-sua/`, `/lae-what-is/what-is-an-evtol/`, `/lae-what-is/what-is-vlos/`, `/lae-what-is/what-is-bvlos/`, `/lae-what-is/what-is-a-vertiport/`, and `/lae-what-is/what-is-utm/`
 - STAT language tracks: `/tracks/en-zh/`, `/tracks/zh-en/`, `/tracks/hk-en/`, `/tracks/zh/`
 - Search: `/search/`
 
@@ -178,7 +180,7 @@ Search filters titles, descriptions, catalog IDs, modules, lessons, and language
 
 There is no backend. Edit the catalog, open a pull request, and let the Pages workflow rebuild.
 
-1. Confirm the video is public (not unlisted or private) and copy its watch URL. Do not add playlist URLs. The unlisted exceptions already listed are the 25 LAE What-is watch links and the 60 STAT M06 recordings. Do not add other unlisted or private videos.
+1. Confirm the video is public (not unlisted or private) and copy its watch URL. Do not add playlist URLs. The unlisted exceptions already listed are the 25 LAE What-is T01–T05 watch links and the 60 STAT M06 recordings. T06–T09 are public. Do not add other unlisted or private videos.
 2. Edit `catalog/allowlist.json`.
 3. Append one object to `videos` and set `video_count` to the new length of `videos`.
 4. Required fields:
@@ -190,7 +192,7 @@ There is no backend. Edit the catalog, open a pull request, and let the Pages wo
    - `youtube_url` exactly `https://www.youtube.com/watch?v=` plus that id
 5. STAT lessons also need `module` (`M01`), `topic` (`T01`), `language` (an id in `languages`), and `language_label` (that language’s label, copied exactly).
 6. Economics Shorts use `collection_slug` `economics-shorts` and a `topic` of `Experimental Economics` or `Game Theory in daily life`. Leave `module`, `language`, and `language_label` null unless a verified value exists. Use the watch URL, not a Shorts URL and not a playlist URL. Copy `duration` when it was verified, and leave it null when it was not. Do not label these Shorts as HeyGen.
-7. LAE What-is uses `collection_slug` `lae-what-is`, a topic of `What is LAE?`, `What is the 1,000-metre band?`, `What is a drone?`, `What is an SUA?`, or `What is an eVTOL?`, and one of its five language ids (`en`, `cmn`, `yue`, `en-bi-hans`, `en-bi-hant`) with that language’s label copied exactly. Do not file these under LAE 101 or under the four STAT language tracks. Leave `duration` null unless a duration was verified. Use the watch URL, not a playlist URL. If the collection description names the topics, keep those names in topic order so the topic pages stay in that order.
+7. LAE What-is uses `collection_slug` `lae-what-is`, a topic of `What is LAE?`, `What is the 1,000-metre band?`, `What is a drone?`, `What is an SUA?`, `What is an eVTOL?`, `What is VLOS?`, `What is BVLOS?`, `What is a vertiport?`, or `What is UTM?`, and one of its five language ids (`en`, `cmn`, `yue`, `en-bi-hans`, `en-bi-hant`) with that language’s label copied exactly. Do not file these under LAE 101 or under the four STAT language tracks. Leave `duration` null unless a duration was verified. Use the watch URL, not a playlist URL. If the collection description names the topics, keep those names in topic order so the topic pages stay in that order.
 8. Optional: `description`, `duration` (`2:14`), `module_title`, `source`. Use `null` or omit anything you do not have. Leave `duration` null when a YouTube duration was not verified.
 9. Micro Cases use `collection_slug` `micro-cases`, a subject topic such as `Accounting` or `Finance`, and one shared catalog id per case. Language ids are `mc-en`, `mc-cmn`, and `mc-yue` with labels `English`, `普通话`, and `廣東話`. Do not file these under the four STAT language tracks. Copy the approved description, including its trailing newline and the localized case page. Do not add a quiz or a duration that was not verified on YouTube. A new subject is a new topic page, such as `/micro-cases/finance/`, from the same template.
 10. Tea Shorts use `collection_slug` `tea-shorts`. One topic is one lesson: give every language recording of that topic the same catalog `id` and the same `topic` (`T01`, then `T02` through `T07`). Use language ids `tea-en`, `tea-cmn`, and `tea-yue` with labels `English`, `普通话`, and `粵語`. Do not file these under the four STAT language tracks. Copy the public YouTube description exactly, including whether it has a trailing newline. Leave `duration` null unless a hosted YouTube duration was verified. Do not add a quiz or a playlist URL. Use the watch URL. A later topic does not need a new page template: `/collections/tea-shorts/`, `/tea-shorts/{topic}/`, the homepage tile, and the portrait Shorts layout are generated from the catalog. Leave `thumbnail` unset when `https://i.ytimg.com/vi/{id}/oardefault.jpg` returns 200. When it does not, set `thumbnail` to another i.ytimg filename that does (`hq720.jpg`, `maxresdefault.jpg`, `sddefault.jpg`, or `hqdefault.jpg`). The dist check requests that URL and requires HTTP 200. Do not rely on an img onerror handler: a missing YouTube thumbnail is still an image body. Update `video_count`, the README counts, and the lesson-count checks in the same edit.
@@ -227,4 +229,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 465 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 485 videos.

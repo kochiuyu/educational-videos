@@ -570,6 +570,27 @@ export function assertPreviewMarkup(pages, catalog) {
     if (tea07Page.includes(id)) bad(`Tea Shorts T07 includes excluded id ${id}`);
   }
 
+  const whatTopics = [
+    ['lae-what-is/what-is-vlos/index.html', ['-aF6qmYkNRY', 'ca28u2HeYUk', 'kyr79i-SIHs', 'PrlRtErUMII', 'r0vAlj3Zglg'], 'What is VLOS?'],
+    ['lae-what-is/what-is-bvlos/index.html', ['Nx0gEoqzLaQ', '_JJs7Uwg2p0', 'IL1SgQ8Gga4', 'W3P5YxE2_yk', 'rqXaXBDKAv8'], 'What is BVLOS?'],
+    ['lae-what-is/what-is-a-vertiport/index.html', ['oxncNq1XzQk', 'WM0BJdXehVA', 'S18Wfme7dEA', 'UIYJfUe4-PE', 'JaDc20_5eec'], 'What is a vertiport?'],
+    ['lae-what-is/what-is-utm/index.html', ['_bF_2tSWIeU', 'LXW6APB-PRE', 'BiRysSrARHw', 'wqDLVZtt-ZU', 'DGa4MiMWf9U'], 'What is UTM?'],
+  ];
+  for (const [rel, ids, topic] of whatTopics) {
+    const page = pages.get(rel) ?? '';
+    const previews = page.match(/data-preview="/g) ?? [];
+    if (previews.length !== ids.length) bad(`${topic} has ${previews.length} previews for ${ids.length} recordings`);
+    if (page.includes('data-portrait="true"') || page.includes('video-card portrait')) {
+      bad(`${topic} recordings are marked as portrait Shorts`);
+    }
+    for (const id of ids) {
+      if (!page.includes(`data-preview="${id}"`)) bad(`${topic} cannot preview ${id}`);
+      if (!page.includes(`href="/educational-videos/videos/${id}/"`)) bad(`${topic} title link for ${id} is missing`);
+      if (!page.includes(`/vi/${id}/hq720.jpg`)) bad(`${topic} cover for ${id} is not hq720.jpg`);
+      if (page.includes(`/vi/${id}/oardefault.jpg`)) bad(`${topic} cover for ${id} uses oardefault.jpg`);
+    }
+  }
+
   const accounting = pages.get('micro-cases/accounting/index.html') ?? '';
   const caseIds = ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', '1Qik16ZYE14', 'WjCDkMI3uZc', 'LADYnu4OCug', 'kc97t9pCO-I', 'heYTMobTncY', 'l5ug7pz-ZrM', 'j1Mqyo9azI0', 'clafASuRNBg', 'p98piMHwA8Y', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk'];
   const casePreviews = accounting.match(/data-preview="/g) ?? [];

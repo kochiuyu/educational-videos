@@ -687,6 +687,16 @@ for (const collection of catalog.collections) {
 }
 const laePage = byRel.get('collections/lae-what-is/index.html') ?? '';
 if (!laePage.includes('>Companion site<')) fail('LAE collection page dropped the companion link');
+for (const [topic, slug] of [
+  ['What is VLOS?', 'what-is-vlos'],
+  ['What is BVLOS?', 'what-is-bvlos'],
+  ['What is a vertiport?', 'what-is-a-vertiport'],
+  ['What is UTM?', 'what-is-utm'],
+]) {
+  if (!home.includes(`lae-what-is/${slug}/`)) fail(`home page is missing ${topic}`);
+  if (!searchPage.includes(`>${topic}</option>`)) fail(`search topic filter is missing ${topic}`);
+  if (!laePage.includes(topic)) fail(`LAE What-is page dropped ${topic}`);
+}
 const microPage = byRel.get('collections/micro-cases/index.html') ?? '';
 if (!microPage.includes('>Micro Cases collection<')) fail('Micro Cases page dropped the collection link');
 if (!home.includes('micro-cases/accounting/')) fail('home page is missing the Accounting case group');
