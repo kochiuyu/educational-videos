@@ -177,6 +177,45 @@ for (const [id, group] of whatIds) {
   if (topics.size !== 1) fail(`LAE What-is id ${id} spans more than one topic.`);
   if (languages.size !== group.length) fail(`LAE What-is id ${id} repeats a language.`);
 }
+const whatLaterExpected = [
+  ['LAE-WHAT-T06', 'What is VLOS?', 'en', 'English', '-aF6qmYkNRY', 'LAE What-is 06 · What is VLOS? (English)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T06', 'What is VLOS?', 'cmn', '普通话', 'ca28u2HeYUk', 'LAE What-is 06 · 什么是 VLOS？（普通话）', 'aad62a6f9f07214319c7d9411643beca5476a30017980738c055b5745a2e396a'],
+  ['LAE-WHAT-T06', 'What is VLOS?', 'yue', '粵語', 'kyr79i-SIHs', 'LAE What-is 06 · 咩係 VLOS？（粵語）', 'da48c9283e413fbcb349827b8e58e07e386c7c94266d397e29facda7440c7660'],
+  ['LAE-WHAT-T06', 'What is VLOS?', 'en-bi-hans', 'English narration · bilingual slides 中英 · 简体', 'PrlRtErUMII', 'LAE What-is 06 · What is VLOS? (English narration · bilingual slides 中英 · 简体)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T06', 'What is VLOS?', 'en-bi-hant', 'English narration · bilingual slides 中英 · 繁體', 'r0vAlj3Zglg', 'LAE What-is 06 · What is VLOS? (English narration · bilingual slides 中英 · 繁體)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T07', 'What is BVLOS?', 'en', 'English', 'Nx0gEoqzLaQ', 'LAE What-is 07 · What is BVLOS? (English)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T07', 'What is BVLOS?', 'cmn', '普通话', '_JJs7Uwg2p0', 'LAE What-is 07 · 什么是 BVLOS？（普通话）', 'aad62a6f9f07214319c7d9411643beca5476a30017980738c055b5745a2e396a'],
+  ['LAE-WHAT-T07', 'What is BVLOS?', 'yue', '粵語', 'IL1SgQ8Gga4', 'LAE What-is 07 · 咩係 BVLOS？（粵語）', 'da48c9283e413fbcb349827b8e58e07e386c7c94266d397e29facda7440c7660'],
+  ['LAE-WHAT-T07', 'What is BVLOS?', 'en-bi-hans', 'English narration · bilingual slides 中英 · 简体', 'W3P5YxE2_yk', 'LAE What-is 07 · What is BVLOS? (English narration · bilingual slides 中英 · 简体)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T07', 'What is BVLOS?', 'en-bi-hant', 'English narration · bilingual slides 中英 · 繁體', 'rqXaXBDKAv8', 'LAE What-is 07 · What is BVLOS? (English narration · bilingual slides 中英 · 繁體)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T08', 'What is a vertiport?', 'en', 'English', 'oxncNq1XzQk', 'LAE What-is 08 · What is a vertiport? (English)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T08', 'What is a vertiport?', 'cmn', '普通话', 'WM0BJdXehVA', 'LAE What-is 08 · 什么是 vertiport？（普通话）', 'aad62a6f9f07214319c7d9411643beca5476a30017980738c055b5745a2e396a'],
+  ['LAE-WHAT-T08', 'What is a vertiport?', 'yue', '粵語', 'S18Wfme7dEA', 'LAE What-is 08 · 咩係 vertiport？（粵語）', 'da48c9283e413fbcb349827b8e58e07e386c7c94266d397e29facda7440c7660'],
+  ['LAE-WHAT-T08', 'What is a vertiport?', 'en-bi-hans', 'English narration · bilingual slides 中英 · 简体', 'UIYJfUe4-PE', 'LAE What-is 08 · What is a vertiport? (English narration · bilingual slides 中英 · 简体)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T08', 'What is a vertiport?', 'en-bi-hant', 'English narration · bilingual slides 中英 · 繁體', 'JaDc20_5eec', 'LAE What-is 08 · What is a vertiport? (English narration · bilingual slides 中英 · 繁體)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T09', 'What is UTM?', 'en', 'English', '_bF_2tSWIeU', 'LAE What-is 09 · What is UTM? (English)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T09', 'What is UTM?', 'cmn', '普通话', 'LXW6APB-PRE', 'LAE What-is 09 · 什么是 UTM？（普通话）', 'aad62a6f9f07214319c7d9411643beca5476a30017980738c055b5745a2e396a'],
+  ['LAE-WHAT-T09', 'What is UTM?', 'yue', '粵語', 'BiRysSrARHw', 'LAE What-is 09 · 咩係 UTM？（粵語）', 'da48c9283e413fbcb349827b8e58e07e386c7c94266d397e29facda7440c7660'],
+  ['LAE-WHAT-T09', 'What is UTM?', 'en-bi-hans', 'English narration · bilingual slides 中英 · 简体', 'wqDLVZtt-ZU', 'LAE What-is 09 · What is UTM? (English narration · bilingual slides 中英 · 简体)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+  ['LAE-WHAT-T09', 'What is UTM?', 'en-bi-hant', 'English narration · bilingual slides 中英 · 繁體', 'DGa4MiMWf9U', 'LAE What-is 09 · What is UTM? (English narration · bilingual slides 中英 · 繁體)', 'f4187f9547a9a5814f90f490140552ff3c7d73b01f4895fe558dc9a65b1b35f9'],
+];
+const whatById = new Map(what.map((video) => [video.youtube_id, video]));
+for (const [id, topic, language, label, youtubeId, title, digest] of whatLaterExpected) {
+  const video = whatById.get(youtubeId);
+  if (!video) fail(`LAE What-is recording ${youtubeId} is missing.`);
+  else if (
+    video.id !== id ||
+    video.topic !== topic ||
+    video.language !== language ||
+    video.language_label !== label ||
+    video.title !== title ||
+    video.duration !== null ||
+    video.thumbnail != null ||
+    crypto.createHash('sha256').update(video.description ?? '').digest('hex') !== digest
+  ) {
+    fail(`LAE What-is recording ${youtubeId} does not match the official T06–T09 catalog row.`);
+  }
+}
 
 const lae = catalog.videos.filter((video) => video.collection_slug === 'lae-101');
 if (summary.byCollection['lae-101'].lessons !== lae.length) {
@@ -294,8 +333,8 @@ const financeLessonIds = new Set(
 if (accountingLessonIds.size !== 14 || financeLessonIds.size !== 10) {
   fail('Micro Cases must stay at fourteen Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 149 || summary.versions !== 465) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 149 and 465.`);
+if (summary.lessons !== 153 || summary.versions !== 485) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 153 and 485.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -303,7 +342,7 @@ if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection[
 for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
-  ['lae-what-is', 5, 25],
+  ['lae-what-is', 9, 45],
   ['micro-cases', 24, 72],
 ]) {
   const row = summary.byCollection[slug];
