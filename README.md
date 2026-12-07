@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-07** (Asia/Hong_Kong): **488** videos, **154** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-07** (Asia/Hong_Kong): **491** videos, **155** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 25 | 75 |
+| Micro Cases | 26 | 78 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -82,6 +82,8 @@ ACC-13, Cheaper material. A dearer batch?, is the thirteenth Accounting case. It
 ACC-14, An invoice issued. Cash likely?, is the fourteenth Accounting case. Its three landscape recordings are English (`0hhMFjvS-Gw`, https://kochiuyu.github.io/micro-cases/an-invoice-not-a-receipt.html), 普通话 (`4_Pgoj9pp2w`, https://kochiuyu.github.io/micro-cases/zh-cn/an-invoice-not-a-receipt.html), and 廣東話 (`zZKMWGs-Jjk`, https://kochiuyu.github.io/micro-cases/zh-hk/an-invoice-not-a-receipt.html). They share catalog id `ACC-14`. Each description is the official description text, including one trailing newline, and links that language’s `an-invoice-not-a-receipt.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 4 Dec 2026.
 
 ACC-15, A profit. Where did the cash go?, is the fifteenth Accounting case. Its three landscape recordings are English (`uo2rHe_bhVA`, https://kochiuyu.github.io/micro-cases/profit-not-cash.html), 普通话 (`aXCDWeyfSLQ`, https://kochiuyu.github.io/micro-cases/zh-cn/profit-not-cash.html), and 廣東話 (`_ayoNtJg4h4`, https://kochiuyu.github.io/micro-cases/zh-hk/profit-not-cash.html). They share catalog id `ACC-15`. Each description is the official description text, including one trailing newline, and links that language’s `profit-not-cash.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 7 Dec 2026, Hong Kong time.
+
+ACC-16, A small payment. An important correction?, is the sixteenth Accounting case. Its three landscape recordings are English (`rwm7ZNMBrLU`, https://kochiuyu.github.io/micro-cases/small-but-in-the-note.html), 普通话 (`irO-CCyPiVw`, https://kochiuyu.github.io/micro-cases/zh-cn/small-but-in-the-note.html), and 廣東話 (`A9iS3ILI77o`, https://kochiuyu.github.io/micro-cases/zh-hk/small-but-in-the-note.html). They share catalog id `ACC-16`. Each description is the official description text, including one trailing newline, and links that language’s `small-but-in-the-note.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 7 Dec 2026, Hong Kong time.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -231,4 +233,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 488 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 491 videos.
