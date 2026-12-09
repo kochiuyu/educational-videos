@@ -342,6 +342,9 @@ for (const video of catalog.videos) {
       '0hhMFjvS-Gw': 'https://kochiuyu.github.io/micro-cases/an-invoice-not-a-receipt.html',
       '4_Pgoj9pp2w': 'https://kochiuyu.github.io/micro-cases/zh-cn/an-invoice-not-a-receipt.html',
       'zZKMWGs-Jjk': 'https://kochiuyu.github.io/micro-cases/zh-hk/an-invoice-not-a-receipt.html',
+      uo2rHe_bhVA: 'https://kochiuyu.github.io/micro-cases/profit-not-cash.html',
+      aXCDWeyfSLQ: 'https://kochiuyu.github.io/micro-cases/zh-cn/profit-not-cash.html',
+      _ayoNtJg4h4: 'https://kochiuyu.github.io/micro-cases/zh-hk/profit-not-cash.html',
       'GA8-62W4ptQ': 'https://kochiuyu.github.io/micro-cases/match.html',
       'r8poa-aQMtc': 'https://kochiuyu.github.io/micro-cases/zh-cn/match.html',
       xqgkTiDSTv4: 'https://kochiuyu.github.io/micro-cases/zh-hk/match.html',
@@ -573,15 +576,15 @@ function assertLanguageFilter(rel, html) {
 
 const accountingHtml = byRel.get('micro-cases/accounting/index.html') ?? '';
 const accountingRows = [...accountingHtml.matchAll(/<li\b[^>]*\bdata-lang-group="[^"]*"[^>]*>/g)];
-if (accountingRows.length !== 42) {
-  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 42`);
+if (accountingRows.length !== 45) {
+  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 45`);
 }
 for (const row of accountingRows) {
   if (/\shidden(?:="[^"]*")?(?=[\s>])/.test(row[0])) {
     fail('Accounting page hides a recording before JavaScript runs');
   }
 }
-for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk']) {
+for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk', 'uo2rHe_bhVA', 'aXCDWeyfSLQ', '_ayoNtJg4h4']) {
   if (!accountingHtml.includes(`data-preview="${id}"`)) {
     fail(`Accounting static HTML is missing ${id}`);
   }
