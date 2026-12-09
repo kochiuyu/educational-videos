@@ -348,6 +348,12 @@ for (const video of catalog.videos) {
       rwm7ZNMBrLU: 'https://kochiuyu.github.io/micro-cases/small-but-in-the-note.html',
       'irO-CCyPiVw': 'https://kochiuyu.github.io/micro-cases/zh-cn/small-but-in-the-note.html',
       A9iS3ILI77o: 'https://kochiuyu.github.io/micro-cases/zh-hk/small-but-in-the-note.html',
+      'PuV-iRdb0o0': 'https://kochiuyu.github.io/micro-cases/coverage-is-not-a-population.html',
+      '478QCGxI_xw': 'https://kochiuyu.github.io/micro-cases/zh-cn/coverage-is-not-a-population.html',
+      vlQKNFvAwXo: 'https://kochiuyu.github.io/micro-cases/zh-hk/coverage-is-not-a-population.html',
+      'Ro-2-CrzNls': 'https://kochiuyu.github.io/micro-cases/one-target-two-views.html',
+      dv1N5ei3Enk: 'https://kochiuyu.github.io/micro-cases/zh-cn/one-target-two-views.html',
+      alwetlMcdLw: 'https://kochiuyu.github.io/micro-cases/zh-hk/one-target-two-views.html',
       'GA8-62W4ptQ': 'https://kochiuyu.github.io/micro-cases/match.html',
       'r8poa-aQMtc': 'https://kochiuyu.github.io/micro-cases/zh-cn/match.html',
       xqgkTiDSTv4: 'https://kochiuyu.github.io/micro-cases/zh-hk/match.html',
@@ -579,15 +585,15 @@ function assertLanguageFilter(rel, html) {
 
 const accountingHtml = byRel.get('micro-cases/accounting/index.html') ?? '';
 const accountingRows = [...accountingHtml.matchAll(/<li\b[^>]*\bdata-lang-group="[^"]*"[^>]*>/g)];
-if (accountingRows.length !== 48) {
-  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 48`);
+if (accountingRows.length !== 54) {
+  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 54`);
 }
 for (const row of accountingRows) {
   if (/\shidden(?:="[^"]*")?(?=[\s>])/.test(row[0])) {
     fail('Accounting page hides a recording before JavaScript runs');
   }
 }
-for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk', 'uo2rHe_bhVA', 'aXCDWeyfSLQ', '_ayoNtJg4h4', 'rwm7ZNMBrLU', 'irO-CCyPiVw', 'A9iS3ILI77o']) {
+for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk', 'uo2rHe_bhVA', 'aXCDWeyfSLQ', '_ayoNtJg4h4', 'rwm7ZNMBrLU', 'irO-CCyPiVw', 'A9iS3ILI77o', 'PuV-iRdb0o0', '478QCGxI_xw', 'vlQKNFvAwXo', 'Ro-2-CrzNls', 'dv1N5ei3Enk', 'alwetlMcdLw']) {
   if (!accountingHtml.includes(`data-preview="${id}"`)) {
     fail(`Accounting static HTML is missing ${id}`);
   }

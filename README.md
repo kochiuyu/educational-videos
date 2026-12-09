@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-07** (Asia/Hong_Kong): **491** videos, **155** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-09** (Asia/Hong_Kong): **497** videos, **157** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 26 | 78 |
+| Micro Cases | 28 | 84 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -84,6 +84,10 @@ ACC-14, An invoice issued. Cash likely?, is the fourteenth Accounting case. Its 
 ACC-15, A profit. Where did the cash go?, is the fifteenth Accounting case. Its three landscape recordings are English (`uo2rHe_bhVA`, https://kochiuyu.github.io/micro-cases/profit-not-cash.html), 普通话 (`aXCDWeyfSLQ`, https://kochiuyu.github.io/micro-cases/zh-cn/profit-not-cash.html), and 廣東話 (`_ayoNtJg4h4`, https://kochiuyu.github.io/micro-cases/zh-hk/profit-not-cash.html). They share catalog id `ACC-15`. Each description is the official description text, including one trailing newline, and links that language’s `profit-not-cash.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 7 Dec 2026, Hong Kong time.
 
 ACC-16, A small payment. An important correction?, is the sixteenth Accounting case. Its three landscape recordings are English (`rwm7ZNMBrLU`, https://kochiuyu.github.io/micro-cases/small-but-in-the-note.html), 普通话 (`irO-CCyPiVw`, https://kochiuyu.github.io/micro-cases/zh-cn/small-but-in-the-note.html), and 廣東話 (`A9iS3ILI77o`, https://kochiuyu.github.io/micro-cases/zh-hk/small-but-in-the-note.html). They share catalog id `ACC-16`. Each description is the official description text, including one trailing newline, and links that language’s `small-but-in-the-note.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was reported from ytInitialPlayerResponse on 7 Dec 2026, Hong Kong time.
+
+ACC-17, Most of the value. Enough of the evidence?, is the seventeenth Accounting case. Its three landscape recordings are English (`PuV-iRdb0o0`, https://kochiuyu.github.io/micro-cases/coverage-is-not-a-population.html), 普通话 (`478QCGxI_xw`, https://kochiuyu.github.io/micro-cases/zh-cn/coverage-is-not-a-population.html), and 廣東話 (`vlQKNFvAwXo`, https://kochiuyu.github.io/micro-cases/zh-hk/coverage-is-not-a-population.html). They share catalog id `ACC-17`. Each description is the official description text, including one trailing newline, and links that language’s `coverage-is-not-a-population.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 9 Dec 2026, Hong Kong time.
+
+ACC-18, Keep the budget. Update the forecast?, is the eighteenth Accounting case. Its three landscape recordings are English (`Ro-2-CrzNls`, https://kochiuyu.github.io/micro-cases/one-target-two-views.html), 普通话 (`dv1N5ei3Enk`, https://kochiuyu.github.io/micro-cases/zh-cn/one-target-two-views.html), and 廣東話 (`alwetlMcdLw`, https://kochiuyu.github.io/micro-cases/zh-hk/one-target-two-views.html). They share catalog id `ACC-18`. Each description is the official description text, including one trailing newline, and links that language’s `one-target-two-views.html` page. The Cantonese description uses the official text, including traditional 董事會紀要. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 9 Dec 2026, Hong Kong time.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -233,4 +237,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 491 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 497 videos.
