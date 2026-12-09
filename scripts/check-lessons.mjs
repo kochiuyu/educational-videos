@@ -321,8 +321,8 @@ const accExpected = [
 ];
 const acc = catalog.videos.filter((item) => item.id === 'ACC-01');
 if (acc.length !== 3) fail('ACC-01 must stay one lesson with three recordings.');
-if (summary.byCollection['micro-cases']?.lessons !== 25 || summary.byCollection['micro-cases']?.versions !== 75) {
-  fail('Micro Cases must be twenty-five lessons and seventy-five recordings.');
+if (summary.byCollection['micro-cases']?.lessons !== 26 || summary.byCollection['micro-cases']?.versions !== 78) {
+  fail('Micro Cases must be twenty-six lessons and seventy-eight recordings.');
 }
 const accountingLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Accounting').map((item) => item.id),
@@ -330,11 +330,11 @@ const accountingLessonIds = new Set(
 const financeLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Finance').map((item) => item.id),
 );
-if (accountingLessonIds.size !== 15 || financeLessonIds.size !== 10) {
-  fail('Micro Cases must stay at fifteen Accounting lessons and ten Finance lessons.');
+if (accountingLessonIds.size !== 16 || financeLessonIds.size !== 10) {
+  fail('Micro Cases must stay at sixteen Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 154 || summary.versions !== 488) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 154 and 488.`);
+if (summary.lessons !== 155 || summary.versions !== 491) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 155 and 491.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -343,7 +343,7 @@ for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
   ['lae-what-is', 9, 45],
-  ['micro-cases', 25, 75],
+  ['micro-cases', 26, 78],
 ]) {
   const row = summary.byCollection[slug];
   if (row?.lessons !== lessons || row?.versions !== versions) {
@@ -1446,11 +1446,37 @@ const acc15Expected = [
     sha256: 'eac392b08671ead03027d91d969c5495b69af227f84445635738c51b22bfc79c',
   },
 ];
+const acc16Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'rwm7ZNMBrLU',
+    title: 'ACC-16 · A small payment. An important correction? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/small-but-in-the-note.html',
+    sha256: '0ed9e9fc71ddef352a021398e5635248492c2b31180a9eacca1d5e3aae102eab',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'irO-CCyPiVw',
+    title: 'ACC-16 · 付款金额不大，还需要更正吗？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/small-but-in-the-note.html',
+    sha256: '683254fe7c7a7e6fe1593781291c7b0c149b7741409bdce021a995396af9126c',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'A9iS3ILI77o',
+    title: 'ACC-16 · 款項小，更正也不重要嗎？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/small-but-in-the-note.html',
+    sha256: 'c957975e4a791136f99f5af6fe5e2cffa32075fb3b4acf53a4bcd198a2f3de81',
+  },
+];
 const acc04 = catalog.videos.filter((item) => item.id === 'ACC-04');
 if (acc04.length !== 3) fail('ACC-04 must be one lesson with three recordings.');
 if (
   microIds.join(',') !==
-  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
+  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...acc16Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
     .map((item) => item.youtube_id)
     .join(',')
 ) {
@@ -1523,7 +1549,7 @@ for (const [caseId, expectedRows] of [
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected]]) {
+for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected], ['ACC-16', acc16Expected]]) {
   const rows = catalog.videos.filter((item) => item.id === caseId);
   if (rows.length !== 3) fail(`${caseId} must be one lesson with three recordings.`);
   for (const expected of expectedRows) {
