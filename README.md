@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-09** (Asia/Hong_Kong): **497** videos, **157** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-11** (Asia/Hong_Kong): **503** videos, **159** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 28 | 84 |
+| Micro Cases | 30 | 90 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -88,6 +88,10 @@ ACC-16, A small payment. An important correction?, is the sixteenth Accounting c
 ACC-17, Most of the value. Enough of the evidence?, is the seventeenth Accounting case. Its three landscape recordings are English (`PuV-iRdb0o0`, https://kochiuyu.github.io/micro-cases/coverage-is-not-a-population.html), 普通话 (`478QCGxI_xw`, https://kochiuyu.github.io/micro-cases/zh-cn/coverage-is-not-a-population.html), and 廣東話 (`vlQKNFvAwXo`, https://kochiuyu.github.io/micro-cases/zh-hk/coverage-is-not-a-population.html). They share catalog id `ACC-17`. Each description is the official description text, including one trailing newline, and links that language’s `coverage-is-not-a-population.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 9 Dec 2026, Hong Kong time.
 
 ACC-18, Keep the budget. Update the forecast?, is the eighteenth Accounting case. Its three landscape recordings are English (`Ro-2-CrzNls`, https://kochiuyu.github.io/micro-cases/one-target-two-views.html), 普通话 (`dv1N5ei3Enk`, https://kochiuyu.github.io/micro-cases/zh-cn/one-target-two-views.html), and 廣東話 (`alwetlMcdLw`, https://kochiuyu.github.io/micro-cases/zh-hk/one-target-two-views.html). They share catalog id `ACC-18`. Each description is the official description text, including one trailing newline, and links that language’s `one-target-two-views.html` page. The Cantonese description uses the official text, including traditional 董事會紀要. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 9 Dec 2026, Hong Kong time.
+
+ACC-19, A lower return. A better investment?, is the nineteenth Accounting case. Its three landscape recordings are English (`SsH2jtuN9x4`, https://kochiuyu.github.io/micro-cases/lower-return-better-investment.html), 普通话 (`BM_7Ds-lNyE`, https://kochiuyu.github.io/micro-cases/zh-cn/lower-return-better-investment.html), and 廣東話 (`qq_oMz8gZF0`, https://kochiuyu.github.io/micro-cases/zh-hk/lower-return-better-investment.html). They share catalog id `ACC-19`. The Mandarin title uses 报酬率. Each description is the official description text, including one trailing newline, and links that language’s `lower-return-better-investment.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 11 Dec 2026, Hong Kong time. Each public description matched the official file except that YouTube omits the file's trailing newline.
+
+ACC-20, An internal price. Two sensible refusals?, is the twentieth Accounting case. Its three landscape recordings are English (`qi3zwiYy-Us`, https://kochiuyu.github.io/micro-cases/internal-price-two-refusals.html), 普通话 (`q6QQJCM4DmE`, https://kochiuyu.github.io/micro-cases/zh-cn/internal-price-two-refusals.html), and 廣東話 (`KZ2yXmrs-Ig`, https://kochiuyu.github.io/micro-cases/zh-hk/internal-price-two-refusals.html). They share catalog id `ACC-20`. Each description is the official description text, including one trailing newline, and links that language’s `internal-price-two-refusals.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on the watch page on 11 Dec 2026, Hong Kong time. Each public description matched the official file except that YouTube omits the file's trailing newline. The Cantonese watch page first returned a bot interstitial, then a cookie-jar retry returned the public player response.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -237,4 +241,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 497 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 503 videos.
