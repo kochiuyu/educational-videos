@@ -12,14 +12,12 @@ import {
   siteTitle,
   statModuleIds,
   videoCount,
-  videosInCollection,
   videosInModule,
   videosInTrack,
   moduleTitles,
   topicsInCollection,
-  type Video,
 } from '../data/catalog';
-import { href, isPortraitCollection, topicSlug, trackSlug } from '../lib/urls';
+import { href, topicSlug, trackSlug } from '../lib/urls';
 import { moduleCover } from '../lib/stat-lesson';
 import { moduleTitleLang } from '../lib/text';
 import { collectionCardCopy } from '../../scripts/reader-copy.mjs';
@@ -34,17 +32,47 @@ const laeWhatTopics = topicsInCollection('lae-what-is');
 const microTopics = topicsInCollection('micro-cases');
 const teaTopics = topicsInCollection('tea-shorts');
 
-function collectionCover(slug: string): Video | undefined {
-  if (slug === 'stat-lessons') {
-    const firstModule = statModuleIds()[0];
-    return firstModule ? moduleCover(firstModule) : undefined;
-  }
-  return videosInCollection(slug)[0];
-}
+const icons: Record<string,string> = {
+  'stat-lessons': 'M4 4v16h17M8 16v-4m5 4V5m5 11V9',
+  'lae-101': 'M2 10l20-7-7 19-4-8-9-4zM11 14L22 3',
+  'lae-what-is': 'M4 5h16v12H9l-5 4zM10 9a2 2 0 1 1 3 2l-1 1m0 2v.2',
+  'economics-shorts': 'M3 18l6-7 4 3 8-9m-6 0h6v6',
+  'micro-cases': 'M3 7h18v13H3zM8 7V4h8v3M3 12q9 4 18 0m-9 1v3',
+  'tea-shorts': 'M3 9h14v5a7 6 0 0 1-14 0zM17 10h2a3 3 0 0 1 0 6h-2M7 6Q5 4 7 2m5 4q-2-2 0-4'
+};
 ---
 
 <Base title={`${siteTitle} · ${owner}`} description={description} current="home">
   <header class="page-intro home-hero">
+    <svg class="harbour" aria-hidden="true" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#8ed4c8"/><stop offset="1" stop-color="#399297"/></linearGradient>
+    <pattern id="glass" width="7" height="8" patternUnits="userSpaceOnUse"><path d="M0 2h4" stroke="#c3ece2" stroke-opacity=".56" stroke-width="2"/></pattern>
+  </defs>
+  <circle cx="402" cy="117" r="78" fill="#ffad64"/>
+  <path d="M274 94h102m-61-9h41m100 43h82m-95 8h49M203 139h62" stroke="#fff7d9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M78 215 166 166 214 172 284 128 303 132 359 103 425 150 481 134 550 87 600 111V241H78" fill="#81b9b3"/>
+  <path d="M35 239 179 188 220 194 274 155 302 171 376 139 406 160 511 121 546 138 600 112V246H35" fill="#4b9398"/>
+  <path fill="#347981" d="M129 234v-37h29v-20h21v57h14v-62h31v47h22v-72h29v67h8v-34h45v54h31v-60h24v40h26v-53h16v-17h27v90h23v-44h64v-39h40v83z"/>
+  <path fill="#175065" d="M168 238v-31h20v-19h16v50h16v-43h19v43h38v-65l18-14v-28l19-15v122h14v-37h26v37h19v-17h34v17h49v-74h25v74h16V104q14-25 28 0l4 134h11v-52h15v-26h31v78z"/>
+  <path d="M277 173l37 32-37 32m37-121v89l-37-32 37-29m-19-13v-30m19 15V86M503 103l-1 129m9-136v139m8-130 4 130" stroke="#98d1c5" fill="none" stroke-width="1.6"/>
+  <path d="M170 210h30v25h-30zM330 206h21v29h-21zM459 168h20v67h-20zM558 163h28v72h-28z" fill="url(#glass)"/>
+  <path d="M0 320Q80 234 217 234h383v86H0" fill="url(#water)"/>
+  <path d="M22 314Q100 246 249 246h351M107 279h95m59-21h65m125 2h115m-59 27h68M57 307h167m66-21h88m-105 13h65m69 6h45" stroke="#c3eee0" stroke-width="2" fill="none"/>
+  <path d="M80 235q60-20 140-9l38 15-129 10z" fill="#16475c"/>
+  <g transform="translate(332 118)">
+    <path d="M6 142h134l-20 12H28z" fill="#103344"/>
+    <path d="M0 134q87 13 146-5l-9 15H11z" fill="#672f32"/>
+    <path d="M28 137v-13h80v11z" fill="#ffca78"/>
+    <path d="M69 139V-13m39 145V32M23 134V61" stroke="#153d48" stroke-width="3"/>
+    <path d="M70-7Q24 4 22 60q-1 27 20 62l42-8Q63 45 70-7M111 37Q83 42 85 75l14 44 31-8q-21-41-19-74M22 66Q-5 79 0 109l9 16 25-4z" fill="#d94932"/>
+    <path d="M70-7Q24 4 22 60q-1 27 20 62l-4-46Q37 20 70-7M111 37Q83 42 85 75l14 44Q88 55 111 37" fill="#ff7849"/>
+    <path d="M42 10l26 13M30 29l39 12M24 50l47 9M22 70l52 6M26 89l52 3m-45 15 48-2m9-49 22 6M86 74l31 5M92 96h30M2 89l24 4M0 108h31" stroke="#852d2a" stroke-width="1.6" fill="none"/>
+    <path d="M21 158h105m-83 7h46m-35 7h58" stroke="#205866" stroke-width="3"/>
+  </g>
+  <path d="M188 76q11-3 16 6 4-12 16-13m17-21q8-1 12 5 3-9 12-9m-3 49q9-2 13 5 4-10 13-10" fill="none" stroke="#16475c" stroke-linecap="round" stroke-width="2.5"/>
+</svg>
+    <div class="intro-copy">
     <h1>Lesson catalog</h1>
     <p class="lede" id="catalog-counts">
       {lessonSummary.lessons} distinct lessons. {videoCount} recordings, including language versions.
@@ -52,13 +80,14 @@ function collectionCover(slug: string): Video | undefined {
 
     <form class="home-search" role="search" action={href('search')} method="get">
       <div class="field">
-        <label for="home-q">Search the catalog</label>
-        <input id="home-q" name="q" type="search" autocomplete="off" enterkeyhint="search" />
+        <label class="sr-only" for="home-q">Search the catalog</label>
+        <input id="home-q" placeholder="Search lessons or topics" name="q" type="search" autocomplete="off" enterkeyhint="search" />
       </div>
       <button type="submit">Search</button>
     </form>
     <a class="jump" href="#channel">New lessons ↓</a>
-    <a class="jump" href={href('archive')}>Browse the YouTube teaching archive →</a>
+    <a class="jump" href={href('archive')}>Teaching archive →</a>
+    </div>
   </header>
 
   <section class="section" aria-labelledby="collections-heading">
@@ -67,22 +96,14 @@ function collectionCover(slug: string): Video | undefined {
       {
         collections.map((collection) => {
           const counts = lessonSummary.byCollection[collection.slug];
-          const sample = collectionCover(collection.slug);
-          const portrait = isPortraitCollection(collection.slug);
           return (
             <li>
               <a class="sheet-link" href={href(`collections/${collection.slug}`)}>
-                {
-                  sample && (
-                    <CardThumb
-                      youtubeId={sample.youtube_id}
-                      collection={collection.slug}
-                      frame={portrait ? 'mat' : 'wide'}
-                      eager
-                    />
-                  )
-                }
-                <h3>{collection.name}</h3>
+                <div class="subject-line">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={icons[collection.slug]} /></svg>
+                  <h3>{collection.name}</h3>
+                  <span aria-hidden="true">→</span>
+                </div>
                 <p>{collectionCardCopy(collection)}</p>
                 <p class="count">{formatLessonCount(counts.lessons, counts.versions)}</p>
               </a>
@@ -263,28 +284,3 @@ function collectionCover(slug: string): Video | undefined {
   </section>
 </Base>
 
-<style is:global>
-  body:has(.home-hero) .masthead-inner {padding:.8rem 0;gap:.4rem}
-  body:has(.home-hero) .kicker {display:none}
-  main:has(.home-hero) {padding-top:1rem}
-  main:has(.home-hero) .lang-status {position:absolute;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%)}
-  .home-hero {margin-bottom:0;max-width:48rem}
-  .home-hero .lede, .home-hero h1 {margin:0 0 .5rem}
-  .home-search {margin:.6rem 0;align-items:flex-end}
-  .home-hero .jump {margin-right:1rem;display:inline-block;padding:.55rem 0;font-weight:600}
-  .home-hero + .section {margin-top:.75rem}
-  @media(min-width:58rem) {
-    .collection-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
-  }
-  @media(max-width:48rem) {
-    body:has(.home-hero) .lang-filter {flex:0 1 auto;flex-direction:row;align-items:center;gap:.5rem}
-    body:has(.home-hero) .wordmark {font-size:1.55rem}
-    body:has(.home-hero) .nav-list {flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:.2rem}
-    body:has(.home-hero) .nav-inner {padding-bottom:.25rem}
-    .home-search .field {flex:1 1 7rem}
-    .home-search button {flex:0 0 auto}
-    .collection-grid .sheet-link {display:grid;grid-template-columns:26% 1fr;align-content:start;column-gap:.85rem}
-    .collection-grid .card-thumb {grid-row:1 / 4;align-self:start}
-    .collection-grid .sheet-link > :is(h3,p) {grid-column:2}
-  }
-</style>

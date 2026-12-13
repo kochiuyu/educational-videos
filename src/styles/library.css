@@ -1,0 +1,87 @@
+:root {--paper:#f6f8f6;--ink:#132f35;--muted:#42595e;--sheet:white;--line:#d9e3e0;--link:#07665e;--footer:#eaf0ee;--focus:#bd4a1a}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#0f1e25;--ink:#f1f5f4;--sheet:#192c34;--line:#354a52;--muted:#bbced1;--link:#83ded0;--footer:#13252c;--sheet-hover:#203740;--focus:#ffc17a}
+}
+.masthead {background:var(--sheet);border-bottom:1px solid var(--line);color:var(--ink)}
+.masthead-inner {align-items:center;padding:1rem 0;gap:1rem}
+.masthead a,.masthead summary {color:var(--ink);text-decoration:none}
+.masthead a:focus-visible,.masthead summary:focus-visible,.masthead select:focus-visible {outline-color:var(--focus)}
+.wordmark {display:flex;gap:.6rem;align-items:center;font-size:1.38rem;font-family:var(--sans);font-weight:700;letter-spacing:-.04em}
+.byline {margin:-.2rem 0 0 2.8rem;font-size:.84rem;color:var(--muted)}
+.masthead nav {display:flex;align-items:center;gap:.3rem;font-size:.94rem;font-weight:600}
+.masthead nav a,.browse summary {display:flex;align-items:center;padding:.55rem .75rem;min-height:44px;border-radius:.6rem;cursor:pointer}
+.browse summary::after {content:'';width:.38rem;height:.38rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-.15rem 0 0 .55rem}
+.browse summary::-webkit-details-marker {display:none}
+.masthead nav a:hover,.masthead nav a[aria-current],.browse summary:hover,.browse[open] summary {background:var(--paper);color:var(--link)}
+.browse {position:relative}
+.browse div {position:absolute;top:calc(100% + .35rem);left:0;z-index:6;width:13rem;padding:.4rem;background:var(--sheet);border:1px solid var(--line);border-radius:.8rem;box-shadow:0 12px 32px #001b2726}
+.masthead .lang-filter {flex:0 0 auto;min-width:0}
+.masthead nav .mobile-tracks {display:none}
+.lang-filter label,main:has(.home-hero) .lang-status {position:absolute;overflow:hidden;width:1px;height:1px;min-height:0;clip-path:inset(50%)}
+.masthead .lang-filter select {background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.6rem;font-size:.94rem;min-width:0;width:9rem}
+main {padding-top:1.5rem}
+.home-hero {position:relative;isolation:isolate;overflow:hidden;background:#d9eee9;color:#103d45;border-radius:1.25rem;max-width:none;margin:0}
+.harbour {position:absolute;bottom:0;right:0;width:53%;z-index:-1}
+.intro-copy {padding:clamp(1.4rem,3vw,2.65rem);width:57%}
+.home-hero h1 {font:600 clamp(2.4rem,4.2vw,3.65rem)/1.06 var(--serif);letter-spacing:-.045em;margin:0}
+.home-hero .lede {font-size:1rem;margin:.7rem 0 1.15rem;color:#244f53}
+.home-search {margin:0 0 .45rem;max-width:32rem;flex-wrap:nowrap;gap:.35rem;padding:.3rem;border-radius:.85rem;background:white;box-shadow:0 3px 12px #12443e10}
+.home-search input {border:none;width:100%;background:white;color:#15343b;font-size:1rem;padding:.7rem;border-radius:.55rem;color-scheme:light}
+.home-search button {flex:none;background:#07675f;color:white;border:0;border-radius:.58rem;font-weight:650;padding:0 1.25rem}
+.home-search button:hover {background:#104a50}
+.home-hero .jump {display:inline-block;padding:.6rem 0;margin-right:1rem;font-size:.94rem;font-weight:650;color:#07594e;text-decoration:none}
+.home-hero .jump:hover {text-decoration:underline}
+.home-hero + .section {margin-top:1.6rem}
+.section h2 {letter-spacing:-.025em}
+.collection-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.sheet-link,.channel-list,.video-card {border-radius:1rem;overflow:hidden}
+.collection-grid .sheet-link {padding:1.2rem;gap:.75rem;border:1px solid var(--line)}
+.collection-grid .sheet-link:hover,.collection-grid .sheet-link:focus-visible {border-color:var(--link);box-shadow:0 5px 16px #143e3812}
+.subject-line {display:flex;align-items:center;gap:.75rem}
+.subject-line svg {background:#d7eee5;color:#15655b;border-radius:.8rem;padding:.6rem;width:2.8rem;height:2.8rem;flex:none}
+.collection-grid li:nth-child(2) svg {background:#dbeafa;color:#27558b}
+.collection-grid li:nth-child(3) svg {background:#ffe4cf;color:#8e4115}
+.collection-grid li:nth-child(4) svg {background:#e9e1fb;color:#644196}
+.collection-grid li:nth-child(5) svg {background:#ffe1df;color:#923e43}
+.collection-grid li:nth-child(6) svg {background:#e5edc8;color:#496622}
+.subject-line span {margin-left:auto;color:var(--link);font-size:1.4rem}
+.sheet-link .subject-line h3 {font:680 1.18rem/1.25 var(--sans);letter-spacing:-.02em;text-decoration:none;color:var(--ink);margin:0}
+.collection-grid .sheet-link p {font-size:.96rem;color:var(--muted);line-height:1.5;margin:0}
+.collection-grid .sheet-link .count {margin-top:auto;color:var(--link);font-weight:650;font-size:.88rem}
+#archive-query {border-radius:.7rem;padding:.85rem}
+@media(max-width:69rem){
+ .masthead nav {order:3;width:100%;justify-content:center}
+ .masthead-inner {row-gap:.5rem;padding:.7rem 0}
+ .collection-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .intro-copy {width:64%}
+ .harbour {width:46%}
+}
+@media(max-width:46rem){
+ .masthead nav .mobile-tracks {display:flex}
+ .masthead nav {gap:.15rem;justify-content:space-between;font-size:.85rem}
+ .masthead nav>a:first-child,.masthead nav>a[href*="/tracks/"] {display:none}
+ .masthead nav a,.browse summary {padding:.35rem}
+ .masthead-inner {gap:.3rem}
+ .wordmark {font-size:1.1rem;gap:.4rem}
+ .wordmark svg {width:26px;height:26px}
+ .byline {margin-left:2rem;font-size:.78rem}
+ .masthead .lang-filter select {width:7rem;font-size:.87rem}
+ .intro-copy {width:100%;padding:1.25rem 1rem 7.5rem}
+ .harbour {width:15rem}
+ .home-hero .lede {line-height:1.4;font-size:.94rem;margin:.55rem 0 .9rem}
+ .home-hero .jump {font-size:.86rem;margin-right:.6rem}
+ .home-search button {padding:0 .8rem}
+ .home-search input {padding:.4rem}
+ main {padding-top:.8rem}
+ .collection-grid {grid-template-columns:1fr;gap:.75rem}
+ .collection-grid .sheet-link {padding:1rem;gap:.55rem}
+ .home-hero + .section {margin-top:1rem}
+}
+@media(max-width:23rem){
+ .wordmark svg {display:none}
+ .byline {margin:0}
+ .masthead .lang-filter select {width:6rem}
+ .masthead nav {font-size:.78rem}
+ .home-hero .jump {margin-right:.25rem}
+}
+

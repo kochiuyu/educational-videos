@@ -4,7 +4,7 @@ import { owner, siteTitle } from '../data/catalog';
 import { LANG_PREFS } from '../lib/lang-pref';
 
 interface Props {
-  current?: 'home' | 'stat' | 'lae' | 'what' | 'econ' | 'cases' | 'tea' | 'tracks' | 'search';
+  current?: 'archive' | 'home' | 'stat' | 'lae' | 'what' | 'econ' | 'cases' | 'tea' | 'tracks' | 'search';
 }
 
 const { current } = Astro.props;
@@ -25,11 +25,19 @@ const items = [
 
 <header class="masthead">
   <div class="masthead-inner">
-    <div>
-      <p class="kicker">Public lesson catalog</p>
-      <a class="wordmark" href={href()}>{siteTitle}</a>
+    <div class="brand">
+
+      <a class="wordmark" href={href()}><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#087268"/><path d="M13 9l14 9-14 9z" fill="#fff4da"/></svg>{siteTitle}</a>
       <p class="byline">{owner}</p>
     </div>
+    <nav aria-label="Primary">
+      <a href={href()} aria-current={current==='home'?'page':undefined}>Home</a>
+      <details class="browse">
+        <summary>Collections</summary>
+        <div>{[...items.slice(1,7),items[8]].map(item=><a class:list={[{'mobile-tracks':item.id==='tracks'}]} href={item.href} aria-current={current===item.id?'page':undefined}>{item.label}</a>)}</div>
+      </details>
+      {items.slice(7).map(item=><a href={item.href} aria-current={current===item.id?'page':undefined}>{item.label}</a>)}
+    </nav>
     <form id="lang-filter" class="lang-filter" method="get">
       <label for="site-lang">Language</label>
       <select id="site-lang" name="lang">
@@ -37,17 +45,19 @@ const items = [
       </select>
     </form>
   </div>
-  <nav class="nav-inner" aria-label="Primary">
-    <ul class="nav-list">
-      {
-        items.map((item) => (
-          <li>
-            <a href={item.href} aria-current={current === item.id ? 'page' : undefined}>
-              {item.label}
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-  </nav>
 </header>
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.browse')!;
+  document.addEventListener('click', event => {
+    if (!menu.contains(event.target as Node)) menu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    }
+  });
+  menu.addEventListener('focusout', event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget as Node)) menu.open = false;
+  });
+</script>
