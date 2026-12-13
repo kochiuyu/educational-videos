@@ -1,8 +1,8 @@
 ---
+import ChannelLessons from '../components/ChannelLessons.astro';
 import Base from '../layouts/Base.astro';
 import CardThumb from '../components/CardThumb.astro';
 import {
-  asOf,
   collections,
   formatLessonCount,
   lessonSummary,
@@ -11,7 +11,6 @@ import {
   owner,
   siteTitle,
   statModuleIds,
-  timezone,
   videoCount,
   videosInCollection,
   videosInModule,
@@ -22,10 +21,13 @@ import {
 } from '../data/catalog';
 import { href, isPortraitCollection, topicSlug, trackSlug } from '../lib/urls';
 import { moduleCover } from '../lib/stat-lesson';
-import { catalogDateLine, moduleTitleLang } from '../lib/text';
+import { moduleTitleLang } from '../lib/text';
 import { collectionCardCopy } from '../../scripts/reader-copy.mjs';
 
-const updated = catalogDateLine(asOf, timezone);
+const subjects: Record<string,string> = {
+  M01: 'Descriptive statistics', M02: 'Probability and decisions', M03: 'Probability distributions',
+  M04: 'Sampling and interval estimation', M05: 'Hypothesis testing', M06: 'Regression diagnostics and modelling'
+};
 const description = `Lesson catalog by ${owner}. ${lessonSummary.lessons} distinct lessons. ${videoCount} recordings, including language versions.`;
 const economicsTopics = topicsInCollection('economics-shorts');
 const laeWhatTopics = topicsInCollection('lae-what-is');
@@ -47,7 +49,7 @@ function collectionCover(slug: string): Video | undefined {
     <p class="lede" id="catalog-counts">
       {lessonSummary.lessons} distinct lessons. {videoCount} recordings, including language versions.
     </p>
-    <p class="note">Titles are the published titles. Updated {updated}. {owner}.</p>
+
     <form class="home-search" role="search" action={href('search')} method="get">
       <div class="field">
         <label for="home-q">Search the catalog</label>
@@ -55,6 +57,8 @@ function collectionCover(slug: string): Video | undefined {
       </div>
       <button type="submit">Search</button>
     </form>
+    <a class="jump" href="#channel">New lessons ↓</a>
+    <a class="jump" href={href('archive')}>Browse the YouTube teaching archive →</a>
   </header>
 
   <section class="section" aria-labelledby="collections-heading">
@@ -89,6 +93,8 @@ function collectionCover(slug: string): Video | undefined {
     </ul>
   </section>
 
+  <ChannelLessons />
+
   <section class="section" aria-labelledby="modules-heading">
     <h2 id="modules-heading">STAT modules</h2>
     <p class="note">Open a module to see its lessons in official number order.</p>
@@ -107,6 +113,7 @@ function collectionCover(slug: string): Video | undefined {
                   )
                 }
                 <span class="code">{moduleId}</span>
+                <h3>{subjects[moduleId]}</h3>
                 {
                   titles.map((title) => (
                     <span class="module-title" lang={moduleTitleLang(title)}>
@@ -225,7 +232,7 @@ function collectionCover(slug: string): Video | undefined {
                     />
                   )
                 }
-                <h3>{group.topic}</h3>
+                <h3>{group.topic} · {sample?.title}</h3>
                 <p class="count">{formatLessonCount(counts.lessons, counts.versions)}</p>
               </a>
             </li>
@@ -255,3 +262,29 @@ function collectionCover(slug: string): Video | undefined {
     </ul>
   </section>
 </Base>
+
+<style is:global>
+  body:has(.home-hero) .masthead-inner {padding:.8rem 0;gap:.4rem}
+  body:has(.home-hero) .kicker {display:none}
+  main:has(.home-hero) {padding-top:1rem}
+  main:has(.home-hero) .lang-status {position:absolute;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%)}
+  .home-hero {margin-bottom:0;max-width:48rem}
+  .home-hero .lede, .home-hero h1 {margin:0 0 .5rem}
+  .home-search {margin:.6rem 0;align-items:flex-end}
+  .home-hero .jump {margin-right:1rem;display:inline-block;padding:.55rem 0;font-weight:600}
+  .home-hero + .section {margin-top:.75rem}
+  @media(min-width:58rem) {
+    .collection-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media(max-width:48rem) {
+    body:has(.home-hero) .lang-filter {flex:0 1 auto;flex-direction:row;align-items:center;gap:.5rem}
+    body:has(.home-hero) .wordmark {font-size:1.55rem}
+    body:has(.home-hero) .nav-list {flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:.2rem}
+    body:has(.home-hero) .nav-inner {padding-bottom:.25rem}
+    .home-search .field {flex:1 1 7rem}
+    .home-search button {flex:0 0 auto}
+    .collection-grid .sheet-link {display:grid;grid-template-columns:26% 1fr;align-content:start;column-gap:.85rem}
+    .collection-grid .card-thumb {grid-row:1 / 4;align-self:start}
+    .collection-grid .sheet-link > :is(h3,p) {grid-column:2}
+  }
+</style>

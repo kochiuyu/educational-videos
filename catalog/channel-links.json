@@ -1,0 +1,3818 @@
+{
+  "Accounting · Micro Cases": [
+    [
+      "KZ2yXmrs-Ig",
+      "ACC-20 · 同一個內部價，兩邊都可以有理由拒絕？（廣東話）"
+    ],
+    [
+      "q6QQJCM4DmE",
+      "ACC-20 · An internal transfer price: Could both parties be justified in refusing it? (Mandarin)"
+    ],
+    [
+      "qi3zwiYy-Us",
+      "ACC-20 · An internal price. Two sensible refusals? (English)"
+    ],
+    [
+      "qq_oMz8gZF0",
+      "ACC-19 · 回報率跌了，投資反而更值得做？（廣東話）"
+    ],
+    [
+      "BM_7Ds-lNyE",
+      "ACC-19: ROI is dropping, so why is this investment worth it? (Mandarin)"
+    ],
+    [
+      "SsH2jtuN9x4",
+      "ACC-19 · A lower return. A better investment? (English)"
+    ]
+  ],
+  "Cantonese vocabulary": [
+    [
+      "h2ZI4JbzxjE",
+      "Cantonese  - common word"
+    ],
+    [
+      "zoCQPpRozOQ",
+      "Cantonese - basic words"
+    ],
+    [
+      "1qPTYmrur2g",
+      "Cantonese Word - Level 4  廣東話生字第四級"
+    ],
+    [
+      "Biuwces5zn0",
+      "Cantonese Word - Level 3 廣東話生字第三級"
+    ],
+    [
+      "r_16bozH_AE",
+      "Cantonese word - level 2 廣東話生字第二級"
+    ],
+    [
+      "ImGQGEfIw3w",
+      "Cantonese - level 1 word 廣東話生字第一級"
+    ]
+  ],
+  "Data tools · R, Python and Excel": [
+    [
+      "GymeO69LnbA",
+      "R Programming for Business Statistics | R 編程用於商業統計分析"
+    ],
+    [
+      "g-vXqPqznXY",
+      "Python Programming for Business Statistics | Python編程用於商業統計分析"
+    ],
+    [
+      "zmXzyTXEIyI",
+      "R - candlestick kickup"
+    ],
+    [
+      "a_KWntR0DIo",
+      "R - candlestick pierce line"
+    ],
+    [
+      "3R0KKjMW7F4",
+      "R - candlestick harami"
+    ],
+    [
+      "NuiXMgzNGwQ",
+      "R - candlestick bullish engulfing"
+    ],
+    [
+      "ndJMM-2ho1Y",
+      "R - candlestick hammer"
+    ],
+    [
+      "saFXC0IidhM",
+      "R - candlestick dragondoji"
+    ],
+    [
+      "lg-ztwT8RcA",
+      "R - candlestick doji"
+    ],
+    [
+      "UvLZ4YdXkKY",
+      "R - candlestick intro"
+    ],
+    [
+      "CWWBc_8qwXA",
+      "R - dynamic document - knitr"
+    ],
+    [
+      "j6U14TAo_54",
+      "R - dynamic document - Sweave"
+    ],
+    [
+      "wPUxb83MVuI",
+      "R - dynamic document - introduction"
+    ],
+    [
+      "a0mO8ve04PY",
+      "R - quanstrat SMA volatility filter"
+    ],
+    [
+      "g7vjiLU5-y8",
+      "R - quantstrat SMA rule"
+    ],
+    [
+      "F5lhPFo2Er0",
+      "R - quantstrat buyhold"
+    ],
+    [
+      "ZVIIU_4eZnI",
+      "R - quanstrat filter rule"
+    ],
+    [
+      "MUO2WioLxP0",
+      "R - quantstrat blotter filter rule"
+    ],
+    [
+      "_BUoEMOg5Pc",
+      "R - quantstrat blotter basic"
+    ],
+    [
+      "MfvtOEZGk54",
+      "R - ggplot ggtheme"
+    ],
+    [
+      "n9JZ2TvcN24",
+      "R - ggplot basic theme"
+    ],
+    [
+      "xcq6-1k-Qvk",
+      "R - ggplot facet"
+    ],
+    [
+      "87ySaoAfe6E",
+      "R ggplot - decoration"
+    ],
+    [
+      "TbQFAODgdSM",
+      "R - ggplot aesthetic"
+    ],
+    [
+      "IXduYzs-B1A",
+      "R - ggplot basic plot"
+    ],
+    [
+      "B-85G-IPP6g",
+      "R - quantmod - non day trading"
+    ],
+    [
+      "TZo6wRI0Ku4",
+      "R - quantmod - trade size"
+    ],
+    [
+      "PgK0UghE06o",
+      "R - quantmod - trading with EMA and RSI Rules"
+    ],
+    [
+      "Sp8pWmO5OvQ",
+      "R - quanmod - trading with filter and RSI rule"
+    ],
+    [
+      "KjgvDa6LEy0",
+      "R - quantmod download data advanced"
+    ],
+    [
+      "FyxmS4UDPJk",
+      "R - quantmod RSI rule"
+    ],
+    [
+      "ZX2zvtBXJWk",
+      "R - quantmod SMA rule"
+    ],
+    [
+      "GoRwJs6D0sc",
+      "R - quantmod evaluate filter rule"
+    ],
+    [
+      "m_t9Ja99xOw",
+      "R - quantmod simple filter rule"
+    ],
+    [
+      "RcPsZgPv6XI",
+      "R - quantmod chart with indicator"
+    ],
+    [
+      "UojVc8_rG44",
+      "R - quantmod technical indicators"
+    ],
+    [
+      "FVQN0sEC5As",
+      "R - quantmod charting"
+    ],
+    [
+      "etoTLd4kR7A",
+      "R - quantmod - download data"
+    ],
+    [
+      "mHOlMJQ1BlU",
+      "R - quantmod intro"
+    ],
+    [
+      "lxWsc4DcjH8",
+      "R - Technical Indicator"
+    ],
+    [
+      "88cOkk8cJcQ",
+      "R - for loop while loop"
+    ],
+    [
+      "Epv7HREx38E",
+      "R - if"
+    ],
+    [
+      "MIY7rz0XBEA",
+      "R - conditon"
+    ],
+    [
+      "cYjyFA6tVUI",
+      "R - programming intro"
+    ],
+    [
+      "dayg4HFqXvk",
+      "R - Time Series"
+    ],
+    [
+      "1WLXudiHiBY",
+      "R - tidyr"
+    ],
+    [
+      "63TIZdfPQic",
+      "R - dplyr"
+    ],
+    [
+      "kkgCh_JK_XQ",
+      "R - basic data management"
+    ],
+    [
+      "FVYLVbump_E",
+      "R - function"
+    ],
+    [
+      "7PRbqbjWgGc",
+      "R - working data intro"
+    ],
+    [
+      "gP96ooY0qpA",
+      "R - matrix"
+    ],
+    [
+      "2xbm6NDQXt0",
+      "R - Dataframe"
+    ],
+    [
+      "ghRXepYtaE0",
+      "R - Vector"
+    ],
+    [
+      "nPb1ALChxlM",
+      "R - Basic"
+    ],
+    [
+      "XQggjGHYCyw",
+      "R - Data Structure"
+    ],
+    [
+      "lJUYEBiUS8M",
+      "R - Data Type"
+    ],
+    [
+      "mHSpkhjR8u8",
+      "RStudio - Overview"
+    ],
+    [
+      "Ra-wF9j5M3U",
+      "R - Overview"
+    ],
+    [
+      "9axN5z44bNo",
+      "Excel VBA - Bollinger Bands"
+    ],
+    [
+      "6f4x3vG3SwI",
+      "Excel VBA  RSI"
+    ],
+    [
+      "bZdvrb2YFhM",
+      "Excel VBA - Array Function"
+    ],
+    [
+      "Zuqbz7891hA",
+      "Excel VBA -  For Loop"
+    ],
+    [
+      "GCg2ZIqYOYQ",
+      "Excel VBA - While Loop"
+    ],
+    [
+      "wAueYfvVz-4",
+      "Excel VBA - SMA Rule"
+    ],
+    [
+      "bNkwZ43jmnk",
+      "Excel VBA - SMA"
+    ],
+    [
+      "49l2oLEWD1E",
+      "Excel VBA -  Logical Operator"
+    ],
+    [
+      "J9PM_dtGJwA",
+      "Excel VBA - Select Case"
+    ],
+    [
+      "HuI5yLVcQmI",
+      "Excel VBA - Grading"
+    ],
+    [
+      "DXsGKWHlaO4",
+      "Excel VBA - PassFail"
+    ],
+    [
+      "XE97Zp6Lfsw",
+      "Excel VBA -  if"
+    ],
+    [
+      "3LPJHIgowZA",
+      "Excel VBA -  Programming Introduction"
+    ],
+    [
+      "O_2QE32Yf3M",
+      "Excel VBA -  Download"
+    ],
+    [
+      "yZsul8ZGr6k",
+      "Excel VBA - Record Macro"
+    ],
+    [
+      "dz_zVafkoEQ",
+      "Excel - VBA Application"
+    ],
+    [
+      "cvzV-VMOOUE",
+      "Excel VBA -  range"
+    ],
+    [
+      "uJj2SvK2PlA",
+      "Excel VBA - object"
+    ],
+    [
+      "ODH_pvw9GXI",
+      "Excel VBA - EMA"
+    ],
+    [
+      "g4Bq8QnThxM",
+      "Excel VBA - ABC function"
+    ],
+    [
+      "-U_PWB2SljQ",
+      "Excel VBA - Hello World Subroutine"
+    ],
+    [
+      "1yuREZgjbTs",
+      "Excel VBA - Editor"
+    ],
+    [
+      "oqr-LHptK4M",
+      "Excel VBA - Introduction"
+    ],
+    [
+      "NQ6KqRxqNPc",
+      "Excel -  Addin -  Solver"
+    ],
+    [
+      "Klr0RNE90g0",
+      "Excel  - Addin - Analysis Toolpak"
+    ],
+    [
+      "HQW2l9x6ZO8",
+      "Excel - Text Function"
+    ],
+    [
+      "pFp2pJPkOJo",
+      "Excel -  Filter and Subtotal"
+    ],
+    [
+      "i3VmPzcYnMg",
+      "Excel - Pivot Table"
+    ],
+    [
+      "b5U7x4iuwQs",
+      "Excel - Offset"
+    ],
+    [
+      "LswL0tvxxBI",
+      "Excel - vlookup"
+    ],
+    [
+      "o770VExsSiI",
+      "Excel -  Combine Condition"
+    ],
+    [
+      "ie4NDK_sROo",
+      "Excel - Condition"
+    ],
+    [
+      "btcb-j-wrXg",
+      "Excel -  Math Stat Function"
+    ],
+    [
+      "WmHTKO7OHpw",
+      "Excel -  Sum SumProduct Average"
+    ],
+    [
+      "Qy-Bl_gWRKI",
+      "Excel - Basic Operation"
+    ],
+    [
+      "-N-aqfuMuas",
+      "Excel  - Introduction"
+    ]
+  ],
+  "Economics and finance": [
+    [
+      "cmo8h7PGKng",
+      "Business Cycle Introduction IS LM"
+    ],
+    [
+      "DGisqwCcfwE",
+      "Behaviroal - Overconfidence"
+    ],
+    [
+      "vh0moiL9JTc",
+      "Behavioral - Conditional Normal"
+    ],
+    [
+      "msUuK_hKJAM",
+      "Behaviroal - Attribution Bias"
+    ],
+    [
+      "lBJFJWVMXNw",
+      "Behaviroal - Conclusion"
+    ],
+    [
+      "Kd3Qhw7rGSU",
+      "Behavioral - Introduction"
+    ],
+    [
+      "ahePYv8x-TE",
+      "Sequential Trade - First Bid Ask Prices"
+    ],
+    [
+      "pbQXavKVdjQ",
+      "Sequential Trade - Second Bid Ask Prices"
+    ],
+    [
+      "Citf66djndU",
+      "Sequential Trade - Model Setup"
+    ],
+    [
+      "PYS9UrjPQi0",
+      "Sequential Trade - Conclusion"
+    ],
+    [
+      "_3LQHtDFb_k",
+      "Sequential Trade - General Model"
+    ],
+    [
+      "l8u-kUK_Sak",
+      "Sequential Trade - Bayes Rule"
+    ],
+    [
+      "1Z8U3DkVpiQ",
+      "Sequential Trade - Introduction"
+    ],
+    [
+      "CS7XA9Lx1Gg",
+      "Inventory Model - Garman Bid Ask Spread"
+    ],
+    [
+      "fRXrD9YEM9k",
+      "Inventory Model -  Math Review"
+    ],
+    [
+      "EiJv_0oTV_8",
+      "Inventory Model -  Garman Model"
+    ],
+    [
+      "OoeG0cVCTbs",
+      "Inventory Model -  Ruin Probability"
+    ],
+    [
+      "fGy8iUX45Nk",
+      "Inventory Model - Conclusion"
+    ],
+    [
+      "cYSzvkfEru8",
+      "Inventory Model  - Introduction"
+    ],
+    [
+      "TvdupsuAdXA",
+      "Inventory Model -  Setup"
+    ],
+    [
+      "0L8IrxWUGeU",
+      "Event Studies  -  Difference in Difference"
+    ],
+    [
+      "pKzLVFd1l_w",
+      "Event Studies -   Regression"
+    ],
+    [
+      "Wh0i25W7wa8",
+      "Event Studies  - Basic"
+    ],
+    [
+      "i12csUKw0Oo",
+      "Event Studies - Conclusion"
+    ],
+    [
+      "rdeRDxW4mmA",
+      "Event Studies - Market Anomalies"
+    ],
+    [
+      "Q8WONs4zd2w",
+      "Event Studies - Hypothesis Testing"
+    ],
+    [
+      "vAkLP7oQG6w",
+      "Event Studies - Introduction"
+    ],
+    [
+      "-UJ8rre3GEk",
+      "Bid Ask Spread - Roll"
+    ],
+    [
+      "-EvbFYUSAS0",
+      "Bid Ask Spread - Roll Math"
+    ],
+    [
+      "rgvrglgAy-c",
+      "Bid Ask Spread - Conclusion"
+    ],
+    [
+      "ZgdyJ6Bb5xk",
+      "Bid Ask Spread - Formula"
+    ],
+    [
+      "W5LLSogPOOc",
+      "Bid Ask Spread - Liquidity"
+    ],
+    [
+      "16jW9Umd5h4",
+      "Bid Ask Spread - Introduction"
+    ],
+    [
+      "CPm2D0LSWqo",
+      "Factor Model - More Factor"
+    ],
+    [
+      "DyUOstqljoc",
+      "Factor Model - Conclusion"
+    ],
+    [
+      "nWfRWJ2JPlU",
+      "Factor Model - Three Factor"
+    ],
+    [
+      "COgLOkSH2TU",
+      "Factor Model - Single Factor"
+    ],
+    [
+      "y6eObARa5cI",
+      "Factor Model - Introduction"
+    ],
+    [
+      "fQMt2D7F_fk",
+      "Technical Analysis -Trending Indicator"
+    ],
+    [
+      "9FLG-V-BzvQ",
+      "Technical Analysis - Introduction"
+    ],
+    [
+      "ODpY0ywdfpg",
+      "Technical Analysis - Momentum Indicator"
+    ],
+    [
+      "6nq2NUL7nJw",
+      "Technical Analysis - Volatility Indicator"
+    ],
+    [
+      "Jo6lbv_R1TQ",
+      "Technical Analysis - Conclusion"
+    ],
+    [
+      "dbBGenTWCL4",
+      "Fundamental Analysis - Financial Statement"
+    ],
+    [
+      "LdgUXnaPg5o",
+      "Funadmental Analysis - Ratio Analysis"
+    ],
+    [
+      "d4mN1yXKR90",
+      "Fundamental Analysis - Conclusion"
+    ],
+    [
+      "N8j9nC-2cso",
+      "Fundamental Analysis - Dividend Discount Model"
+    ],
+    [
+      "xewhhpwyTNk",
+      "Fundamental Analysis - PE Ratio"
+    ],
+    [
+      "doOfiTN21FQ",
+      "Fundamental Analysis - Introduction"
+    ],
+    [
+      "O7Cvs2fXISE",
+      "Course Introduction"
+    ]
+  ],
+  "LaTeX and TikZ": [
+    [
+      "FXfxrWhunjs",
+      "LaTeX -- TikZ -- perfect compeition"
+    ],
+    [
+      "TUj_cFvY2N0",
+      "LaTeX -- TikZ -- marginal cost cut average cost at minimium"
+    ],
+    [
+      "qKYy7Ye60p0",
+      "LaTeX -- TikZ -- slutsky equation -- income effect and substitution effect"
+    ],
+    [
+      "NQ3F8KNmMwc",
+      "LaTeX -- TikZ -- Giffen good"
+    ],
+    [
+      "3S1-jRkaqXw",
+      "LaTeX -- TikZ -- Ordinary good -"
+    ],
+    [
+      "4mUgBr0nE4c",
+      "LaTeX -- TikZ -- inferior good"
+    ],
+    [
+      "lUPlgzyLqXc",
+      "LaTeX -- TikZ -- normal good"
+    ],
+    [
+      "Twz6jrIrSco",
+      "LaTeX -- TikZ -- Cobb Douglas Utility"
+    ],
+    [
+      "cYLHZstcC3g",
+      "LaTeX --TikZ -- utility maximization"
+    ],
+    [
+      "87vRIpeaaHc",
+      "LaTeX -- TikZ-- perfect substitute/linear production"
+    ],
+    [
+      "riVIS6OXP1o",
+      "LaTeX -- TikZ -- perfect complement/Leontif production"
+    ],
+    [
+      "iLKYGYJzQvc",
+      "LaTeX -- TikZ -- consumer budget"
+    ],
+    [
+      "Al60BrHj0eo",
+      "LaTeX -- TikZ -- 2D coordinates -- consumption bundles"
+    ],
+    [
+      "lP5i8H3Q3gE",
+      "LaTeX - How to input web icons"
+    ],
+    [
+      "ROfywUCYC78",
+      "LaTeX - How to output Chinese?"
+    ],
+    [
+      "e6BE7UldnHw",
+      "How to use more colors in LaTeX?"
+    ],
+    [
+      "08puM6qNt6U",
+      "How to import external data (csv file) in LaTeX?"
+    ],
+    [
+      "A_q-tuif2BA",
+      "How to indent a single paragraph in LaTeX?"
+    ],
+    [
+      "JycJKiLEpsY",
+      "LaTeX -Beamer - How to align side-by-side columns?"
+    ],
+    [
+      "6R_6YtsmzwE",
+      "LaTeX - Beamer - How to create slides with side-by-side columns"
+    ],
+    [
+      "r3-1Ug0Iey0",
+      "LaTeX - Beamer - How to fit a wide table into a slide?"
+    ],
+    [
+      "zoMQYh0x1to",
+      "LaTeX - Beamer - How to not show frame number and not to count some slides"
+    ],
+    [
+      "Ij26x6-89Rg",
+      "LaTeX - how to add table of content and make it clickable"
+    ],
+    [
+      "2guFiwUP9jU",
+      "LaTeX - How to add hyperlink for labels"
+    ],
+    [
+      "YaBnfkEzosM",
+      "LaTeX - How to add line numbers to each line"
+    ],
+    [
+      "X6pbIeokl2A",
+      "LaTeX - How to change paragraph indent"
+    ],
+    [
+      "4eyIkaoyKWc",
+      "LaTeX - beamer - how to write title page with  multiple authors with different schools"
+    ],
+    [
+      "pRrZAdTbg2Q",
+      "LaTeX - Beamer - How to add section page automatically"
+    ],
+    [
+      "f7eUwxyefQM",
+      "LaTeX - Beamer - How to highlight current section in table of content"
+    ],
+    [
+      "vkV-pA5wD7U",
+      "LaTeX - Beamer - How to use template (Theme)?"
+    ],
+    [
+      "YxnNpyK8ZUM",
+      "LaTeX - Beamer -How to add table of content?"
+    ],
+    [
+      "3pyIUO1iM7g",
+      "LaTeX - bemaer - how to add section page"
+    ],
+    [
+      "nA28lKb31wc",
+      "LaTeX - beamer - how to create block and change colors"
+    ],
+    [
+      "WoHF9q11kcI",
+      "LaTeX - Beamer - How to make forthcoming bullet point transparent"
+    ],
+    [
+      "IAGSj4zHkS4",
+      "LaTeX - Beamer - How to make bullet points come out one by one"
+    ],
+    [
+      "IGpRVmY257U",
+      "LaTeX - Beamer - How to add frame number?"
+    ],
+    [
+      "xZ4BrpGI2BE",
+      "LaTeX - beamer - how to remove navigation symbol?"
+    ],
+    [
+      "BL667wuLCLM",
+      "TikZ - Line Basic"
+    ],
+    [
+      "aMqmt49j9So",
+      "LaTeX -  Line Spacing"
+    ],
+    [
+      "cgDJOZWijTM",
+      "TikZ -  Grid"
+    ],
+    [
+      "DHGu9JRhSCg",
+      "TikZ - Ellipse Rectangle"
+    ],
+    [
+      "TJbX0iZD9js",
+      "TikZ -  Dot Circle"
+    ],
+    [
+      "YYDVNI1j5CM",
+      "TikZ -  Example"
+    ],
+    [
+      "oOyU1PyVn0k",
+      "TikZ -  For"
+    ],
+    [
+      "68BS2M_BxBY",
+      "TikZ -  Fill"
+    ],
+    [
+      "K50IAzFFEGk",
+      "TikZ -  Grid"
+    ],
+    [
+      "7xa5VuuAi5s",
+      "TikZ - Ellipse Rectangle"
+    ],
+    [
+      "ujNVHi7Jd1Q",
+      "TikZ -  Curve"
+    ],
+    [
+      "LTlWeC4mmJY",
+      "TikZ -  Node"
+    ],
+    [
+      "qtqXIipQrVo",
+      "TikZ -  Line Thickness"
+    ],
+    [
+      "Fbw59sos6vQ",
+      "TikZ -  Line Cap"
+    ],
+    [
+      "mDrZTYYkThg",
+      "TikZ - Line Color"
+    ],
+    [
+      "fkm62YCniaU",
+      "LaTeX -  Conditional"
+    ],
+    [
+      "0lmbB_OR2AQ",
+      "TikZ  - Line Decoration"
+    ],
+    [
+      "J2Oz7cXoIbw",
+      "TikZ - Introduction"
+    ],
+    [
+      "bhdddw8-eo0",
+      "LaTeX - Beamer Introduction"
+    ],
+    [
+      "EnyiGDlu7HQ",
+      "LaTeX - Loop"
+    ],
+    [
+      "Pxc0XL0bxpI",
+      "LaTeX - New Environment"
+    ],
+    [
+      "H40y7LAJexQ",
+      "LaTeX - Newcommand with Input"
+    ],
+    [
+      "fMinmPAAakY",
+      "LaTeX  - Newcommand"
+    ],
+    [
+      "4HY5jFzGdDc",
+      "LaTeX  - Advanaced Introduction"
+    ],
+    [
+      "vswt8DDcMiQ",
+      "LaTeX - Paragraph Spacing"
+    ],
+    [
+      "6Rv3RFrB6k8",
+      "LaTeX - Text Alignment"
+    ],
+    [
+      "sS7WE9UkWwI",
+      "LaTeX - Font Emphasis"
+    ],
+    [
+      "15J1NK0yAyM",
+      "LaTeX - Font Decoration"
+    ],
+    [
+      "T9qkinGoPoI",
+      "LaTeX - More Font Size"
+    ],
+    [
+      "wp-rQEeb9Kc",
+      "LaTeX - Figure"
+    ],
+    [
+      "mLmHIIqtO-E",
+      "LaTeX - Graphics"
+    ],
+    [
+      "7UOJgNtEjnU",
+      "LaTeX - Table"
+    ],
+    [
+      "__RJL26KaIg",
+      "LaTeX - Tabular"
+    ],
+    [
+      "fITw64ezi3Y",
+      "LaTeX - Theorem"
+    ],
+    [
+      "TKmLKZPYNdU",
+      "LaTeX - Displayed Math"
+    ],
+    [
+      "xN_Ce2pnC7w",
+      "LaTeX - Inline Math"
+    ],
+    [
+      "y-3prHXSA8E",
+      "LaTeX -  Page Layout"
+    ],
+    [
+      "RcMbVfnzwxk",
+      "LaTeX  - Size Color Alignment"
+    ],
+    [
+      "Bli8vDHK9sM",
+      "LaTeX - Reference"
+    ],
+    [
+      "im-8BWtEKnY",
+      "LaTeX - List"
+    ],
+    [
+      "Vl0PjKsdtQc",
+      "LaTeX - Appendix"
+    ],
+    [
+      "N1meTnloNNM",
+      "LaTeX - sectioning"
+    ],
+    [
+      "LVPHG7Khs-A",
+      "LaTeX - Title"
+    ],
+    [
+      "ejGA_ZWiZT4",
+      "LaTeX - Introduction"
+    ],
+    [
+      "3bh0LXP427o",
+      "LaTeX - Hello World"
+    ]
+  ],
+  "Low-altitude economy · LAE": [
+    [
+      "oSAeKEEHH9s",
+      "LAE What-is 14 · 咩係視像觀察員？（粵語）"
+    ],
+    [
+      "3xN3Gkwk4Uk",
+      "LAE What-is 14 · 什么是视像观察员？（普通话）"
+    ],
+    [
+      "Sjecof8T6YY",
+      "LAE What-is 14 · What is a visual observer? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "NWn_JzQ4nA4",
+      "LAE What-is 14 · What is a visual observer? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "A0WIoixgLaQ",
+      "LAE What-is 14 · What is a visual observer? (English)"
+    ],
+    [
+      "pIe16Sji3rE",
+      "LAE What-is 13 · What is a remote pilot? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "P583-bhJDRo",
+      "LAE What-is 13 · 什么是遥控驾驶员？（普通话）"
+    ],
+    [
+      "EK40b7p5G3M",
+      "LAE What-is 13 · 咩係遙控駕駛員？（粵語）"
+    ],
+    [
+      "Kxr0hqiFJwI",
+      "LAE What-is 13 · What is a remote pilot? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "lwQeg9TBXvI",
+      "LAE What-is 13 · What is a remote pilot? (English)"
+    ],
+    [
+      "ONVzY9A0jUE",
+      "LAE What-is 12 · What is AAM? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "dYpe1ymNyJ8",
+      "LAE What-is 12 · What is AAM? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "Ipjkl3h9__E",
+      "LAE What-is 12 · 咩係 AAM？（粵語）"
+    ],
+    [
+      "aaydtoCfpv8",
+      "LAE What-is 12 · 什么是 AAM？（普通话）"
+    ],
+    [
+      "rfJtPFiEjJU",
+      "LAE What-is 12 · What is AAM? (English)"
+    ],
+    [
+      "P9Ef2l7GGHw",
+      "LAE What-is 11 · What is UAM? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "mr2Ubk8RDXo",
+      "LAE What-is 11 · What is UAM? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "Fm2nVRTBhWA",
+      "LAE What-is 11 · 咩係 UAM？（粵語）"
+    ],
+    [
+      "m4hNvJLDCdk",
+      "LAE What-is 11 · 什么是 UAM？（普通话）"
+    ],
+    [
+      "JNFnX_eWI0Q",
+      "LAE What-is 11 · What is UAM? (English)"
+    ],
+    [
+      "f4QiBa8ktoM",
+      "LAE What-is 10 · What is U-space? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "Nx88uPHXrhg",
+      "LAE What-is 10 · What is U-space? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "eRHvjwb9lEU",
+      "LAE What-is 10 · 咩係 U-space？（粵語）"
+    ],
+    [
+      "VEDiss0bhNk",
+      "LAE What-is 10 · 什么是 U-space？（普通话）"
+    ],
+    [
+      "I7ITMkG0u10",
+      "LAE What-is 10 · What is U-space? (English)"
+    ]
+  ],
+  "P1 Maths": [
+    [
+      "MgIX6kl51rs",
+      "1st Grade Math | Days and Months (Mandarin)"
+    ],
+    [
+      "TE6CrfQuRWQ",
+      "P1 Maths | Days and months"
+    ],
+    [
+      "JPDKIXTstAY",
+      "1st Grade Math | Days and Months (Cantonese)"
+    ],
+    [
+      "pLJ5JC3JN40",
+      "Grade 1 Math | Counting Hours (Cantonese)"
+    ],
+    [
+      "FpxtioJ8XYQ",
+      "1st Grade Math | Counting Hours (Mandarin)"
+    ],
+    [
+      "Q5BAgKN_0wQ",
+      "P1 Maths | Count the hours"
+    ],
+    [
+      "6t_s5axXRIg",
+      "Grade 1 Math | Reading a Clock (Cantonese)"
+    ],
+    [
+      "FfgEyalEva0",
+      "P1 Maths | Read the clock"
+    ],
+    [
+      "MVLTC6jz1Co",
+      "1st Grade Math | Reading Clocks (Mandarin)"
+    ],
+    [
+      "AFAORc5DTwg",
+      "1st Grade Math | Exchanging Coins (Cantonese)"
+    ],
+    [
+      "j1ps17W3N3U",
+      "1st Grade Math | Exchanging Coins (Mandarin)"
+    ],
+    [
+      "MtIHn_ISo_k",
+      "P1 Maths | Exchange coins"
+    ],
+    [
+      "XSpRByDA3Us",
+      "1st Grade Math | Prices and Coins (Mandarin)"
+    ],
+    [
+      "EKIprw5nZp0",
+      "Grade 1 Math | Prices and Coins (Cantonese)"
+    ],
+    [
+      "WLOO1-TS3Vs",
+      "P1 Maths | Prices and coins"
+    ],
+    [
+      "bCrzcFZJsHs",
+      "1st Grade Math | Hong Kong Coins (Cantonese)"
+    ],
+    [
+      "TgP0Ek8GLTI",
+      "P1 Maths | Hong Kong coins"
+    ],
+    [
+      "GifL2xQPEnY",
+      "1st Grade Math | Hong Kong Coins (Mandarin)"
+    ],
+    [
+      "PU39MC0qtWw",
+      "1st Grade Math | Estimate First, Then Measure (Mandarin)"
+    ],
+    [
+      "joF-lGmsgUc",
+      "Grade 1 Math | Estimate First, Then Verify (Cantonese)"
+    ],
+    [
+      "A8O6Z4aPI1U",
+      "P1 Maths | Estimate, then check"
+    ],
+    [
+      "BwPGBker2UM",
+      "P1 Maths | Compare centimetres"
+    ],
+    [
+      "i23hbjwfUeg",
+      "1st Grade Math | Comparing Using Centimeters (Mandarin)"
+    ],
+    [
+      "9DwSdIxKOLc",
+      "小一數學 | 用厘米比較（廣東話）"
+    ],
+    [
+      "eJT-TxKBkhY",
+      "1st Grade Math | Reading Centimeters (Mandarin)"
+    ],
+    [
+      "shIkb15yfEo",
+      "Grade 1 Math | Reading Centimeters (Cantonese)"
+    ],
+    [
+      "sacwu_Fidto",
+      "P1 Maths | Read centimetres"
+    ],
+    [
+      "No4htRut03k",
+      "P1 Maths | Equal units"
+    ],
+    [
+      "zgrhnZO9P0w",
+      "1st Grade Math | Uniform Units (Mandarin)"
+    ],
+    [
+      "uJXJ0hqwIH4",
+      "1st Grade Math | Standard Units (Cantonese)"
+    ],
+    [
+      "KkCOgFR5V7o",
+      "P1 Maths | Compare distances"
+    ],
+    [
+      "ilyWPOosTzo",
+      "小一数学 | 比较距离（普通话）"
+    ],
+    [
+      "4GZRkO8dQ_A",
+      "小一數學 | 比較距離（廣東話）"
+    ],
+    [
+      "B8zJNHOww_w",
+      "P1 Maths | Compare lengths"
+    ],
+    [
+      "XOsfgKuP9YU",
+      "小一数学 | 比较长短（普通话）"
+    ],
+    [
+      "GY6on7jjO54",
+      "小一數學 | 比較長短（廣東話）"
+    ],
+    [
+      "05vLRASP2kE",
+      "P1 Maths | Front and between"
+    ],
+    [
+      "nP0P9try8bA",
+      "小一數學 | 前面同中間（廣東話）"
+    ],
+    [
+      "BwRSFSgh15Y",
+      "小一数学 | 前面和中间（普通话）"
+    ],
+    [
+      "PnHrD2y-gnA",
+      "小一数学 | 上面和下面（普通话）"
+    ],
+    [
+      "HdPAUz8x2F4",
+      "P1 Maths | Over and under"
+    ],
+    [
+      "vXaJemUfH4A",
+      "小一數學 | 上面同下面（廣東話）"
+    ],
+    [
+      "8MZbfRSchC8",
+      "P1 Maths | Left and right"
+    ],
+    [
+      "2XUHDCoTD0g",
+      "小一數學 | 左邊同右邊（廣東話）"
+    ],
+    [
+      "Il-BsiIza6E",
+      "小一数学 | 左边和右边（普通话）"
+    ],
+    [
+      "eg4hvoJan_E",
+      "小一数学 | 滚动、堆叠和观察（普通话）"
+    ],
+    [
+      "Yn92jFdoii0",
+      "P1 Maths | Roll, stack and look"
+    ],
+    [
+      "Jl9Lny1Lezw",
+      "小一數學 | 碌、疊同睇（廣東話）"
+    ],
+    [
+      "wmnthCzsLh0",
+      "小一数学 | 身边的立体（普通话）"
+    ],
+    [
+      "vqTpp20brBs",
+      "小一數學 | 身邊嘅立體（廣東話）"
+    ],
+    [
+      "bbC0_xW_42c",
+      "P1 Maths | Shapes around us"
+    ],
+    [
+      "DhpOTLkQnc0",
+      "小一數學 | 認識立體（廣東話）"
+    ],
+    [
+      "7c8kDbHEewY",
+      "小一数学 | 认识立体（普通话）"
+    ],
+    [
+      "cf8uBF1Tp5g",
+      "P1 Maths | Solid shapes"
+    ],
+    [
+      "bUgTwHteRFE",
+      "P1 Maths | Put shapes together"
+    ],
+    [
+      "ne0OA_yd1GA",
+      "小一數學 | 拼埋一齊（廣東話）"
+    ],
+    [
+      "-AI7ov7O91U",
+      "小一数学 | 拼在一起（普通话）"
+    ],
+    [
+      "ISPCG-z3sBA",
+      "小一数学 | 认识这些图形（普通话）"
+    ],
+    [
+      "1jFRBJMHd5Q",
+      "小一數學 | 認識呢啲圖形（廣東話）"
+    ],
+    [
+      "CkqG5jLJ94c",
+      "P1 Maths | Name the shapes"
+    ],
+    [
+      "xNHoKi3xdvU",
+      "P1 Maths | Points and lines"
+    ],
+    [
+      "_EYsEug1gl8",
+      "小一數學 | 點同線（廣東話）"
+    ],
+    [
+      "Z2ZwPZXgodo",
+      "小一数学 | 点和线（普通话）"
+    ],
+    [
+      "-bI526aZxaU",
+      "小一數學 | 攞走，再加返去（廣東話）"
+    ],
+    [
+      "qsBC8jA1J0E",
+      "小一数学 | 拿走，再加回去（普通话）"
+    ],
+    [
+      "YtpR4EMufIU",
+      "P1 Maths | Take away, then check"
+    ],
+    [
+      "yOsHKABZcpY",
+      "P1 Maths | Add three numbers"
+    ],
+    [
+      "CPy3LXv-JvU",
+      "小一数学 | 三个数相加（普通话）"
+    ],
+    [
+      "AtiN0QbF8js",
+      "小一數學 | 三個數相加（廣東話）"
+    ],
+    [
+      "bfqq0sVmABI",
+      "小一數學 | 先加個，再加十（廣東話）"
+    ],
+    [
+      "UJbOp9Nqi88",
+      "P1 Maths | Add the ones, then the tens"
+    ],
+    [
+      "lnKotAFh98Q",
+      "小一数学 | 先加个，再加十（普通话）"
+    ],
+    [
+      "uW8r0xVR0tA",
+      "P1 Maths | How many more?"
+    ],
+    [
+      "O0QtpZvw6AA",
+      "小一數學 | 多幾多？少幾多呀？（廣東話）"
+    ],
+    [
+      "uXhKldO89mQ",
+      "小一数学 | 多多少？少多少？（普通话）"
+    ],
+    [
+      "qTvaRZChb4I",
+      "小一數學 | 單數定雙數呀？（廣東話）"
+    ],
+    [
+      "Z4gWoYzNLvE",
+      "P1 Maths | Odd or even?"
+    ],
+    [
+      "Ujoj1pYYjMg",
+      "1st Grade Math | Even or Odd? (Mandarin)"
+    ],
+    [
+      "GqVfMW_RHhc",
+      "P1 Maths | Which position?"
+    ],
+    [
+      "ZkppSoC93og",
+      "小一數學 | 排喺第幾呀？（廣東話）"
+    ],
+    [
+      "nIlJoWP5JsU",
+      "小一数学 | 排在第几？（普通话）"
+    ],
+    [
+      "3m5Dcf1Okik",
+      "P1 Maths | Estimate, then check"
+    ],
+    [
+      "MqPjnNz1k98",
+      "小一數學 | 先估計，再核對（廣東話）"
+    ],
+    [
+      "3NNj0IuT18c",
+      "1st Grade Math | Estimate First, Then Count (Mandarin)"
+    ],
+    [
+      "PHC0OKyVa54",
+      "P1 Maths | Count in fives and tens"
+    ],
+    [
+      "mxdlTSSrdI8",
+      "小一数学 | 五个、十个一组数（普通话）"
+    ],
+    [
+      "tsJcKR7caxM",
+      "小一數學 | 五個、十個一組數（廣東話）"
+    ],
+    [
+      "VXgZL31tXLU",
+      "小一數學 | 兩個兩個數（廣東話）"
+    ],
+    [
+      "7-xjyzLyWHM",
+      "小一数学 | 两个两个数（普通话）"
+    ],
+    [
+      "4m8Vc4ZsvE8",
+      "P1 Maths | Count in twos"
+    ],
+    [
+      "8r7hDcV3gqI",
+      "小一數學 | 將呢啲數排好（廣東話）"
+    ],
+    [
+      "-MdJ04hhwks",
+      "小一数学 | 把这些数排好（普通话）"
+    ],
+    [
+      "SjVRzrW8iy0",
+      "P1 Maths | Put the numbers in order"
+    ],
+    [
+      "YujEd0q22as",
+      "小一数学 | 哪个数比较大？（普通话）"
+    ],
+    [
+      "Z3LIM5LP6TM",
+      "小一數學 | 邊個數大啲呀？（廣東話）"
+    ],
+    [
+      "g9AASo2SGtY",
+      "P1 Maths | Which number is larger?"
+    ],
+    [
+      "AGL0NGQ2RQM",
+      "P1 Maths | Tens, ones, and one hundred"
+    ],
+    [
+      "Vx777lS7fO0",
+      "小一数学 | 十、个和一百（普通话）"
+    ],
+    [
+      "EnyG1br8qp0",
+      "小一數學 | 十、個同一百（廣東話）"
+    ],
+    [
+      "3FHyIAfpQWI",
+      "小一數學 | 將兩部分放返一齊（廣東話）"
+    ],
+    [
+      "QVBVfo5waRQ",
+      "P1 Maths | Put the parts back"
+    ],
+    [
+      "Ckwn3TlivS4",
+      "小一数学 | 把两部分放回一起（普通话）"
+    ],
+    [
+      "wurHsInThyA",
+      "小一数学 | 数数还剩下多少（普通话）"
+    ],
+    [
+      "JmN4aZu8pMQ",
+      "小一數學 | 數吓仲剩返幾多（廣東話）"
+    ],
+    [
+      "Inc7J9FtYy0",
+      "P1 Maths | Count what stays"
+    ],
+    [
+      "ZXFJDIkvFJM",
+      "P1 Maths | Two parts, one whole"
+    ],
+    [
+      "27r_gFPxQ-I",
+      "小一數學 | 兩部分，一個整體（廣東話）"
+    ],
+    [
+      "tS1mRalzTSU",
+      "小一数学 | 两部分，一个整体（普通话）"
+    ],
+    [
+      "m_ngnllzTeY",
+      "小一数学 | 把两组合起来（普通话）"
+    ],
+    [
+      "Xwa0_lWpZOU",
+      "P1 Maths | Put groups together"
+    ],
+    [
+      "h4Px1Mn_PAE",
+      "小一數學 | 將兩組合埋（廣東話）"
+    ],
+    [
+      "cParKUOwn1c",
+      "小一數學 | 零改變咗咩？（廣東話）"
+    ],
+    [
+      "30_1poYYAEw",
+      "小一数学 | 零改变什么？（普通话）"
+    ],
+    [
+      "YsXm9KBRz48",
+      "P1 Maths | What does zero change?"
+    ],
+    [
+      "mEKP-pBpZmg",
+      "小一数学 | 交换两部分（普通话）"
+    ],
+    [
+      "MXrbi9kHY2Y",
+      "小一數學 | 交換兩部分（廣東話）"
+    ],
+    [
+      "EfZ5jiTw6PQ",
+      "P1 Maths | Swap the parts"
+    ],
+    [
+      "-YXUi2SgzFg",
+      "小一數學 | 先分開，再加（廣東話）"
+    ],
+    [
+      "is4R3eyKRvk",
+      "1st Grade Math | Decompose First, Then Add (Mandarin)"
+    ],
+    [
+      "dt3si5ePFcI",
+      "P1 Maths | Make parts before adding"
+    ],
+    [
+      "75qGHUNR30o",
+      "小一数学 | 两个配成一对（普通话）"
+    ],
+    [
+      "C10qXiGkUTk",
+      "小一數學 | 兩個配成一對（廣東話）"
+    ],
+    [
+      "w-Ro5eNcVmY",
+      "P1 Maths | Make pairs"
+    ],
+    [
+      "dJMBz0l-LSU",
+      "P1 Maths | Which place? How many?"
+    ],
+    [
+      "9gq4ya2LbsU",
+      "小一數學 | 第幾個？有幾多個？（廣東話）"
+    ],
+    [
+      "3_J4sXXGvMg",
+      "小一数学 | 第几个？有多少个？（普通话）"
+    ],
+    [
+      "nWGp0hi35Y0",
+      "小一數學 | 順住數，倒轉數（廣東話）"
+    ],
+    [
+      "VGTaO_HwLc8",
+      "P1 Maths | Count on and count back"
+    ],
+    [
+      "g2cj2OR9GgM",
+      "小一数学 | 接着数，倒着数（普通话）"
+    ],
+    [
+      "PjH_G_JQB2I",
+      "小一数学 | 一个十和几个一（普通话）"
+    ],
+    [
+      "9OL1oYVd2VY",
+      "P1 Maths | A ten and some ones"
+    ],
+    [
+      "ciNohVkMcqI",
+      "小一數學 | 一個十同幾個一（廣東話）"
+    ],
+    [
+      "yuwkeMrvIzs",
+      "P1 Maths | Count carefully"
+    ],
+    [
+      "zQI2_WRl07o",
+      "小一數學 | 逐一數清楚（廣東話）"
+    ],
+    [
+      "cA_n2mKc61E",
+      "小一数学 | 逐一数清楚（普通话）"
+    ]
+  ],
+  "Primary mathematics · 小學數學": [
+    [
+      "krBYtuoJJhI",
+      "粵教數|小五|代數的初步認識|未知量"
+    ],
+    [
+      "7voScHM1yQA",
+      "粵教數|小五|簡易方程(一)|一步方程"
+    ],
+    [
+      "e5cGC5yydJg",
+      "粵教數|小五|簡易方程(一)|兩步方程"
+    ],
+    [
+      "H67HnATd6oQ",
+      "粵教數|小六|百分數(一)|百分數/小數/分數互化"
+    ],
+    [
+      "IYqGBSOiyrs",
+      "粵教數|小六|小數(四)|小數與分數的互化"
+    ],
+    [
+      "Prjv0aSpjY0",
+      "粵教數|小六|小數(四)|小數四則"
+    ],
+    [
+      "KCJqMrobNfw",
+      "粵教數|小六|百分數(一)|百分數"
+    ],
+    [
+      "akROnKkHYo0",
+      "粵教數|小六|小數(四)|小數除法"
+    ],
+    [
+      "sMhAzGgMZH8",
+      "粵教數|小五|小數(三)|小數乘法"
+    ],
+    [
+      "lSPMGqkd1KQ",
+      "Title:粵教數|小六|小數(四)|小數除法和小數點"
+    ],
+    [
+      "faSUOqnjivc",
+      "粵教數|小五|小數(三)|小數乘法和小數點"
+    ],
+    [
+      "RkgXiKKhYdU",
+      "粵教數|小五|分數(五)|分數除法"
+    ],
+    [
+      "LEs6yn5Lemc",
+      "粵教數|小五|分數(五)|分數四則混合"
+    ],
+    [
+      "fBJeJC2ZRcM",
+      "粵教數|小五|分數(三)|異分母分數加減"
+    ],
+    [
+      "xHsWine150o",
+      "粵教數|小五|分數(四)|分數乘法"
+    ],
+    [
+      "rIUmvqwWgdM",
+      "粵教數|小一|20以內的數|序數和基數"
+    ],
+    [
+      "OwFrwHe7gqg",
+      "粵教數|小五|分數(三)|比較異分母分數"
+    ],
+    [
+      "NwVPCUSO-BY",
+      "粵教數|小五|多位數|四捨五入"
+    ],
+    [
+      "MZu3zx48P-Y",
+      "粵教數|小一|基本加法和減法|加法交換性質"
+    ],
+    [
+      "Bn-mesNe_m4",
+      "粵教數|小一|基本加法和減法|0的概念"
+    ],
+    [
+      "KktWeAaQjNQ",
+      "粵教數|小四|小數(二)|小數加減"
+    ],
+    [
+      "3Rar1uNlnnY",
+      "粵教數|小四|小數(一)|小數/十分位、 百分位、 千分位和萬分位"
+    ],
+    [
+      "i1KnHDJh5nQ",
+      "粵教數|小四|分數(二)|各種同分母分數的比較"
+    ],
+    [
+      "9ngiPjtkySg",
+      "粵教數|小四|分數(二)|最簡分數"
+    ],
+    [
+      "UNDSctbJ0pE",
+      "粵教數|小四|分數(二)|擴分與約分"
+    ],
+    [
+      "HKWnOsIc_DI",
+      "粵教數|小四|分數(二)|假分數與帶分數的互化"
+    ],
+    [
+      "aAKeG9JBUJk",
+      "粵教數|小四|分數(二)|真分數、假分數和帶分數"
+    ],
+    [
+      "4p3RMLz9pE0",
+      "粵教數|小四|公倍數和公因數|最小公倍數/短除法"
+    ],
+    [
+      "3LoTgDDOYso",
+      "粵教數|小四|公倍數和公因數|最大公因數/短除法"
+    ],
+    [
+      "NE9669ntOfk",
+      "粵教數|小四|公倍數和公因數|公因數/最小公因數/列舉法"
+    ],
+    [
+      "9ugnwz-jVi4",
+      "粵教數|小四|公倍數和公因數|公倍數/最小公倍數/列舉法"
+    ],
+    [
+      "EgDS35JBCdQ",
+      "粵教數|小四|倍數和因數|質數與合成數"
+    ],
+    [
+      "wsbCwp0GKy4",
+      "粵教數|小四|倍數和因數|倍數/因數/因數與倍數的關係"
+    ],
+    [
+      "L0PW7lEhxf0",
+      "粵教數|小四|乘法(二)|三位數乘法運算"
+    ],
+    [
+      "5h1PMNAslEA",
+      "粵教數|小四|除法(二)|整數/整除性"
+    ],
+    [
+      "U30cfTHnbdA",
+      "粵教數|小三|分數(一)|等值分數分數/同分母或同分子分數比較"
+    ],
+    [
+      "H1utgINeBbg",
+      "粵教數|小三|分數(一)|同分母分數的加法和減法"
+    ],
+    [
+      "7KSGUa9kngQ",
+      "粵教數|小三|分數(一)|分數/分子/分母/分線"
+    ],
+    [
+      "YkF_slUuvmE",
+      "粵教數|小三|除法(一)|除法運算/除法分配性質"
+    ],
+    [
+      "NspCi_-HwXs",
+      "粵教數|小三|四則運算(一)|圓括號/加減和除混合運算"
+    ],
+    [
+      "sHZRi7pRNVs",
+      "粵教數|小三|五位數|認識五位數/萬位的概念"
+    ],
+    [
+      "iMELUSZOqww",
+      "粵教數|小三|乘法(一)|三個數的乘法運算/乘法結合性質"
+    ],
+    [
+      "_ERexhuz974",
+      "粵教數|小四|除法(二)|三位數除法運算"
+    ],
+    [
+      "Av9UKlvpNyA",
+      "粵教數|小三|乘法(一)|簡單乘法運算/乘法分配性質"
+    ],
+    [
+      "uPtBBUT_xtg",
+      "粵教數|小二|四位數|認識四位數/千位的概念"
+    ],
+    [
+      "ikVHCuxtrx0",
+      "粵教數|小二|基本除法|除法/乘和除的關係"
+    ],
+    [
+      "cU6tPEJQWI4",
+      "粵教數|小二|基本除法|有餘數的除法運算"
+    ],
+    [
+      "XlpEziMPR74",
+      "粵教數|小二|基本乘法 |乘法表/進行基本乘法運算"
+    ],
+    [
+      "5c0XAMpWSdY",
+      "粵教數|小二|加法和減法 (三)|三個位減法運算/三個數的加減混合運算"
+    ],
+    [
+      "A3q7VDK2jW4",
+      "粵教數|小二|基本乘法|乘法/乘法交換性質"
+    ],
+    [
+      "KjpmnEQ_gUI",
+      "粵教數|小二|加法和減法 (二)|減法退位"
+    ],
+    [
+      "CVcb_fVcF80",
+      "粵教數|小二|加法和減法 (二) | 三個數的加法運算/交換性質和結合性質進行加法運算"
+    ],
+    [
+      "0lZ5Ohl64oQ",
+      "粵教數|小二|三位數|認識三位數/認識百位的概念"
+    ],
+    [
+      "3p3AsIxl95o",
+      "粵教數|小一|加法和減法 (一)|進行兩個數的減法運算/認識減法的直式"
+    ],
+    [
+      "NeRFZiuefiI",
+      "粵教數|小一|加法和減法 (一)|加法直式進位"
+    ],
+    [
+      "tVbQOwFVhVU",
+      "粵教數| 小一|加法和減法 (一) | 進行兩個數的加法運算,認識加法的直式"
+    ],
+    [
+      "2XcyMdWWC5g",
+      "粵教數| 小一|加法和減法 (一) | 加法結合性質"
+    ],
+    [
+      "b74Jwx2xWMg",
+      "粵教數|小一|100 以內的數|認識個位和十位的概念"
+    ],
+    [
+      "tp8PGVUSwjQ",
+      "粵教數|小一|100 以內的數|認識21-100 各數"
+    ],
+    [
+      "jbzuysJ4Uz0",
+      "粵教數|小一|基本加法和減法|基本減法"
+    ],
+    [
+      "tlW9yD5eaE8",
+      "粵教數|小一|基本加法和減法|基本加法"
+    ],
+    [
+      "jTulG4SuDUg",
+      "粵教數|小一|20 以內的數/認識10 以內的奇數和偶數"
+    ],
+    [
+      "LTVkVCrC3fw",
+      "粵教數|小一|20 以內的數|認識1-20 各數/進行順數和倒數"
+    ],
+    [
+      "ZZydfx762Ts",
+      "公因數 | Common Factor | 公因数"
+    ],
+    [
+      "R5t1E1eXlGI",
+      "因數| factor I因数"
+    ],
+    [
+      "vqP0o-C79x4",
+      "小學數學乘法第三級 --- Math Multiplication Level 3"
+    ],
+    [
+      "Jc8CdwTzauQ",
+      "小學數學乘法第二級 --- Math Multiplication Level 2"
+    ],
+    [
+      "-rRoa9Fq8ho",
+      "小學數學乘法第一級 --- Math Multiplication Level 1"
+    ],
+    [
+      "8WnPk99aL4U",
+      "小學數學減法第二級 -- Math Subtraction Level 2"
+    ],
+    [
+      "26JvKzZHB2g",
+      "小學數學減法第二級-Math Subtraction Level 2"
+    ],
+    [
+      "GFqwhvcKrdA",
+      "小學數學加法第二級 Primary Math - Adding Level 2"
+    ],
+    [
+      "GcYQHPwhHOs",
+      "小學數學加法第一級 Primary Math - Adding Level 1"
+    ]
+  ],
+  "Statistics and probability": [
+    [
+      "QHQh9Q7WcQ8",
+      "STAT 5.15 · The Testing Decision Matrix (English narration · bilingual slides 中英)"
+    ],
+    [
+      "skPusm0qyd4",
+      "统计 5.15 · 假设检验决策矩阵（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "u9VNVoyNYNw",
+      "統計 5.15 · 假設檢驗決策矩陣（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "0XOfj8r1ScA",
+      "统计 5.15 · 假设检验决策矩阵 (普通话)"
+    ],
+    [
+      "2V0dgTFpPDE",
+      "STAT 5.14 · A/B Test Pitfalls: Peeking and Many Tests (English narration · bilingual slides 中英)"
+    ],
+    [
+      "ea5-MXBIkMs",
+      "统计 5.14 · 对照实验的陷阱：中途偷看与多重检验（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "2IjthHmx1zA",
+      "統計 5.14 · 對照實驗嘅陷阱：中途偷睇同多重檢驗（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "GRw3_u3aKxk",
+      "统计 5.14 · 对照实验的陷阱：中途偷看与多重检验 (普通话)"
+    ],
+    [
+      "xqTy9VP-33Q",
+      "STAT 4.15 · The executive estimation dashboard (English narration · bilingual slides 中英)"
+    ],
+    [
+      "H5xx-9tUJeE",
+      "统计 4.15 · 区间估计总览看板（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "uVvJ3w5Br4M",
+      "統計 4.15 · 區間估計總覽看板（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "B6KeLd1Yu9Q",
+      "统计 4.15 · 区间估计总览看板 (普通话)"
+    ],
+    [
+      "M0ZzmohilAI",
+      "STAT 5.13 · Comparing Two Proportions: Pooled Z-Test (English narration · bilingual slides 中英)"
+    ],
+    [
+      "hrIddUHCX8M",
+      "统计 5.13 · 双样本比例 Z 检验：比较两个转化率（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "ZOPH41EEO7w",
+      "統計 5.13 · 雙樣本比例 Z 檢驗：比較兩個轉化率（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "VDURoVOMkN8",
+      "统计 5.13 · 双样本比例 Z 检验：比较两个转化率 (普通话)"
+    ],
+    [
+      "EX1x5Cs9hVA",
+      "STAT 4.14 · Sample size engineering (English narration · bilingual slides 中英)"
+    ],
+    [
+      "89Z7pX3Ejhs",
+      "统计 4.14 · 样本量工程（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "Q447-CAbeCQ",
+      "統計 4.14 · 樣本量工程（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "o0le6FYGx9Q",
+      "统计 4.14 · 样本量工程 (普通话)"
+    ],
+    [
+      "YtPUXGN4G0o",
+      "STAT 5.12 · Paired or Independent Design? (English narration · bilingual slides 中英)"
+    ],
+    [
+      "BCwkFJSYxdM",
+      "统计 5.12 · 配对还是独立：怎样选实验设计（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "4oL6OEhzXEM",
+      "統計 5.12 · 配對定獨立：點揀實驗設計（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "D2Mdt-TqaP8",
+      "统计 5.12 · 配对还是独立：怎样选实验设计 (普通话)"
+    ],
+    [
+      "DSK1egqFscg",
+      "STAT 4.13 · Constructing the t-interval (English narration · bilingual slides 中英)"
+    ],
+    [
+      "bJu-Nz_qNq8",
+      "统计 4.13 · 构建 t 置信区间（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "JwFtoDFKMYE",
+      "統計 4.13 · 構建 t 置信區間（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "fm_uNvfN0hY",
+      "统计 4.13 · 构建 t 置信区间 (普通话)"
+    ],
+    [
+      "9ptPETErpgA",
+      "STAT 5.11 · The Paired t-Test: Change in the Same Units (English narration · bilingual slides 中英)"
+    ],
+    [
+      "0srX1oHyDrE",
+      "统计 5.11 · 配对差值 t 检验：检验同一批单元内部的变化（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "8FsHJyduwxU",
+      "統計 5.11 · 配對差值 t 檢驗：檢驗同一批單元內部嘅變化（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "1gxBtWaSj-A",
+      "统计 5.11 · 配对差值 t 检验：检验同一批单元内部的变化 (普通话)"
+    ],
+    [
+      "-txWu_IDKdI",
+      "STAT 4.12 · Unknown variance and Student's t (English narration · bilingual slides 中英)"
+    ],
+    [
+      "C2ONBm9pUFA",
+      "统计 4.12 · 未知方差与学生 t 分布（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "SHIMi-qxDBE",
+      "統計 4.12 · 未知方差同學生 t 分佈（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "lMg8BX3Qo74",
+      "统计 4.12 · 未知方差与学生 t 分布 (普通话)"
+    ],
+    [
+      "WsEchp_7LGM",
+      "STAT 5.10 · Welch’s t-Test: Means with Unequal Variances (English narration · bilingual slides 中英)"
+    ],
+    [
+      "sXpYP0sUBGw",
+      "统计 5.10 · 韦尔奇 t 检验：方差不等时比较两个均值（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "RKJFAVztrJQ",
+      "統計 5.10 · 韋爾奇 t 檢驗：方差唔等嗰陣比較兩個均值（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "92RfG6T3AWw",
+      "统计 5.10 · 韦尔奇 t 检验：方差不等时比较两个均值 (普通话)"
+    ],
+    [
+      "5M3i6gH-xS8",
+      "STAT 4.11 · Estimating market proportions (English narration · bilingual slides 中英)"
+    ],
+    [
+      "df_fdAtxtn8",
+      "统计 4.11 · 比例的置信区间（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "A2uwiC9imTA",
+      "統計 4.11 · 比例嘅置信區間（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "qqWNKDMnvJE",
+      "统计 4.11 · 比例的置信区间 (普通话)"
+    ],
+    [
+      "KmH2xH0U-G8",
+      "STAT 5.09 · Two Independent Samples: Comparing Means (English narration · bilingual slides 中英)"
+    ],
+    [
+      "c-xS2X6WETo",
+      "统计 5.09 · 双独立样本：检验两个总体均值之差（普通话讲解 · 中英双语画面）"
+    ],
+    [
+      "HLY-2HqNilQ",
+      "統計 5.09 · 雙獨立樣本：檢驗兩個總體均值之差（粵語講解 · 中英雙語畫面）"
+    ],
+    [
+      "feJADbOSGLQ",
+      "统计 5.09 · 双独立样本：检验两个总体均值之差 (普通话)"
+    ],
+    [
+      "D70ow0GjPs0",
+      "What is kurtosis? (Mandarin version + English slide)"
+    ],
+    [
+      "0TLTbXJKc0c",
+      "What is kurtosis? (Mandarin version)"
+    ],
+    [
+      "oj7Re7y3OZM",
+      "What is kurtosis? (Cantonese version + English Slide)"
+    ],
+    [
+      "ikN3k47dMlc",
+      "What is kurtosis? (Cantonese version)"
+    ],
+    [
+      "WkO1CBuSyIc",
+      "What is kurtosis? (English version + Cantonese Slide)"
+    ],
+    [
+      "YKIc3TENsQE",
+      "What is kurtosis? (English version)"
+    ],
+    [
+      "CWz_zKq2OcE",
+      "What is skewness? (Mandarin Version + English Slide)"
+    ],
+    [
+      "YubMa3gJprM",
+      "What is skewness? (Mandarin Version)"
+    ],
+    [
+      "RMK-C3DBghs",
+      "What is skewness? (Cantonese version + English Slide)"
+    ],
+    [
+      "insnzHNFn2M",
+      "What is skewness? (Cantonese version)"
+    ],
+    [
+      "_0ratVI96eI",
+      "What is skewness? (English version + Mandarin Slide)"
+    ],
+    [
+      "ZXC-fCT2g3I",
+      "What is skewness? (English version + Cantonese Slide)"
+    ],
+    [
+      "mNCAx5lrRLk",
+      "What is skewness? (English version)"
+    ],
+    [
+      "5Lc-gG2hLN0",
+      "What are variance and standard deviation? (Mandarin Version + English Slide)"
+    ],
+    [
+      "JEYIfiDirDA",
+      "What are variance and standard deviation? (Mandarin Version)"
+    ],
+    [
+      "iSAVvcaAJeM",
+      "What are variance and standard deviation? (Cantonese Version + English Slide)"
+    ],
+    [
+      "lJqBhluTsyI",
+      "What are variance and standard deviation? (Cantonese Version)"
+    ],
+    [
+      "aLbGotOioa8",
+      "What are variance and standard deviation? (English Version + Mandarin Slide)"
+    ],
+    [
+      "fsWxkZHfLGk",
+      "What are variance and standard deviation? (English Version + Cantonese Slide)"
+    ],
+    [
+      "vXal2h7M6Ik",
+      "What are variance and standard deviation? (Pure English Version)"
+    ],
+    [
+      "f2u7o0xE9SU",
+      "What is mean? (Cantonese Version + English Slide)"
+    ],
+    [
+      "ESkXGmv2-7Y",
+      "What is mean? (Chinese Version + English Slide)"
+    ],
+    [
+      "LBJw1VRx2H8",
+      "What is mean? (Chinese Version)"
+    ],
+    [
+      "XOfrDF28PKs",
+      "What is mean? (Cantonese Version)"
+    ],
+    [
+      "AZaVRrfAeuk",
+      "What is mean? (English Version + Chinese Slide)"
+    ],
+    [
+      "khF5QXoplgg",
+      "What is mean? (English Version + Cantonese Slide)"
+    ],
+    [
+      "Ff1IJ7NnH-k",
+      "What is mean? (English Version)"
+    ],
+    [
+      "GZBLBpL7oRk",
+      "Regression -- confidence interval for mean response"
+    ],
+    [
+      "i7jZV2g1o44",
+      "Regression -- F test"
+    ],
+    [
+      "2CuxH_zjg8o",
+      "Regression -- intercept"
+    ],
+    [
+      "VeRj47DHn0s",
+      "Regression -- confidence interval for individual response"
+    ],
+    [
+      "yY9Col0jGjE",
+      "Regression -- slope"
+    ],
+    [
+      "oq0voJV1WgU",
+      "Regression -- ANOVA and R square"
+    ],
+    [
+      "xTx5VeFzg7I",
+      "Regression -- introduction"
+    ],
+    [
+      "aTrV5e3C288",
+      "Regression -- BLUE and interpretation"
+    ],
+    [
+      "ZNoKsxwgMRA",
+      "Regression -- residual"
+    ],
+    [
+      "gQYV1aUIYT4",
+      "ANOVA -- two way (sum of squares)"
+    ],
+    [
+      "b8i4S6wiXyc",
+      "ANOVA -- two way (F test)"
+    ],
+    [
+      "VOG9H1ojWx4",
+      "ANOVA -- two way  (group mean)"
+    ],
+    [
+      "IY6Hyg883fA",
+      "ANOVA -- one way"
+    ],
+    [
+      "BUqnf3OP1ds",
+      "ANOVA -- two way (model)"
+    ],
+    [
+      "kAIBR0JIWFk",
+      "ANOVA -- two way (data)"
+    ],
+    [
+      "Pgq09KX5nAk",
+      "Hypothesis -- compare proportions"
+    ],
+    [
+      "urOuq9Wx0mA",
+      "Hypothesis testing -- F test"
+    ],
+    [
+      "SC6yDk2OUYc",
+      "Hypothesis testing -- two sample t test (equal variance)"
+    ],
+    [
+      "sOKbJN83xYw",
+      "Hypothesis testing -- paired t test"
+    ],
+    [
+      "lpSdsku8lOE",
+      "Hypothesis testing -- two sample t test (unequal variance)"
+    ],
+    [
+      "3VTR3LgrpkQ",
+      "Hypothesis testing -- t test"
+    ],
+    [
+      "NxRKS703OvE",
+      "Hypothesis testing -- proportion"
+    ],
+    [
+      "5oXtTb_evHU",
+      "Hypothesis testing -- z test (both tails)"
+    ],
+    [
+      "NaCdTfeaeYY",
+      "Hypothesis testing -- z test (left tail)"
+    ],
+    [
+      "0CGupI3ZLqs",
+      "Hypothesis testing -- z test (right tail)"
+    ],
+    [
+      "BA1RBRhuQMA",
+      "Hypothesis testing -- testing procedure"
+    ],
+    [
+      "YFAsR7iE9p8",
+      "Hypothesis testing -- statistical error"
+    ],
+    [
+      "363hwq68Ki0",
+      "Hypothesis testing -- Introduction"
+    ],
+    [
+      "7KeyKplQS6Y",
+      "Hypothesis testing -- type of hypothesis"
+    ],
+    [
+      "WtkJqafxhKM",
+      "Estimation -- interval estimator"
+    ],
+    [
+      "eraOQ7GLCzE",
+      "Estimation -- property of sample mean and sample variance"
+    ],
+    [
+      "-Ew40fZPcTA",
+      "Estimation -- interval estimator for proportion"
+    ],
+    [
+      "0yq2XEbxF5M",
+      "Estimation -- interval estimator unknown variance"
+    ],
+    [
+      "YS2SP_UyKmE",
+      "Estimation -- good property of point estimator"
+    ],
+    [
+      "HS-TyqnWlGU",
+      "Estimation -- introduction"
+    ],
+    [
+      "1Xpyb5CDE3o",
+      "Sampling distribution -- sample mean with unknown variance"
+    ],
+    [
+      "tRlGz_DIK_I",
+      "Sampling distribution -- sample proportion"
+    ],
+    [
+      "ld9JVRAqsu8",
+      "Sampling distribution -- central limit theorem"
+    ],
+    [
+      "yOBRveCPXqU",
+      "Sampling distribution -- variance of sample mean"
+    ],
+    [
+      "V1IjHvKeriA",
+      "Sample mean -- mean of sample mean"
+    ],
+    [
+      "hfb_jOjEzVw",
+      "Sampling distribution -- sample mean"
+    ],
+    [
+      "cje3xJV5dVY",
+      "Sampling distribution -- sampling"
+    ],
+    [
+      "q03D7Ji4xrI",
+      "Random variable -- normal distribution"
+    ],
+    [
+      "3vjJAUMi9OY",
+      "Random variable - chi square, student-t, and F distributions"
+    ],
+    [
+      "Hb7XTsOzE2Q",
+      "Random variable -- exoponential distribuion"
+    ],
+    [
+      "_zVzVAdnqio",
+      "Random variable -- uniform continuous distribution"
+    ],
+    [
+      "k6VnsRfRcjo",
+      "Random variable -- hypergeometric distribution"
+    ],
+    [
+      "8_HOc0H9wq4",
+      "Random variable -- binormial distribution"
+    ],
+    [
+      "Tv1hjJaAaX0",
+      "Random variable -- continuous random variable"
+    ],
+    [
+      "7OaX4dig1J0",
+      "Random variable -- Poisson distribution"
+    ],
+    [
+      "OjAjR03nZl0",
+      "Random variable -- Bernoulli distribution"
+    ],
+    [
+      "716xk7jhJaM",
+      "Random variable -- property of expectation and variance"
+    ],
+    [
+      "-IYIzgqAWk0",
+      "Random variable -- uniform discrete distribution"
+    ],
+    [
+      "GF9LpCpiYSE",
+      "Random variable -- expection and variance"
+    ],
+    [
+      "hAL3twU3-0Q",
+      "Random variable -- discrete random variable"
+    ],
+    [
+      "4himGJIYN5I",
+      "Random variable -- definition"
+    ],
+    [
+      "f703WRltwLs",
+      "Probability -- combination"
+    ],
+    [
+      "979HbJPX9E0",
+      "Probability -- permutation"
+    ],
+    [
+      "rU9fc5s6WHM",
+      "Probability -- principle of counting"
+    ],
+    [
+      "vrdwzrdeS3w",
+      "Probability -- Bayes Theorem"
+    ],
+    [
+      "BdELu11WgDY",
+      "Probability -- multiplication rule"
+    ],
+    [
+      "eUQOYxgViwA",
+      "Probability -- statistical independence"
+    ],
+    [
+      "oG43mi4MXIA",
+      "Probability -- conditional probability"
+    ],
+    [
+      "6U3J5M9359I",
+      "Probability -- axiom of probability"
+    ],
+    [
+      "Q_868hpioGs",
+      "Probability -- odd ratio"
+    ],
+    [
+      "xM17Sbof8U4",
+      "Probaiblity - operation and property of events"
+    ],
+    [
+      "nqOoqS33TeQ",
+      "Probability -- random experiment"
+    ],
+    [
+      "T3yiPmZYYLg",
+      "Descriptive statistics - covariance and correlation coefficient"
+    ],
+    [
+      "ehAr63XQAZk",
+      "Descriptive statistics -- kurtosis"
+    ],
+    [
+      "LlCZ5RySjMQ",
+      "Descriptive Statistics - skewness"
+    ],
+    [
+      "TSfwOPEvyXM",
+      "Descriptive Statistics -- variance, standard deviation, coefficient of variation"
+    ],
+    [
+      "Ib4C10a8uBc",
+      "Descriptive Statistics - Interquartile Range (IQR)"
+    ],
+    [
+      "U_NDGLqw06M",
+      "Descriptive statistics -- range"
+    ],
+    [
+      "8-K3SsXuRoI",
+      "Descriptive Statistics - mode"
+    ],
+    [
+      "ZKuViB4RDqU",
+      "Descriptive Statistics - median"
+    ],
+    [
+      "tznjE3BxfB0",
+      "Descriptive Statistics -- Mean"
+    ]
+  ],
+  "Tea Shorts": [
+    [
+      "rXUpvIfEn20",
+      "Decaf is not caffeine-free"
+    ],
+    [
+      "GVLDgm0J9Rk",
+      "Decaffeinated Does Not Mean Caffeine-Free"
+    ],
+    [
+      "vSYcw9MCbIc",
+      "低因不是無咖啡因"
+    ]
+  ],
+  "DOTE 2011": [
+    [
+      "YohztO-NN2I",
+      "DOTE 2011G | Lesson 22| 21 NOV 2025"
+    ],
+    [
+      "3AEknGPFHww",
+      "DOTE 2011F | Lesson 22| 20 NOV 2025"
+    ],
+    [
+      "lGuq7yrWim0",
+      "DOTE 2011G | Lesson 21| 19 NOV 2025"
+    ],
+    [
+      "ewV3WdjSsvw",
+      "DOTE 2011F | Lesson 21| 17 NOV 2025"
+    ],
+    [
+      "k-F6-S8Mx8o",
+      "DOTE 2011G | Lesson 20| 14 NOV 2025"
+    ],
+    [
+      "8-H8oY7oy40",
+      "DOTE 2011F | Lesson 20| 13 NOV 2025"
+    ],
+    [
+      "b4QLaQyWLvc",
+      "DOTE 2011G | Lesson 19| 12 NOV 2025"
+    ],
+    [
+      "JrU5wOE0XOw",
+      "DOTE 2011F | Lesson 19| 10 NOV 2025"
+    ],
+    [
+      "qTx3F3uHQI8",
+      "DOTE 2011G | Lesson 18| 07 NOV 2025"
+    ],
+    [
+      "w2gA6XGzPB0",
+      "DOTE 2011G | Lesson 17 | 05 NOV 2025"
+    ],
+    [
+      "6hRYkBpnR-U",
+      "DOTE 2011F | Lesson 18| 03 NOV 2025"
+    ],
+    [
+      "sb1J4Cx0dr4",
+      "DOTE 2011G | Lesson 16 | 31 OCT 2025"
+    ],
+    [
+      "mXeeqhd5LqI",
+      "DOTE 2011F | Lesson 17| 30 OCT 2025"
+    ],
+    [
+      "kEkLPZEhqOc",
+      "DOTE 2011F | Lesson 16| 27 OCT 2025"
+    ],
+    [
+      "NDaQGk6KRYY",
+      "DOTE 2011G | Lesson 15 | 24 OCT 2025"
+    ],
+    [
+      "oa9ZE5-t7qg",
+      "DOTE 2011F | Lesson 15| 23 OCT 2025"
+    ],
+    [
+      "LZaz0vpnFjg",
+      "DOTE 2011G | Lesson 14 | 22 OCT 2025"
+    ],
+    [
+      "qE56wX-HF2U",
+      "DOTE 2011F | Lesson 14| 20 OCT 2025"
+    ],
+    [
+      "44XXBq7B7V8",
+      "DOTE 2011G | Lesson 13 | 17 OCT 2025"
+    ],
+    [
+      "IFpib7_xJYY",
+      "DOTE 2011F | Lesson 13| 16 OCT 2025"
+    ],
+    [
+      "bAHvIp9LPGU",
+      "DOTE 2011G | Lesson 12 | 15 OCT 2025"
+    ],
+    [
+      "8rV6nDla8S0",
+      "DOTE 2011F | Lesson 12| 13 OCT 2025"
+    ],
+    [
+      "P4Gf6ryHGVw",
+      "DOTE 2011G | Lesson 11 | 10 OCT 2025"
+    ],
+    [
+      "7oFVr4s7FNg",
+      "DOTE 2011F | Lesson 11| 09 OCT 2025"
+    ],
+    [
+      "faEox2WDND4",
+      "DOTE 2011G | Lesson 10 | 08 OCT 2025"
+    ],
+    [
+      "YiL4sjBWLIc",
+      "DOTE 2011F | Lesson 10| 06 OCT 2025"
+    ],
+    [
+      "J8mUX7LOAgA",
+      "DOTE 2011G | Lesson 9 | 03 OCT 2025"
+    ],
+    [
+      "bzf8Nb6-UHk",
+      "DOTE 2011F | Lesson 9| 02 OCT 2025"
+    ],
+    [
+      "vgCoBEipcGE",
+      "DOTE 2011F | Lesson 8| 29 SEP 2025"
+    ],
+    [
+      "Bg6lq2KPxPo",
+      "DOTE 2011F | Lesson 7| 25 SEP 2025"
+    ],
+    [
+      "onz9sfEVgoc",
+      "DOTE 2011F | Lesson 6| 22 SEP 2025"
+    ],
+    [
+      "VOFbmrLQrMw",
+      "DOTE 2011G | Lesson 8 | 26 SEP 2025"
+    ],
+    [
+      "zFuAaAMtKSc",
+      "DOTE 2011G | Lesson 7 | 24 SEP 2025"
+    ],
+    [
+      "q0KBEWUJYw0",
+      "DOTE 2011G | Lesson 6 | 19 SEP 2025"
+    ],
+    [
+      "el4QEtQaNlw",
+      "DOTE 2011F | Lesson 5 | 18 SEP 2025"
+    ],
+    [
+      "HDPvOPfx12g",
+      "DOTE 2011G | Lesson 5 | 17 SEP 2025"
+    ],
+    [
+      "jhqe5-ew3eI",
+      "DOTE 2011F | Lesson 4 | 15 SEP 2025"
+    ],
+    [
+      "ebkbXBqP9kY",
+      "DOTE 2011G | Lesson 4 | 12 SEP 2025"
+    ],
+    [
+      "gVx1o6GblDo",
+      "DOTE 2011F | Lesson 3 | 11 SEP 2025"
+    ],
+    [
+      "L-OCjFv50j8",
+      "DOTE 2011G | Lesson 3 | 10 SEP 2025"
+    ],
+    [
+      "V2xA539hKG0",
+      "DOTE 2011G | Lesson 2 | 05 SEP 2025"
+    ],
+    [
+      "Eu0Vuf73T0Y",
+      "DOTE 2011F | Lesson 2 | 04 SEP 2025"
+    ],
+    [
+      "CdysOkIS2gQ",
+      "DOTE 2011F | Lesson 1 | 01 SEP 2025"
+    ],
+    [
+      "iVnPTOYQ7MU",
+      "DOTE 2011B | Lesson 21 | 20  NOV 2024"
+    ],
+    [
+      "1VT86xFLwyU",
+      "DOTE 2011B | Lesson 22 | 25  NOV 2024"
+    ],
+    [
+      "JvYcGSddCmA",
+      "DOTE 2011B | Lesson 20 | 18 NOV 2024"
+    ],
+    [
+      "PsGej-k982w",
+      "DOTE 2011B | Lesson 19 | 11 NOV 2024"
+    ],
+    [
+      "nNSh8bpqwSQ",
+      "DOTE 2011B | Lesson 18 | 07 NOV 2024"
+    ],
+    [
+      "Z1Vty9mls-M",
+      "DOTE 2011B | Lesson 17 | 30 OCT 2024"
+    ],
+    [
+      "Z9_ip_U0Brc",
+      "DOTE 2011B | Lesson 15 | 23 OCT 2024"
+    ],
+    [
+      "_9of39ji57Y",
+      "DOTE 2011B | Lesson 14 | 21 OCT 2024"
+    ],
+    [
+      "JhE34O4m3nU",
+      "DOTE 2011B | Lesson 13 | 16 OCT 2024"
+    ],
+    [
+      "_K7UqFDP9fQ",
+      "DOTE 2011B | Lesson 12 | 14 OCT 2024"
+    ],
+    [
+      "-bWmLWs_mF0",
+      "DOTE 2011B | Lesson 11 | 09 OCT 2024"
+    ],
+    [
+      "WHWHsgoPfgM",
+      "DOTE 2011B | Lesson 10  | 07 OCT 2024"
+    ],
+    [
+      "GZ3z5xgG7RI",
+      "DOTE 2011B | Lesson 9 | 02 OCT 2024"
+    ],
+    [
+      "14JzsbAt0fw",
+      "DOTE 2011B | Lesson 8 | 30 SEP 2024"
+    ],
+    [
+      "Je3cRLY-wJI",
+      "DOTE 2011B | Lesson 7 | 23 SEP 2024"
+    ],
+    [
+      "KJdqFiaKBcc",
+      "DOTE 2011B | Lesson 6 | 23 SEP 2024"
+    ],
+    [
+      "KJiSJ9X7vY4",
+      "DOTE 2011B | Lesson 5 | 16 SEP 2024"
+    ],
+    [
+      "V_Qc_tERqWE",
+      "DOTE 2011B | Lesson 4 | 11 SEP 2024"
+    ],
+    [
+      "iNto65PdYck",
+      "DOTE 2011B | Lesson 3 | 09 SEP 2024"
+    ],
+    [
+      "teWXnrHYcOA",
+      "DOTE 2011B | Lesson 2 | 04 SEP 2024"
+    ],
+    [
+      "IHfSJrxnHLQ",
+      "DOTE 2011B | Lesson 1 | 02 SEP 2024"
+    ]
+  ],
+  "DOTE 5001": [
+    [
+      "vLlo66QItL4",
+      "DOTE 5001 | 2026 Lesson 10 | Micoeconomic Theory"
+    ],
+    [
+      "vlGjax8hpYU",
+      "DOTE 5001 | 2026 Lesson 9 | Micoeconomic Theory"
+    ],
+    [
+      "pUw9uBrMVZI",
+      "DOTE 5001 | 2026 Lesson 8 | Micoeconomic Theory"
+    ],
+    [
+      "TzHBAG2ogl8",
+      "DOTE 5001 | 2026 Lesson 7 | Micoeconomic Theory"
+    ],
+    [
+      "r-qrYqkZ4a4",
+      "DOTE 5001 | 2026 Lesson 6 | Micoeconomic Theory"
+    ],
+    [
+      "ShGKqui1TlE",
+      "DOTE 5001 | 2026 Lesson 5 | Micoeconomic Theory"
+    ],
+    [
+      "iLPW5WIu32A",
+      "DOTE 5001 | 2026 Lesson 4 | Micoeconomic Theory"
+    ],
+    [
+      "XA06flvgC6g",
+      "DOTE 5001 | 2026 Lesson 3 | Micoeconomic Theory"
+    ],
+    [
+      "5mTxUJoSDtI",
+      "DOTE 5001 | 2026 Lesson 2 | Micoeconomic Theory"
+    ],
+    [
+      "TZ9l8pHeNxk",
+      "DOTE 5001 | 2026 Lesson 1 | Micoeconomic Theory"
+    ],
+    [
+      "kuG_JlWqEeY",
+      "DOTE 5001 | Lesson 12| 20 NOV 2025"
+    ],
+    [
+      "eDl_TKYJYlw",
+      "DOTE 5001 | Lesson 11| 13 NOV 2025"
+    ],
+    [
+      "N0xwhog2VKg",
+      "DOTE 5001 | Lesson 10| 06 NOV 2025"
+    ],
+    [
+      "4WySUtwDpx8",
+      "DOTE 5001 | Lesson 9| 30 OCT 2025"
+    ],
+    [
+      "b1_rfBu6qGU",
+      "DOTE 5001 | Lesson 8| 23 OCT 2025"
+    ],
+    [
+      "Bd0eRAQrd5I",
+      "DOTE 5001 | Lesson 7| 16 OCT 2025"
+    ],
+    [
+      "d9P4n9HlUO0",
+      "DOTE 5001 | Lesson 6| 09 OCT 2025"
+    ],
+    [
+      "LeXKgXHHqJQ",
+      "DOTE 5001 | Lesson 5| 02 OCT 2025"
+    ],
+    [
+      "etrx34xYgNo",
+      "DOTE 5001 | Lesson 4| 25 SEP 2025"
+    ],
+    [
+      "EdO29Zlw91Y",
+      "DOTE 5001 | Lesson 3 | 18 SEP 2025"
+    ],
+    [
+      "qkgiYSzRZ2U",
+      "DOTE 5001 | Lesson 2 | 11 SEP 2025"
+    ],
+    [
+      "Q74Qayp1-lg",
+      "DOTE 5001 | Lesson 9 | 10 NOV 2024"
+    ],
+    [
+      "Nra37OPQ2Yo",
+      "DOTE 5001 | Lesson 9 | 13 NOV 2024"
+    ],
+    [
+      "MpJbixkUft0",
+      "DOTE 5001 | Lesson 8 | 28 OCT 2024"
+    ],
+    [
+      "TDtaC1c4YDw",
+      "DOTE 5001 | Lesson 7 | 22 OCT 2024"
+    ],
+    [
+      "my_DD7HCtoo",
+      "DOTE 5001 | Lesson 6 | 15 OCT 2024"
+    ],
+    [
+      "fXO0Jpla_QM",
+      "DOTE 5001 | Lesson 4 | 08 OCT 2024"
+    ],
+    [
+      "FmOTm1Al7gk",
+      "DOTE 5001 | Microeconomic Theory | Lesson 4 | 24 SEP 2024"
+    ],
+    [
+      "GJGbWK7625w",
+      "DOTE 5001 | Microeconomic Theory | Lesson 2 | 10 SEP 2024"
+    ],
+    [
+      "emfNIahJ8XM",
+      "DOTE 5001 | Microeconomic Theory | Lesson 3| 17 SEP 2024"
+    ],
+    [
+      "pvF66TYSZH8",
+      "DOTE 5001 | Microeconomic Theory | Lesson 1 | 03 SEP 2024"
+    ]
+  ],
+  "DOTE 5011": [
+    [
+      "_0u2KGoQId8",
+      "DOTE 5011 | 2026 Lesson 1 | Statisical Analysis"
+    ]
+  ],
+  "DOTE 5110": [
+    [
+      "VsZpffKct2k",
+      "DOTE 5110 | 2026 Lesson 8 | Statisical Analysis"
+    ],
+    [
+      "DbkfuyywvBY",
+      "DOTE 5110 | 2026 Lesson 7 | Statisical Analysis"
+    ],
+    [
+      "JDYE06IlcUI",
+      "DOTE 5110 | 2026 Lesson 6 | Statisical Analysis"
+    ],
+    [
+      "lj7iaz8jx1A",
+      "DOTE 5110 | 2026 Lesson 5 | Statisical Analysis"
+    ],
+    [
+      "zDRLYB1ZvU8",
+      "DOTE 5110 | 2026 Lesson 4 | Statisical Analysis"
+    ],
+    [
+      "SpVN8KmQ16g",
+      "DOTE 5110 | 2026 Lesson 3 | Statisical Analysis"
+    ],
+    [
+      "5j3L4y8ZAaU",
+      "DOTE 5110 | 2026 Lesson 2 | Statisical Analysis"
+    ],
+    [
+      "m128B2dQk18",
+      "DOTE 5110I | Lesson 10 | 06 NOV 2025"
+    ],
+    [
+      "UbK6-QZKiIM",
+      "DOTE 5110I | Lesson 9 | 30 OCT 2025"
+    ],
+    [
+      "kWzxieGOowQ",
+      "DOTE 5110I | Lesson 8 | 23 OCT 2025"
+    ],
+    [
+      "kaepk8K-3As",
+      "DOTE 5110I | Lesson 7 | 16 OCT 2025"
+    ],
+    [
+      "47VF6hIrGJA",
+      "DOTE 5110I | Lesson 6 | 09 OCT 2025"
+    ],
+    [
+      "YRyzMYXdzoo",
+      "DOTE 5110I | Lesson 5 | 02 OCT 2025"
+    ],
+    [
+      "KbjyTf5TXaU",
+      "DOTE 5110I | Lesson 4 | 25 SEP 2025"
+    ],
+    [
+      "n-_ZaCOC7gk",
+      "DOTE 5110I | Lesson 3 | 18 SEP 2025"
+    ],
+    [
+      "-lYpihq-g7c",
+      "DOTE 5110I | Lesson 2 | 11 SEP 2025"
+    ],
+    [
+      "EatV1BH86NQ",
+      "DOTE 5110I | Lesson 1 | 04 SEP 2025"
+    ],
+    [
+      "oJUL2E89q60",
+      "DOTE 5110 IS | Lesson 10 | 15 NOV 2024"
+    ],
+    [
+      "xuEocfu4jXs",
+      "DOTE 5110 IT | Lesson 10 | 13 NOV 2024"
+    ],
+    [
+      "oo8vl3v4RQc",
+      "DOTE 5110 IS | Lesson 8 | 01 NOV 2024"
+    ],
+    [
+      "kUXHzdQLFWM",
+      "DOTE 5110 IT | Lesson 9 | 06 NOV 2024"
+    ],
+    [
+      "Pc97SgguYz0",
+      "DOTE 5110 IS | Lesson 8 | 01 NOV 2024"
+    ],
+    [
+      "j-zfilsp6wE",
+      "DOTE 5110 IT | Lesson 8 | 30 OCT 2024"
+    ],
+    [
+      "mP430n6XJe8",
+      "DOTE 5110 IS | Lesson 7 | 25 OCT 2024"
+    ],
+    [
+      "yeCHa0j44GA",
+      "DOTE 5110 IT | Lesson 7 | 23 OCT 2024"
+    ],
+    [
+      "KY-BEWfhpd0",
+      "DOTE 5110 IS | Lesson 6 | 19 OCT 2024"
+    ],
+    [
+      "EnxIkMu4964",
+      "DOTE 5110 IS | Lesson 5 | 19 OCT 2024"
+    ],
+    [
+      "kSaDjkJU9JA",
+      "DOTE 5110 IT | Lesson 6 | 16 OCT 2024"
+    ],
+    [
+      "aijYi9jZwts",
+      "DOTE 5110 IT | Lesson 5 | 09 OCT 2024"
+    ],
+    [
+      "kzXeNE3QXws",
+      "DOTE 5110 IS | Lesson 4 | 04 OCT 2024"
+    ],
+    [
+      "MYTrxV1so3w",
+      "DOTE 5110 IT | Lesson 4 | 02 OCT 2024"
+    ],
+    [
+      "HbJixcEEJRQ",
+      "DOTE 5110 IS | Lesson 3 | 27 SEP 2024"
+    ],
+    [
+      "LOK_R2F6gi0",
+      "DOTE 5110 IT | Lesson 3 | 26 SEP 2024"
+    ],
+    [
+      "urZKAPbajuA",
+      "DOTE 5110 IS | Lesson 2 | 20 SEP 2024"
+    ],
+    [
+      "h0toT00qQOk",
+      "DOTE 5110 IS | Lesson 1 | 13 SEP 2024"
+    ],
+    [
+      "fet2PqAjTdg",
+      "DOTE 5110 IT | Lesson 2 | 11 SEP 2024"
+    ],
+    [
+      "d87LwcGA49U",
+      "DOTE 5110 IT | Lesson 1 | 04 SEP 2024"
+    ]
+  ],
+  "DSME 2011": [
+    [
+      "dhCHGV8T7c4",
+      "DSME 2011 | Section G | 01 DEC 2023 | Lession 22 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "MKkiLee9qYI",
+      "DSME 2011 | Section G | 29 NOV 2023 | Lession 21 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "I7ITMZTLKYk",
+      "DSME 2011 | Section F | 30 NOV 2023 | Lession 20 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "nMBaAo9fGEk",
+      "DSME 2011 | Section F | 27 NOV 2023 | Lession 19 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "CpYbCTeKIJY",
+      "DSME 2011 | Section G | 24 NOV 2023 | Lession 20 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "zXpiF_mnYO4",
+      "DSME 2011 | Section F | 21 NOV 2023 | Lession 18 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "cDjKG-VyVc0",
+      "DSME 2011 | Section G | 22 NOV 2023 | Lession 19 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "NeJKg_ibTdE",
+      "DSME 2011 | Section F | 21 NOV 2023 | Lession 17 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "PlIBGF6rcr8",
+      "DSME 2011 | Section G | 17 NOV 2023 | Lession 18 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "bN7_3PHS9v8",
+      "DSME 2011 | Section F | 16 NOV 2023 | Lession 16 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "vCsLfEKE2Tg",
+      "DSME 2011 | Section G | 15 NOV 2023 | Lession 17 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "cAn6tTyYp3I",
+      "DSME 2011 | Section F | 13 NOV 2023 | Lession 15 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "OXQao4N9szM",
+      "DSME 2011 | Section G | 10 NOV 2023 | Lession 16 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "sJ2kFIhvtQ4",
+      "DSME 2011 | Section G | 04 NOV 2023 | Lession 15 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "qcoJaZxyXCE",
+      "DSME 2011 | Section F | 02 NOV 2023 | Lession 14 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "-_yZpaX-MX0",
+      "DSME 2011 | Section F | 30 OCT 2023 | Lession 13 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "DPilKgZkW6M",
+      "DSME 2011 | Section G | 27 OCT 2023 | Lession 14 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "8euDvklqVGw",
+      "DSME 2011 | Section F | 26 OCT 2023 | Lession 12 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "0OBuCIg6yJQ",
+      "DSME 2011 | Section G | 25 OCT 2023 | Lession 13 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "KJHv2OlJszY",
+      "DSME 2011 | Section G | 20 OCT 2023 | Lession 12 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "huScyRmHhXI",
+      "DSME 2011 | Section F | 19 OCT 2023 | Lession 11 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "l6Vwr6WH_9k",
+      "DSME 2011 | Section G | 13 OCT 2023 | Lession 11 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "WOp0Lxy4IyU",
+      "DSME 2011 | Section F | 12 OCT 2023 | Lession 10 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "haI4QMe1HgY",
+      "DSME 2011 | Section G | 11 OCT 2023 | Lession 10 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "vHsF0yo5v48",
+      "DSME 2011 | Section F | 9 OCT 2023 | Lession 9 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "Icq83lMkoLQ",
+      "DSME 2011 | Section G | 06 OCT 2023 | Lession 9 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "we6WCP5vLWo",
+      "DSME 2011 | Section F | 05 OCT 2023 | Lession 8 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "X5Cfcv-6wj0",
+      "DSME 2011 | Section G | 04 OCT 2023 | Lession 8 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "WEYJdqR62QQ",
+      "DSME 2011 | Section G | 29 SEP 2023 | Lession 7 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "-6teQ68alQM",
+      "DSME 2011 | Section F | 28 SEP 2023 | Lession 7 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "CS_Xg_Tld_g",
+      "DSME 2011 | Section G | 27 SEP 2023 | Lession 6 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "FYRsFR1yp5M",
+      "DSME 2011 | Section F | 25 SEP 2023 | Lession 6 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "8XbHQV6z1Pc",
+      "DSME 2011 | Section F | 21 SEP 2023 | Lession 5 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "ck3YTA2pQlE",
+      "DSME 2011 | Section G | 20 SEP 2023 | Lession 4 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "SlQReyzo8rM",
+      "DSME 2011 | Section F | 18 SEP 2023 | Lession 4 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "1FvsoguJKhk",
+      "DSME 2011 | Section G | 15 SEP 2023 | Lession 3 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "k5hndkiGMac",
+      "DSME 2011 | Section F | 14 SEP 2023 | Lession 3 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "SPNHWKy5RMc",
+      "DSME 2011 | Section G | 13 SEP 2023 | Lession 2 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "cHwmXuv_Nkk",
+      "DSME 2011 | Section F | 11 SEP 2023 | Lession 2 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "prF_LVdwkTU",
+      "DSME 2011 | Section G | 06 SEP 2023 | Lession 1 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "Ttx9F7rbCZc",
+      "DSME 2011 | Section F | 04 SEP 2023 | Lession 1 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "SPytCRJGChs",
+      "DSME 2011 | Section C | 23 NOV 2022 | Lesson 22|  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "cM7mcnljgcY",
+      "DSME 2011 | Section E | 22 NOV 2022 | Lesson 22|  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "5GpTyc3dDqY",
+      "DSME 2011 | Section C | 21 NOV 2022 | Lesson 21|  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "dhGlNFkNW0E",
+      "DSME 2011 | Section E | 17 NOV 2022 | Lesson 21 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "15Q1raHLw6M",
+      "DSME 2011 | Section C | 16 NOV 2022 | Lesson 20 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "x5w70X9-EBQ",
+      "DSME 2011 | Section E | 15 NOV 2022 | Lesson 20 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "xI1cw-k_0Bw",
+      "DSME 2011 | Section C | 14 NOV 2022 | Lesson 19 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "ax6j7EqMumM",
+      "DSME 2011 | Section E | 10 NOV 2022 | Lesson 19 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "69KiPmy9IFA",
+      "DSME 2011 | Section C | 09 NOV 2022 | Lesson 18 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "W1VT7N0wBt8",
+      "DSME 2011 | Section E | 08 NOV 2022 | Lesson 18 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "EE_1eYJCEdI",
+      "DSME 2011 | Section C | 07 NOV 2022 | Lesson 17 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "1Z1WMeStxIE",
+      "DSME 2011 | Section E | 03 NOV 2022 | Lesson 17 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "8fNDNwxxVQs",
+      "DSME 2011 | Section C | 02 NOV 2022 | Lesson 16 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "Ju9bk6DI3E8",
+      "DSME 2011 | Section E | 01 NOV 2022 | Lesson 16 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "8ddcAscAHKg",
+      "DSME 2011 | Section C | 31 OCT 2022 | Lesson 15 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "5418-9ZoeAo",
+      "DSME 2011 | Section E | 26 OCT 2022 | Lesson 15 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "BlHu-6d4_Rw",
+      "DSME 2011 | Section C | 26 OCT 2022 | Lesson 14 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "I9-WYRwcOtU",
+      "DSME 2011 | Section E | 25 OCT 2022 | Lesson 14 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "lrcpuA6diec",
+      "DSME 2011 | Section C | 24 OCT 2022 | Lesson 13 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "WTnC5qDWROE",
+      "DSME 2011 | Section E | 20 OCT 2022 | Lesson 13 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "VIoJzdKMSKg",
+      "DSME 2011 | Section C | 19 OCT 2022 | Lesson 12 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "2p4D5SE8b7E",
+      "DSME 2011 | Section E | 18 OCT 2022 | Lesson 12 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "qDjeQz4LxFY",
+      "DSME 2011 | Section C | 17 OCT 2022 | Lesson 11 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "eF6OiqYJphI",
+      "DSME 2011 | Section E | 13 OCT 2022 | Lesson 11 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "Ab2f8OJLn8k",
+      "DSME 2011 | Section C | 12 OCT 2022 | Lesson 10 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "5jJr-1g3B_U",
+      "DSME 2011 | Section E | 11 OCT 2022 | Lesson 10 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "BRDqDxlowaw",
+      "DSME 2011 | Section C | 10 OCT 2022 | Lesson 9 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "9P--kIWXRm4",
+      "DSME 2011 | Section E | 06 OCT 2022 | Lesson 9 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "61F-_MmWHPY",
+      "DSME 2011 | Section C | 05 OCT 2022 | Lesson 8 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "UQiUsADYKGM",
+      "DSME 2011 | Section C | 03 OCT 2022 | Lesson 7 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "WDgPg9VAjVg",
+      "DSME 2011 | Section E | 29 SEP 2022 | Lesson 8 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "5nISJtzvNh0",
+      "DSME 2011 | Section C | 22 SEP 2022 | Lesson 6 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "9-GIFPLu8no",
+      "DSME 2011 | Section E | 27 SEP 2022 | Lesson 7 |  Statistical Analysis for Business Decisions"
+    ],
+    [
+      "Zv_OC09l3kI",
+      "DSME 2011 | Section E | 22 SEP 2022 | Lesson 6 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "jm0NQa1ZX90",
+      "DSME 2011 | Section C | 21 SEP 2022 | Lession 4 | Statistical Analysis for Business Decision"
+    ],
+    [
+      "L1nzWXJNNi4",
+      "DSME 2011 Section B 22 NOV 2021"
+    ],
+    [
+      "Qy-7Qyjj3O0",
+      "DSME 2011 Section B 29 NOV 2021"
+    ],
+    [
+      "EiIdWXtVCdM",
+      "DSME 2011 Section B 17 NOV 2021"
+    ],
+    [
+      "crXzGgxdP88",
+      "DSME 2011 Section B 10 NOV 2021"
+    ],
+    [
+      "_40bTFpPFEA",
+      "DSME 2011 Section B 15 NOV 2021"
+    ],
+    [
+      "Qxsv0BPbpdU",
+      "DSME 2011 Section B 27 OCT 2021"
+    ],
+    [
+      "wXtPaSJ8wAo",
+      "DSME 2011 Section B 08 NOV 2021"
+    ],
+    [
+      "YJKHSsM_iJM",
+      "DSME 2011 Section B 03 NOV 2021"
+    ],
+    [
+      "m_DWZLk-Umg",
+      "DSME 2011 Section B 01 NOV 2021"
+    ],
+    [
+      "daW_yrgbFes",
+      "DSME 2011 Section B 25 OCT 2021"
+    ],
+    [
+      "52HhvhZ4Ilc",
+      "DSME 2011 Section B 29 SEP 2021"
+    ],
+    [
+      "NycsQqoNO0o",
+      "DSME 2011 Section B 20 OCT 2021"
+    ],
+    [
+      "K4jkV7G6GT0",
+      "DSME 2011 Section B 18 OCT 2021"
+    ],
+    [
+      "pQJ87IRtIaQ",
+      "DSME 2011 Section B 11 OCT 2021"
+    ],
+    [
+      "vZGhbQNzKZQ",
+      "DSME 2011 Section B 27 SEP 2021"
+    ],
+    [
+      "1ehCQL22xDE",
+      "DSME 2011 Section B 06 OCT 2021"
+    ],
+    [
+      "EirFXfchOMc",
+      "DSME 2011 Section B 04 OCT 2021"
+    ],
+    [
+      "gvkZefBbSGI",
+      "DSME 2011 | Section E | 20 SEP 2022 | Lesson 5 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "09oCEcnCO60",
+      "DSME 2011 Section B 20 SEP 2021"
+    ],
+    [
+      "I91uNsuGacw",
+      "DSME 2011 Section B 15 SEP 2021"
+    ],
+    [
+      "JdaQ2QfIqDY",
+      "DSME 2011 Section B 08 SEP 2021"
+    ],
+    [
+      "R_D46hMLIy4",
+      "DSME 2011 Section B 13 SEP 2021"
+    ],
+    [
+      "ud087brLj94",
+      "DSME 2011 Section B 06 SEP 2021"
+    ],
+    [
+      "K4sec6PRFsk",
+      "DSME 2011 | Section C | 19 SEP 2022 | Lesson 3 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "OkC7dF5E1eA",
+      "DSME 2011 | Section E | 13 SEP 2022 | Lesson 3 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "rePes68Oehg",
+      "DSME 2011 | Section E  | 15 SEP 2022 | Lession 4 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "glx6qs3VNh4",
+      "DSME 2011 | Section E | 08 SEP 2022 | Lesson 2 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "G1j8OjUrgn0",
+      "DSME 2011 | Section E | 06 SEP 2022 | Lesson 1 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "WtjJ_GwJpH8",
+      "DSME 2011 | Section C | 14 SEP 2022 | Lesson 2 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "GvoNES6vew4",
+      "DSME 2011 | Section C | 07 SEP 2022 | Lesson 1 | Statistical Analysis for Business Decisions"
+    ],
+    [
+      "BAH1ZyGLvdc",
+      "DSME2011A -- 24 NOV 2020"
+    ],
+    [
+      "fIEOtd1XMec",
+      "DSME2011H -- 24 NOV 2020"
+    ],
+    [
+      "dViBHNFWVDk",
+      "DSME2011H -- 17 NOV 2020"
+    ],
+    [
+      "6etdzd6XRco",
+      "DSME2011A -- 17 NOV 2020"
+    ],
+    [
+      "VNnwb5jiN-A",
+      "DSME2011A -- 12 NOV 2020"
+    ],
+    [
+      "jFq3KwAdCOY",
+      "DSME2011H -- 12 NOV 2020"
+    ],
+    [
+      "ceCUUt6Q53o",
+      "DSME2011A -- 10 NOV 2020"
+    ],
+    [
+      "XgPLBRHUcUk",
+      "DSME2011H -- 10 NOV 2020"
+    ],
+    [
+      "lxBBYPgU5z0",
+      "DSME2011H -- 05 NOV 2020"
+    ],
+    [
+      "Z8LGkjBZRNU",
+      "DSME2011A  -- 05 NOV 2020"
+    ],
+    [
+      "4jc-FtjYdaw",
+      "DSME2011A -- 03 NOV 2020"
+    ],
+    [
+      "zXIE1lz0IsI",
+      "DSME2011H -- 03 Nov 2020"
+    ],
+    [
+      "PleY2Z46vEM",
+      "DSME2011H -- 29 OCT 2020"
+    ],
+    [
+      "gMvKNEMCilM",
+      "DSME2011A -- 29 OCT 2020"
+    ],
+    [
+      "SIjoiywyzSI",
+      "DSME2011A -- 27 OCT 2020"
+    ],
+    [
+      "P-re6LqDfcY",
+      "DSME2011H -- 27 OCT 2020"
+    ],
+    [
+      "rwsEtCLf-vE",
+      "DSME2011H  -- 22 OCT 2020"
+    ],
+    [
+      "at3hB5cD4xg",
+      "DSME2011A -- 22 OCT 2020"
+    ],
+    [
+      "AsRXTQH1-cE",
+      "DSME2011A -- 20 OCT 2020"
+    ],
+    [
+      "yuHimfYQRHc",
+      "DSME2011H  -- 20 OCT 2020"
+    ],
+    [
+      "y8L8tINWuHY",
+      "DSME2011A -- 15 OCT 2015"
+    ],
+    [
+      "xrYQ5cZI1V4",
+      "DSME2011H -- 15 OCT 2020"
+    ],
+    [
+      "RRz2BZhXPOY",
+      "DSME2011H  13 OCT 2020"
+    ],
+    [
+      "rd1wqmpoeaU",
+      "DSME2011A  -- 13 OCT 2020"
+    ],
+    [
+      "fG44JhdfUZc",
+      "DSME2011H  -- 08 OCT 2020"
+    ],
+    [
+      "2ft1TUgs-6c",
+      "DSME2011A -- 08 OCT 2020"
+    ],
+    [
+      "coknnlZ4PfA",
+      "DSME2011A -- 06 OCT 2020"
+    ],
+    [
+      "Mv9w5HPZPRw",
+      "DSME2011H  -- 09 OCT 2020"
+    ],
+    [
+      "LJcS7INKtlU",
+      "DSME2011A  29 SEP 2020"
+    ],
+    [
+      "Zu2CL52Gx_Q",
+      "DSME2011H  29 SEP 2020"
+    ],
+    [
+      "1PdFpResb4I",
+      "DSME2011H  24 SEP 2020"
+    ],
+    [
+      "HzuPcMkRCQs",
+      "DSME2011A  24 SEP 2020"
+    ],
+    [
+      "9V7h8KuXL_w",
+      "DSME2011H  22 SEP 2020"
+    ],
+    [
+      "xa9sz90tspk",
+      "DSME2011A  22 SEP 2020"
+    ],
+    [
+      "ONtw8F5AG3g",
+      "DSME2011H  17 SEP 2020"
+    ],
+    [
+      "uKFIx246HPA",
+      "DSME2011A  17 SEP 2020"
+    ],
+    [
+      "bV4yKGLI5n0",
+      "DSME2011H 15 SEP 2020"
+    ],
+    [
+      "v6O2OAl6zcE",
+      "DSME2011A  15 SEP 2020"
+    ],
+    [
+      "d8KShLe5KcM",
+      "DSME2011H  10 SEP 2020"
+    ],
+    [
+      "wPgwnfbxcoE",
+      "DSME2011A  10 SEP 2020"
+    ],
+    [
+      "BFYtuJiV-iA",
+      "DSME2011H  08 SEP 2020"
+    ],
+    [
+      "ac-ZcLt3TlU",
+      "DSME2011A  08 SEP 2020"
+    ]
+  ],
+  "DSME 5001": [
+    [
+      "DuY7lnRLcBw",
+      "DSME 5001 | Microeconomic Theory | 05 DEC 2023 | Lesson 11"
+    ],
+    [
+      "yHebOHjQ_Ao",
+      "DSME 5001 | Microeconomic Theory | 04 DEC 2023 | Lesson 10"
+    ],
+    [
+      "D9gA7Jwq2B4",
+      "DSME 5001 | Microeconomic Theory | 29 NOV 2023 | Lesson 9"
+    ],
+    [
+      "M8AZzwrnRMc",
+      "DSME 5001 | Microeconomic Theory | 20 NOV 2023 | Lesson 8"
+    ],
+    [
+      "Lgh9NrRBFFc",
+      "DSME 5001 | Microeconomic Theory | 20 NOV 2023 | Lesson 7"
+    ],
+    [
+      "KYNiHPcGf2k",
+      "DSME 5001 | Microeconomic Theory | 06 NOV 2023 | Lesson 6"
+    ],
+    [
+      "y3REQEepky0",
+      "DSME 5001 | Microeconomic Theory | 30 OCT 2023 | Lesson 5"
+    ],
+    [
+      "BFuGY3OGVsE",
+      "DSME 5001 | Microeconomic Theory | 25 SEP 2023 | Lesson 4"
+    ],
+    [
+      "CFpmbWRD0n0",
+      "DSME 5001 | Microeconomic Theory | 18 SEP 2023 | Lesson 3"
+    ],
+    [
+      "nLovrYH509c",
+      "DSME 5001 | Microeconomic Theory | 11 SEP 2023 | Lesson 2"
+    ],
+    [
+      "mah9vdPDexE",
+      "DSME 5001 | Microeconomic Theory | 04 SEP 2023 | Lesson 1"
+    ],
+    [
+      "3CJjjrlv8mQ",
+      "DSME 5001 | Microeconomic Theory | 25 NOV 2022 | Lesson 12"
+    ],
+    [
+      "aRhEF2NkC_E",
+      "DSME 5001 | Microeconomic Theory | 11 NOV 2022 | Lesson 11"
+    ],
+    [
+      "KB045OWCkpQ",
+      "DSME 5001 | Microeconomic Theory | 11 NOV 2022 | Lesson 10"
+    ],
+    [
+      "aVqj-v6Zpgk",
+      "DSME 5001 | Microeconomic Theory | 04 NOV 2022 | Lesson 9"
+    ],
+    [
+      "VLbIvsGvt60",
+      "DSME 5001 | Microeconomic Theory | 28 OCT 2022 | Lesson 8"
+    ],
+    [
+      "my79qT3HBOs",
+      "DSME 5001 | Microeconomic Theory | 21 OCT 2022 | Lesson 7"
+    ],
+    [
+      "pbKt6DBPr6s",
+      "DSME 5001 | Microeconomic Theory | 14 OCT 2022 | Lesson 6"
+    ],
+    [
+      "NDyslnhWfd8",
+      "DSME 5001 | Microeconomic Theory | 07 OCT 2022 | Lesson 5"
+    ],
+    [
+      "7gVLP8YzFXQ",
+      "DSME 5001 | Microeconomic Theory | 30 SEP 2022 | Lesson 4"
+    ],
+    [
+      "sS76PmZKsTM",
+      "DSME 5001 | Microeconomic Theory | 23 SEP 2022 | Lesson 3"
+    ],
+    [
+      "NVTDOghu7oU",
+      "DSME 5001 | Microeconomic Theory | 16 SEP 2022 | Lesson 2"
+    ]
+  ],
+  "DSME 5110": [
+    [
+      "FedPx0D3a28",
+      "DSME 5110 | Section IT | 27 OCT 2023 | Lession 8 | Machine Learning"
+    ],
+    [
+      "xVOukrg45OQ",
+      "DSME 5110 | Section IT | 03 NOV 2023 | Lession 8 | Machine Learning"
+    ],
+    [
+      "L2OCk-EnM70",
+      "DSME 5110 | Section IT | 13 OCT 2023 | Lession 7 | Prediction"
+    ],
+    [
+      "xEYy-rc7yks",
+      "DSME 5110 | Section IT | 13 OCT 2023 | Lession 6 | More Regression"
+    ],
+    [
+      "uPozHMqrpOw",
+      "DSME 5110 | Section IT | 06 OCT 2023 | Lession 5 | More Regression"
+    ],
+    [
+      "w0YDt7W1GQs",
+      "DSME 5110 | Section IT | 29 SEP 2023 | Lession 4 | Regression"
+    ],
+    [
+      "pt6BPsvMwk8",
+      "DSME 5110 | Section IT | 22 SEP 2023 | Lession 3 | Estimation and Hypothesis Testing"
+    ],
+    [
+      "8-GB25FyeQE",
+      "DSME 5110 | Section IT | 15 SEP 2023 | Lession 2 | Exploratory Data Analysis"
+    ],
+    [
+      "B3-9wOC_l9o",
+      "DSME 5110 | Section IT | 05 SEP 2023 | Lession 1 | Data"
+    ]
+  ],
+  "FINA 6282": [
+    [
+      "cn0BU8XwyN0",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 9: Classical Macro and Economic Growth"
+    ],
+    [
+      "xPxRaEJhJrQ",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 8: Platform, Network and Bitcoin"
+    ],
+    [
+      "wRlVDJeknJ8",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 7: Public Good and Externality"
+    ],
+    [
+      "t_0Vc4jGFXc",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 6: Contract Theory"
+    ],
+    [
+      "LTmy16ZYjs4",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 5: Game Theory"
+    ],
+    [
+      "W86D3uJ-rEw",
+      "FINA 6282FD | Economics for Finance Practice | Lesson 4: Uncertainty and intertemporal choice"
+    ],
+    [
+      "KLOloHdSN2I",
+      "FINA 6282FD | Economics for Finance Practice | 16 DEC 2023 | Lesson 3: Equilibrium and Uncertainy"
+    ],
+    [
+      "_VPLVHu0npg",
+      "FINA 6282FD | Economics for Finance Practice | 16 DEC 2023 | Lesson 2: Foundation of Market I"
+    ],
+    [
+      "-jlcsI7P5I0",
+      "FINA 6282FD | Economics for Finance Practice | 09 DEC 2023 | Lesson 1: Market and Financial Market"
+    ]
+  ]
+}

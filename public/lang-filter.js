@@ -114,6 +114,29 @@
     var moduleValue = moduleField && 'value' in moduleField ? moduleField.value : '';
     var topicValue = topic && 'value' in topic ? topic.value : '';
     var languageValue = language && 'value' in language ? language.value : '';
+    var archive = document.getElementById('archive-link');
+    if (archive) {
+      var target = new URL(archive.href);
+      if (raw) target.searchParams.set('q', raw);
+      else target.searchParams.delete('q');
+      archive.href = target.pathname + target.search;
+    }
+    var channel = document.getElementById('channel');
+    if (channel) {
+      var any = false;
+      channel.querySelectorAll('[data-subject]').forEach(function (row) {
+        var subject = row.dataset.subject;
+        var slug = subject.startsWith('Accounting') ? 'micro-cases' :
+          subject.startsWith('LAE') ? 'lae-what-is' : subject === 'Tea Shorts' ? 'tea-shorts' : 'p1';
+        var haystack = (subject + ' ' + row.querySelector('h3').textContent + ' ' + slug).toLowerCase();
+        row.hidden = !tokens.length || !!moduleValue || !!languageValue ||
+          (!!topicValue && topicValue !== subject.split(' · ')[0]) ||
+          (!!collectionValue && collectionValue !== slug) ||
+          !tokens.every(function (token) { return haystack.includes(token); });
+        if (!row.hidden) any = true;
+      });
+      channel.hidden = !any;
+    }
     Array.prototype.forEach.call(items, function (item) {
       var hay = item.getAttribute('data-haystack') || '';
       var matches =

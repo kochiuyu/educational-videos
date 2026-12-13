@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import { videos } from '../data/catalog';
+import archive from '../../catalog/channel-links.json';
+const known = new Set(videos.map(v=>v.youtube_id));
+const groups = Object.entries(archive);
+for (const [subject, entries] of groups) {
+  for (const [id,title] of entries) {
+    if (!title || known.has(id) || !/^[\w-]{11}$/.test(id)) throw Error('Check '+subject+' recording '+id);
+    known.add(id);
+  }
+}
+const total = known.size - videos.length;
+---
+<Base title="Teaching archive · Educational Videos" description="Browse more teaching videos by Prof. Chiu Yu KO on YouTube.">
+  <header class="page-intro" id="archive-intro">
+    <h1>Teaching archive</h1>
+    <p>{total} additional recordings from <a href="https://www.youtube.com/@ChiuYuKo">@ChiuYuKo</a>. Links open on YouTube. All language versions are listed here.</p>
+    <label for="archive-query">Search by title, subject or course code</label>
+    <input type="search" id="archive-query" placeholder="Try P1 Maths, LaTeX or DOTE 5110" />
+    <p role="status" id="archive-count"></p>
+  </header>
+  <div id="archive-list">
+    {groups.map(([subject,entries])=><details>
+      <summary>{subject} <span>{entries.length}</span></summary>
+      <ul>{entries.map(([id,title])=><li><a href={'https://www.youtube.com/watch?v='+id}>{title}</a></li>)}</ul>
+    </details>)}
+  </div>
+</Base>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#archive-query')!;
+  input.value = new URLSearchParams(location.search).get('q') || '';
+  const list = Array.from(document.querySelectorAll<HTMLDetailsElement>('#archive-list details'), section => {
+    const heading = section.querySelector('summary')!.firstChild!.textContent!;
+    const count = section.querySelector('span')!;
+    const rows = Array.from(section.querySelectorAll('li'), row =>
+      ({ row, text: (heading+' '+row.textContent).toLowerCase() }));
+    return { section, rows, count };
+  });
+  function filterArchive() {
+    const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const {section,rows,count} of list) {
+      let matches = 0;
+      for (const {row,text} of rows) {
+        row.hidden = !words.every(word=>text.includes(word));
+        if (!row.hidden) matches++;
+      }
+      section.hidden = !matches;
+      section.open = !!words.length && matches > 0;
+      count.textContent = String(matches);
+      total += matches;
+    }
+    document.getElementById('archive-count')!.textContent = words.length ?
+      (total ? total+' matching '+(total===1?'recording':'recordings') : 'No matches. Try a shorter phrase or clear your search.') : '';
+    const url = new URL(location.href);
+    if (words.length) url.searchParams.set('q',input.value);
+    else url.searchParams.delete('q');
+    history.replaceState(null,'',url);
+  }
+  input.addEventListener('input',filterArchive);
+  filterArchive();
+</script>
+<style>
+  :global(main:has(#archive-intro) .lang-status),:global(body:has(#archive-intro) .lang-filter) {display:none}
+  label {display:block;font-weight:600;margin-bottom:.4rem}
+  details {background:var(--sheet);border:1px solid var(--line);margin:.55rem 0}
+  summary {cursor:pointer;font-weight:650;padding:1rem;color:var(--teal)}
+  summary span {float:right;background:var(--sand);border-radius:1rem;padding:0 .65rem}
+  ul {padding:0 1rem;margin:0;list-style:none}
+  li {border-top:1px solid var(--line)}
+  li a {display:block;padding:.7rem 0;overflow-wrap:anywhere}
+</style>

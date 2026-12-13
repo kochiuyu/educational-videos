@@ -1,4 +1,5 @@
 ---
+import ChannelLessons from '../components/ChannelLessons.astro';
 import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import {
@@ -131,8 +132,10 @@ const modules = statModuleIds();
     </div>
   </form>
 
+  <p><a id="archive-link" href={href('archive')}>Search the YouTube teaching archive too →</a></p>
+  <ChannelLessons search />
   <p id="result-count" class="result-count" aria-live="polite">Showing all {videoCount} videos.</p>
-  <p id="empty" hidden>No videos match these filters.</p>
+  <p id="empty" hidden>No additional catalog recordings match these filters.</p>
 
   <ul id="results" class="video-grid">
     {

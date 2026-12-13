@@ -26,6 +26,8 @@ export function readerIntro(description) {
 
 /** Shorter card line. Course names and playlist names stay as written in the catalog. */
 export function collectionCardCopy(collection) {
+  if (collection.slug === 'micro-cases') return 'Make accounting and finance decisions in short classroom cases, from costing a batch to choosing a loan.';
+  if (collection.slug === 'tea-shorts') return 'Explore tea labels, leaf grades and brewing traditions in short vertical videos.';
   if (collection.slug === 'lae-what-is') {
     return 'Short explanations for CUHK DOTE5891, Business Analysis of Low-Altitude Economy.';
   }

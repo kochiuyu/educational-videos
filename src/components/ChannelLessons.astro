@@ -1,0 +1,49 @@
+---
+import archive from '../../catalog/channel-links.json';
+import { href } from '../lib/urls';
+import { videos } from '../data/catalog';
+const { search = false } = Astro.props;
+const labels = ['English','普通话','廣東話','English + 简体','English + 繁體'];
+// Public recordings from @ChiuYuKo, grouped by lesson. Keep the language order above.
+const lessons = [
+  ['P1 Maths','Days and months','TE6CrfQuRWQ','MgIX6kl51rs','JPDKIXTstAY'],
+  ['P1 Maths','Count the hours','Q5BAgKN_0wQ','FpxtioJ8XYQ','pLJ5JC3JN40'],
+  ['P1 Maths','Read the clock','FfgEyalEva0','MVLTC6jz1Co','6t_s5axXRIg'],
+  ['P1 Maths','Exchange coins','MtIHn_ISo_k','j1ps17W3N3U','AFAORc5DTwg'],
+  ['P1 Maths','Prices and coins','WLOO1-TS3Vs','XSpRByDA3Us','EKIprw5nZp0'],
+  ['Accounting · ACC-20','An internal price. Two sensible refusals?', 'qi3zwiYy-Us','q6QQJCM4DmE','KZ2yXmrs-Ig'],
+  ['Accounting · ACC-19','A lower return. A better investment?', 'SsH2jtuN9x4','BM_7Ds-lNyE','qq_oMz8gZF0'],
+  ['LAE What-is 14','What is a visual observer?', 'A0WIoixgLaQ','3xN3Gkwk4Uk','oSAeKEEHH9s','NWn_JzQ4nA4','Sjecof8T6YY'],
+  ['Tea Shorts','Decaf is not caffeine-free','rXUpvIfEn20','GVLDgm0J9Rk','vSYcw9MCbIc'],
+];
+const archived = new Set(Object.values(archive).flat().map(([id])=>id));
+const known = new Set(videos.map(v => v.youtube_id));
+for (const [, , ...ids] of lessons) {
+  for (const id of ids) {
+    if (!archived.has(id) || known.has(id) || !/^[\w-]{11}$/.test(id)) throw Error('Duplicate or invalid channel recording: ' + id);
+    known.add(id);
+  }
+}
+---
+<section class="section" id="channel" aria-labelledby="channel-title" hidden={search}>
+  <h2 id="channel-title">More lessons on YouTube</h2>
+  <p class="note">Choose a recording to watch on <a href="https://www.youtube.com/@ChiuYuKo/videos">@ChiuYuKo</a>. These lessons are separate from the catalog totals.</p>
+  <ul class="channel-list">
+    {lessons.map(([subject,title,...ids])=>(
+      <li data-subject={subject}>
+        <div><span class="eyebrow">{subject}</span><h3>{title}</h3></div>
+        <div class="choices">{ids.map((id,i)=><a href={'https://www.youtube.com/watch?v='+id} aria-label={title+' · '+labels[i]+' · YouTube'}>{labels[i]}</a>)}</div>
+      </li>
+    ))}
+  </ul>
+  <a href={href('archive')}>All {archived.size} additional recordings by subject and course →</a>
+</section>
+<style>
+  #channel {scroll-margin-top:1rem}
+  .channel-list {padding:0;list-style:none;background:var(--sheet);border:1px solid var(--line)}
+  .channel-list li:not([hidden]) {display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+  h3 {margin:0;font-size:1.16rem}
+  .choices {display:flex;gap:.4rem;flex-wrap:wrap}
+  .choices a {display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);padding:.3rem .65rem;border-radius:.35rem;font-weight:600}
+  .choices a:hover,.choices a:focus-visible {background:var(--sand)}
+</style>
