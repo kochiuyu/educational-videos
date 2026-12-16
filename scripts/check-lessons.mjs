@@ -321,8 +321,8 @@ const accExpected = [
 ];
 const acc = catalog.videos.filter((item) => item.id === 'ACC-01');
 if (acc.length !== 3) fail('ACC-01 must stay one lesson with three recordings.');
-if (summary.byCollection['micro-cases']?.lessons !== 30 || summary.byCollection['micro-cases']?.versions !== 90) {
-  fail('Micro Cases must be thirty lessons and ninety recordings.');
+if (summary.byCollection['micro-cases']?.lessons !== 33 || summary.byCollection['micro-cases']?.versions !== 99) {
+  fail('Micro Cases must be thirty-three lessons and ninety-nine recordings.');
 }
 const accountingLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Accounting').map((item) => item.id),
@@ -330,11 +330,11 @@ const accountingLessonIds = new Set(
 const financeLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Finance').map((item) => item.id),
 );
-if (accountingLessonIds.size !== 20 || financeLessonIds.size !== 10) {
-  fail('Micro Cases must stay at twenty Accounting lessons and ten Finance lessons.');
+if (accountingLessonIds.size !== 23 || financeLessonIds.size !== 10) {
+  fail('Micro Cases must stay at twenty-three Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 159 || summary.versions !== 503) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 159 and 503.`);
+if (summary.lessons !== 162 || summary.versions !== 512) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 162 and 512.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -343,7 +343,7 @@ for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
   ['lae-what-is', 9, 45],
-  ['micro-cases', 30, 90],
+  ['micro-cases', 33, 99],
 ]) {
   const row = summary.byCollection[slug];
   if (row?.lessons !== lessons || row?.versions !== versions) {
@@ -1576,11 +1576,89 @@ const acc20Expected = [
     sha256: '4cba1451eb1b04fbd267984fdb776514ef1a3296521c3558deec82ca56529ceb',
   },
 ];
+const acc21Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'ip8q6i0XtIw',
+    title: 'ACC-21 · Two products. Which cost changes? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/two-products-which-cost-changes.html',
+    sha256: 'a209622664d314b3f4badea578a10282879e78211702cb92b5b5d790b93903c3',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'rmPa-WrgLDs',
+    title: 'ACC-21 · 同一道工序、两种产品：决策会改变哪些成本？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/two-products-which-cost-changes.html',
+    sha256: '14a6721c6dd17a58ad9173f7dc2482e113f91c55a44b3a4ee10651d55c427802',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'NfZBeRcRfP4',
+    title: 'ACC-21 · 同一工序，兩種產品：哪筆成本會改變？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/two-products-which-cost-changes.html',
+    sha256: '3d4df204b085321d00830e28973063051e467909795ff0cfc8d6ed68b2dc3fee',
+  },
+];
+const acc22Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'MEgPMztxxDY',
+    title: 'ACC-22 · More production. More profit? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/more-production-more-profit.html',
+    sha256: 'e077dc57f3168f39d5bfcca78c31fcec14cdd5b9dfd2f5c02f279493480dc487',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'f7tKZH6Fqx0',
+    title: 'ACC-22 · 产量提高，就真的多赚了吗？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/more-production-more-profit.html',
+    sha256: '8d5caabe77e2c1da914e5fff2fc5b65d20d09eb8761152493723a2b62f9bd0ea',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'dc5o05UHSnY',
+    title: 'ACC-22 · 多生產，就多賺了嗎？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/more-production-more-profit.html',
+    sha256: '0fa8f46d91d5113e24a8ab98bc170c82338a31985109e88744e3160ee7b3485e',
+  },
+];
+const acc23Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'OUAGeonJy4U',
+    title: 'ACC-23 · On the truck. In whose year-end stock? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/on-the-truck-in-whose-stock.html',
+    sha256: '577330bd3b67bea8bd9663b51485bdea43a76c8b481df63a1e5af40c280c7157',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'mVH0uHq_VKo',
+    title: 'ACC-23 · 货在途中，年末算谁的存货？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/on-the-truck-in-whose-stock.html',
+    sha256: 'bd201628c70077c527a535110dc24d98fc1b5da5b2a2fbc1637c144dd5ccaf9b',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'qMtpJ4oH1ys',
+    title: 'ACC-23 · 貨在車上，算誰的年末存貨？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/on-the-truck-in-whose-stock.html',
+    sha256: '22bea33dc165d3bea1a29282d955459055809f5c9f73b7422c4173b8bc9d091d',
+  },
+];
 const acc04 = catalog.videos.filter((item) => item.id === 'ACC-04');
 if (acc04.length !== 3) fail('ACC-04 must be one lesson with three recordings.');
 if (
   microIds.join(',') !==
-  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...acc16Expected, ...acc17Expected, ...acc18Expected, ...acc19Expected, ...acc20Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
+  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...acc16Expected, ...acc17Expected, ...acc18Expected, ...acc19Expected, ...acc20Expected, ...acc21Expected, ...acc22Expected, ...acc23Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
     .map((item) => item.youtube_id)
     .join(',')
 ) {
@@ -1653,7 +1731,7 @@ for (const [caseId, expectedRows] of [
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected], ['ACC-16', acc16Expected], ['ACC-17', acc17Expected], ['ACC-18', acc18Expected], ['ACC-19', acc19Expected], ['ACC-20', acc20Expected]]) {
+for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected], ['ACC-16', acc16Expected], ['ACC-17', acc17Expected], ['ACC-18', acc18Expected], ['ACC-19', acc19Expected], ['ACC-20', acc20Expected], ['ACC-21', acc21Expected], ['ACC-22', acc22Expected], ['ACC-23', acc23Expected]]) {
   const rows = catalog.videos.filter((item) => item.id === caseId);
   if (rows.length !== 3) fail(`${caseId} must be one lesson with three recordings.`);
   for (const expected of expectedRows) {
