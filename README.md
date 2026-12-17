@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-16** (Asia/Hong_Kong): **512** videos, **162** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-17** (Asia/Hong_Kong): **515** videos, **163** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 33 | 99 |
+| Micro Cases | 34 | 102 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -98,6 +98,8 @@ ACC-21, Two products. Which cost changes?, is the twenty-first Accounting case. 
 ACC-22, More production. More profit?, is the twenty-second Accounting case. Its three landscape recordings are English (`MEgPMztxxDY`, https://kochiuyu.github.io/micro-cases/more-production-more-profit.html), 普通话 (`f7tKZH6Fqx0`, https://kochiuyu.github.io/micro-cases/zh-cn/more-production-more-profit.html), and 廣東話 (`dc5o05UHSnY`, https://kochiuyu.github.io/micro-cases/zh-hk/more-production-more-profit.html). They share catalog id `ACC-22`. Each description is the official description text, including one trailing newline, and links that language’s `more-production-more-profit.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 16 Dec 2026. Each public description matched the official file except that YouTube omits the file's trailing newline.
 
 ACC-23, On the truck. In whose year-end stock?, is the twenty-third Accounting case. Its three landscape recordings are English (`OUAGeonJy4U`, https://kochiuyu.github.io/micro-cases/on-the-truck-in-whose-stock.html), 普通话 (`mVH0uHq_VKo`, https://kochiuyu.github.io/micro-cases/zh-cn/on-the-truck-in-whose-stock.html), and 廣東話 (`qMtpJ4oH1ys`, https://kochiuyu.github.io/micro-cases/zh-hk/on-the-truck-in-whose-stock.html). They share catalog id `ACC-23`. Each description is the official description text, including one trailing newline, and links that language’s `on-the-truck-in-whose-stock.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 16 Dec 2026. Each public description matched the official file except that YouTube omits the file's trailing newline.
+
+ACC-24, Expected repairs. Already a liability?, is the twenty-fourth Accounting case. Its three landscape recordings are English (`c_wx2W7hQ_4`, https://kochiuyu.github.io/micro-cases/expected-repairs-already-liability.html), 普通话 (`Oh1c62-_PXo`, https://kochiuyu.github.io/micro-cases/zh-cn/expected-repairs-already-liability.html), and 廣東話 (`Ffag2pvjlKg`, https://kochiuyu.github.io/micro-cases/zh-hk/expected-repairs-already-liability.html). They share catalog id `ACC-24`. Each description is the official description text, including one trailing newline, and links that language’s `expected-repairs-already-liability.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 17 Dec 2026. Each public description matched the official file except that YouTube omits the file's trailing newline.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -247,4 +249,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 512 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 515 videos.
