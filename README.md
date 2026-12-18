@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-17** (Asia/Hong_Kong): **518** videos, **164** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-18** (Asia/Hong_Kong): **521** videos, **165** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 35 | 105 |
+| Micro Cases | 36 | 108 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -102,6 +102,8 @@ ACC-23, On the truck. In whose year-end stock?, is the twenty-third Accounting c
 ACC-24, Expected repairs. Already a liability?, is the twenty-fourth Accounting case. Its three landscape recordings are English (`c_wx2W7hQ_4`, https://kochiuyu.github.io/micro-cases/expected-repairs-already-liability.html), 普通话 (`Oh1c62-_PXo`, https://kochiuyu.github.io/micro-cases/zh-cn/expected-repairs-already-liability.html), and 廣東話 (`Ffag2pvjlKg`, https://kochiuyu.github.io/micro-cases/zh-hk/expected-repairs-already-liability.html). They share catalog id `ACC-24`. Each description is the official description text, including one trailing newline, and links that language’s `expected-repairs-already-liability.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on 17 Dec 2026. Each public description matched the official file except that YouTube omits the file's trailing newline.
 
 ACC-25, Depreciated on schedule. Still worth carrying?, is the twenty-fifth Accounting case. Its three landscape recordings are English (`xqhd8Xcptds`, https://kochiuyu.github.io/micro-cases/depreciated-schedule-worth-carrying.html), 普通话 (`JsH0kmoZS8A`, https://kochiuyu.github.io/micro-cases/zh-cn/depreciated-schedule-worth-carrying.html), and 廣東話 (`-vgZPkCc3Lw`, https://kochiuyu.github.io/micro-cases/zh-hk/depreciated-schedule-worth-carrying.html). They share catalog id `ACC-25`. Each description is the official description text, including one trailing newline, and links that language’s `depreciated-schedule-worth-carrying.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on the watch page on 17 Dec 2026. Each public description matched the official file except that YouTube omits the file's trailing newline. The three recordings are also in the channel public RSS.
+
+ACC-26, A group sale. A group profit?, is the twenty-sixth Accounting case. Its three landscape recordings are English (`mziuQ6xXCNU`, https://kochiuyu.github.io/micro-cases/a-group-sale-a-group-profit.html), 普通话 (`LUvNshhMb8g`, https://kochiuyu.github.io/micro-cases/zh-cn/a-group-sale-a-group-profit.html), and 廣東話 (`b_m0vRIwFRQ`, https://kochiuyu.github.io/micro-cases/zh-hk/a-group-sale-a-group-profit.html). They share catalog id `ACC-26`. Each description is the official description text, including one trailing newline, and links that language’s `a-group-sale-a-group-profit.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on the watch page on 18 Dec 2026. The English public description matched the official file except that YouTube omits the file's trailing newline. The three recordings are also in the channel public RSS.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -251,4 +253,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 518 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 521 videos.
