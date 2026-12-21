@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-18** (Asia/Hong_Kong): **524** videos, **166** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-21** (Asia/Hong_Kong): **530** videos, **168** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 37 | 111 |
+| Micro Cases | 39 | 117 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -106,6 +106,10 @@ ACC-25, Depreciated on schedule. Still worth carrying?, is the twenty-fifth Acco
 ACC-26, A group sale. A group profit?, is the twenty-sixth Accounting case. Its three landscape recordings are English (`mziuQ6xXCNU`, https://kochiuyu.github.io/micro-cases/a-group-sale-a-group-profit.html), 普通话 (`LUvNshhMb8g`, https://kochiuyu.github.io/micro-cases/zh-cn/a-group-sale-a-group-profit.html), and 廣東話 (`b_m0vRIwFRQ`, https://kochiuyu.github.io/micro-cases/zh-hk/a-group-sale-a-group-profit.html). They share catalog id `ACC-26`. Each description is the official description text, including one trailing newline, and links that language’s `a-group-sale-a-group-profit.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on the watch page on 18 Dec 2026. The English public description matched the official file except that YouTube omits the file's trailing newline. The three recordings are also in the channel public RSS.
 
 ACC-27, The result improved. Which warning was missed?, is the twenty-seventh Accounting case. Its three landscape recordings are English (`71JHcJ635P8`, https://kochiuyu.github.io/micro-cases/result-improved-warning-missed.html), 普通话 (`JU-xCtxJkg8`, https://kochiuyu.github.io/micro-cases/zh-cn/result-improved-warning-missed.html), and 廣東話 (`GGtpZXm445c`, https://kochiuyu.github.io/micro-cases/zh-hk/result-improved-warning-missed.html). They share catalog id `ACC-27`. Each description is the official description text, including one trailing newline, and links that language’s `result-improved-warning-missed.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified from ytInitialPlayerResponse on the watch page on 18 Dec 2026. The English public description matched the official file except that YouTube omits the file's trailing newline. The three recordings are also in the channel public RSS.
+
+ACC-28, A market price. A design cost gap?, is the twenty-eighth Accounting case. Its three landscape recordings are English (`4uBfaidourg`, https://kochiuyu.github.io/micro-cases/market-price-design-cost-gap.html), 普通话 (`aqistPWBxmg`, https://kochiuyu.github.io/micro-cases/zh-cn/market-price-design-cost-gap.html), and 廣東話 (`B-bPp5p34UI`, https://kochiuyu.github.io/micro-cases/zh-hk/market-price-design-cost-gap.html). They share catalog id `ACC-28`. Each description is the official description text, including one trailing newline, and links that language’s `market-price-design-cost-gap.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified as Public on 21 Dec 2026. Each case page returned HTTP 200.
+
+ACC-29, One package price. Three promises?, is the twenty-ninth Accounting case. Its three landscape recordings are English (`_axLPSvqzCA`, https://kochiuyu.github.io/micro-cases/one-package-three-promises.html), 普通话 (`ZzKJWjofvNk`, https://kochiuyu.github.io/micro-cases/zh-cn/one-package-three-promises.html), and 廣東話 (`rEt5XvPFTpw`, https://kochiuyu.github.io/micro-cases/zh-hk/one-package-three-promises.html). They share catalog id `ACC-29`. Each description is the official description text, including one trailing newline, and links that language’s `one-package-three-promises.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified as Public on 21 Dec 2026. Each case page returned HTTP 200.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -255,4 +259,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 524 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 530 videos.

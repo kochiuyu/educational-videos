@@ -381,6 +381,12 @@ for (const video of catalog.videos) {
       '71JHcJ635P8': 'https://kochiuyu.github.io/micro-cases/result-improved-warning-missed.html',
       'JU-xCtxJkg8': 'https://kochiuyu.github.io/micro-cases/zh-cn/result-improved-warning-missed.html',
       GGtpZXm445c: 'https://kochiuyu.github.io/micro-cases/zh-hk/result-improved-warning-missed.html',
+      '4uBfaidourg': 'https://kochiuyu.github.io/micro-cases/market-price-design-cost-gap.html',
+      aqistPWBxmg: 'https://kochiuyu.github.io/micro-cases/zh-cn/market-price-design-cost-gap.html',
+      'B-bPp5p34UI': 'https://kochiuyu.github.io/micro-cases/zh-hk/market-price-design-cost-gap.html',
+      _axLPSvqzCA: 'https://kochiuyu.github.io/micro-cases/one-package-three-promises.html',
+      ZzKJWjofvNk: 'https://kochiuyu.github.io/micro-cases/zh-cn/one-package-three-promises.html',
+      rEt5XvPFTpw: 'https://kochiuyu.github.io/micro-cases/zh-hk/one-package-three-promises.html',
       'GA8-62W4ptQ': 'https://kochiuyu.github.io/micro-cases/match.html',
       'r8poa-aQMtc': 'https://kochiuyu.github.io/micro-cases/zh-cn/match.html',
       xqgkTiDSTv4: 'https://kochiuyu.github.io/micro-cases/zh-hk/match.html',
@@ -612,15 +618,15 @@ function assertLanguageFilter(rel, html) {
 
 const accountingHtml = byRel.get('micro-cases/accounting/index.html') ?? '';
 const accountingRows = [...accountingHtml.matchAll(/<li\b[^>]*\bdata-lang-group="[^"]*"[^>]*>/g)];
-if (accountingRows.length !== 81) {
-  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 81`);
+if (accountingRows.length !== 87) {
+  fail(`Accounting page lists ${accountingRows.length} recordings in static HTML; expected 87`);
 }
 for (const row of accountingRows) {
   if (/\shidden(?:="[^"]*")?(?=[\s>])/.test(row[0])) {
     fail('Accounting page hides a recording before JavaScript runs');
   }
 }
-for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk', 'uo2rHe_bhVA', 'aXCDWeyfSLQ', '_ayoNtJg4h4', 'rwm7ZNMBrLU', 'irO-CCyPiVw', 'A9iS3ILI77o', 'PuV-iRdb0o0', '478QCGxI_xw', 'vlQKNFvAwXo', 'Ro-2-CrzNls', 'dv1N5ei3Enk', 'alwetlMcdLw', 'SsH2jtuN9x4', 'BM_7Ds-lNyE', 'qq_oMz8gZF0', 'qi3zwiYy-Us', 'q6QQJCM4DmE', 'KZ2yXmrs-Ig', 'ip8q6i0XtIw', 'rmPa-WrgLDs', 'NfZBeRcRfP4', 'MEgPMztxxDY', 'f7tKZH6Fqx0', 'dc5o05UHSnY', 'OUAGeonJy4U', 'mVH0uHq_VKo', 'qMtpJ4oH1ys', 'c_wx2W7hQ_4', 'Oh1c62-_PXo', 'Ffag2pvjlKg', 'xqhd8Xcptds', 'JsH0kmoZS8A', '-vgZPkCc3Lw', 'mziuQ6xXCNU', 'LUvNshhMb8g', 'b_m0vRIwFRQ', '71JHcJ635P8', 'JU-xCtxJkg8', 'GGtpZXm445c']) {
+for (const id of ['F1WY_3jXYQw', 'uetO9tibCEA', 'EFakphvV2qE', 'KuanXS7qYhg', 'iz9uH4qyyWo', 'ZH-VWdEsvjY', 'BygMGGkvR68', 'unzfNs99GvQ', 'WmUVloqhdR4', '836txUdAYk0', 'x0Plb73Qps0', 'REG4dYnymhY', 'jPho32GIRtU', 'agT5O7_fLvk', 'BihWYLiPDtc', '_eGzwAtDmj8', '37flgQggt_0', 'tGxtwlHpzkM', 'RFH0UfoozFg', '0VzNLUK4gWQ', 'klNPdKA18Vk', 'F5JKBVSgNik', 'JtYyGW816pM', 'fJlIN7cHw9w', 'dKcS6phCYjk', 'e4l72B3pvrM', 'pooKZR64oYk', 'GX6EImJKFg4', 'c7c0xpKGmlk', 'N6u-3Z8e2rI', '0hhMFjvS-Gw', '4_Pgoj9pp2w', 'zZKMWGs-Jjk', 'uo2rHe_bhVA', 'aXCDWeyfSLQ', '_ayoNtJg4h4', 'rwm7ZNMBrLU', 'irO-CCyPiVw', 'A9iS3ILI77o', 'PuV-iRdb0o0', '478QCGxI_xw', 'vlQKNFvAwXo', 'Ro-2-CrzNls', 'dv1N5ei3Enk', 'alwetlMcdLw', 'SsH2jtuN9x4', 'BM_7Ds-lNyE', 'qq_oMz8gZF0', 'qi3zwiYy-Us', 'q6QQJCM4DmE', 'KZ2yXmrs-Ig', 'ip8q6i0XtIw', 'rmPa-WrgLDs', 'NfZBeRcRfP4', 'MEgPMztxxDY', 'f7tKZH6Fqx0', 'dc5o05UHSnY', 'OUAGeonJy4U', 'mVH0uHq_VKo', 'qMtpJ4oH1ys', 'c_wx2W7hQ_4', 'Oh1c62-_PXo', 'Ffag2pvjlKg', 'xqhd8Xcptds', 'JsH0kmoZS8A', '-vgZPkCc3Lw', 'mziuQ6xXCNU', 'LUvNshhMb8g', 'b_m0vRIwFRQ', '71JHcJ635P8', 'JU-xCtxJkg8', 'GGtpZXm445c', '4uBfaidourg', 'aqistPWBxmg', 'B-bPp5p34UI', '_axLPSvqzCA', 'ZzKJWjofvNk', 'rEt5XvPFTpw']) {
   if (!accountingHtml.includes(`data-preview="${id}"`)) {
     fail(`Accounting static HTML is missing ${id}`);
   }
