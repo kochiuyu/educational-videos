@@ -321,8 +321,8 @@ const accExpected = [
 ];
 const acc = catalog.videos.filter((item) => item.id === 'ACC-01');
 if (acc.length !== 3) fail('ACC-01 must stay one lesson with three recordings.');
-if (summary.byCollection['micro-cases']?.lessons !== 39 || summary.byCollection['micro-cases']?.versions !== 117) {
-  fail('Micro Cases must be thirty-nine lessons and one hundred seventeen recordings.');
+if (summary.byCollection['micro-cases']?.lessons !== 42 || summary.byCollection['micro-cases']?.versions !== 126) {
+  fail('Micro Cases must be forty-two lessons and one hundred twenty-six recordings.');
 }
 const accountingLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Accounting').map((item) => item.id),
@@ -330,11 +330,11 @@ const accountingLessonIds = new Set(
 const financeLessonIds = new Set(
   catalog.videos.filter((item) => item.collection_slug === 'micro-cases' && item.topic === 'Finance').map((item) => item.id),
 );
-if (accountingLessonIds.size !== 29 || financeLessonIds.size !== 10) {
-  fail('Micro Cases must stay at twenty-nine Accounting lessons and ten Finance lessons.');
+if (accountingLessonIds.size !== 32 || financeLessonIds.size !== 10) {
+  fail('Micro Cases must stay at thirty-two Accounting lessons and ten Finance lessons.');
 }
-if (summary.lessons !== 168 || summary.versions !== 530) {
-  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 168 and 530.`);
+if (summary.lessons !== 171 || summary.versions !== 539) {
+  fail(`Catalog is ${summary.lessons} lessons and ${summary.versions} recordings; expected 171 and 539.`);
 }
 if (summary.byCollection['stat-lessons'].lessons !== 78 || summary.byCollection['stat-lessons'].versions !== 312) {
   fail('STAT must be 78 lessons and 312 recordings.');
@@ -343,7 +343,7 @@ for (const [slug, lessons, versions] of [
   ['lae-101', 10, 10],
   ['economics-shorts', 25, 25],
   ['lae-what-is', 9, 45],
-  ['micro-cases', 39, 117],
+  ['micro-cases', 42, 126],
 ]) {
   const row = summary.byCollection[slug];
   if (row?.lessons !== lessons || row?.versions !== versions) {
@@ -1810,11 +1810,89 @@ const acc29Expected = [
     sha256: '7ac0e58d27ade753f65186627bad1c78a8f09ca2c667900bd099bbae7b285800',
   },
 ];
+const acc30Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'L3YLtopnBxU',
+    title: 'ACC-30 · A healthier ratio. A healthier business? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/ratio-rises-cash-falls.html',
+    sha256: 'd7dd83621c1ed22e54410c6ff76708f2a79b0b41dc5fe5a22f4f94f175bd515c',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'UFyZ7wxUeJc',
+    title: 'ACC-30 · 流动比率提高，公司的财务就更健康吗？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/ratio-rises-cash-falls.html',
+    sha256: '50353dc24a0e63d77dc3bb187ecf792e1f4451afaa2895fd29684be11caa0d22',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'ur_FntUfw1g',
+    title: 'ACC-30 · 流動比率較高，公司的財務就更穩健？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/ratio-rises-cash-falls.html',
+    sha256: '9d1bbafd706503eb8f5603924fe3017a2a030821dbe419709f62b8df3f365e10',
+  },
+];
+const acc31Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'NoBx6yX3pRc',
+    title: 'ACC-31 · Half finished. How many units of work? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/half-finished-units-of-work.html',
+    sha256: '794a6c2fe1f910791e8eff2a427d2d5a309bd313f916c101dc6f6a4e1d08faf1',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'ncy6Qk-DzUQ',
+    title: 'ACC-31 · 在产品完成了多少工作量？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/half-finished-units-of-work.html',
+    sha256: '6699a66634477d3af401865752677f108db131d704e797d43bf2a03f218b2ff5',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: '2saWgrWRCBY',
+    title: 'ACC-31 · 未做完的產品，應當作多少產量？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/half-finished-units-of-work.html',
+    sha256: 'fbe056e4914a6dd8c7499cf39e7267dcb79c2cf59397fcadad02d794286e33b8',
+  },
+];
+const acc32Expected = [
+  {
+    language: 'mc-en',
+    label: 'English',
+    youtube_id: 'v3rWXHbWZUo',
+    title: 'ACC-32 · Rejects. Which loss belongs in stock? (English)',
+    casePage: 'https://kochiuyu.github.io/micro-cases/rejects-which-loss-belongs-in-stock.html',
+    sha256: 'ad4b5403f24541d3c9ab07f9469defaebf7c8688f1f0795addd24ef25b0d2488',
+  },
+  {
+    language: 'mc-cmn',
+    label: '普通话',
+    youtube_id: 'zTUvVzlRwgw',
+    title: 'ACC-32 · 不合格品的成本，哪些应留在存货中？（普通话）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-cn/rejects-which-loss-belongs-in-stock.html',
+    sha256: 'e167c86fa01509cddbcd3e1245acda566d340972f6e12e844011f9a79c572923',
+  },
+  {
+    language: 'mc-yue',
+    label: '廣東話',
+    youtube_id: 'wyYEZzMUBNU',
+    title: 'ACC-32 · 不合格品的損耗，哪些應計入存貨？（廣東話）',
+    casePage: 'https://kochiuyu.github.io/micro-cases/zh-hk/rejects-which-loss-belongs-in-stock.html',
+    sha256: 'bb1b4b60b294a97022be0ceb52420107129b73c4fda47fb1c64a244f0985af6e',
+  },
+];
 const acc04 = catalog.videos.filter((item) => item.id === 'ACC-04');
 if (acc04.length !== 3) fail('ACC-04 must be one lesson with three recordings.');
 if (
   microIds.join(',') !==
-  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...acc16Expected, ...acc17Expected, ...acc18Expected, ...acc19Expected, ...acc20Expected, ...acc21Expected, ...acc22Expected, ...acc23Expected, ...acc24Expected, ...acc25Expected, ...acc26Expected, ...acc27Expected, ...acc28Expected, ...acc29Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
+  [...accExpected, ...acc02Expected, ...acc03Expected, ...acc04Expected, ...acc05Expected, ...acc06Expected, ...acc07Expected, ...acc08Expected, ...acc09Expected, ...acc10Expected, ...acc11Expected, ...acc12Expected, ...acc13Expected, ...acc14Expected, ...acc15Expected, ...acc16Expected, ...acc17Expected, ...acc18Expected, ...acc19Expected, ...acc20Expected, ...acc21Expected, ...acc22Expected, ...acc23Expected, ...acc24Expected, ...acc25Expected, ...acc26Expected, ...acc27Expected, ...acc28Expected, ...acc29Expected, ...acc30Expected, ...acc31Expected, ...acc32Expected, ...fin01Expected, ...fin02Expected, ...fin03Expected, ...fin04Expected, ...fin05Expected, ...fin06Expected, ...fin07Expected, ...fin08Expected, ...fin09Expected, ...fin10Expected]
     .map((item) => item.youtube_id)
     .join(',')
 ) {
@@ -1887,7 +1965,7 @@ for (const [caseId, expectedRows] of [
     if (lessonKey(item) !== `micro-cases\n${caseId}`) fail(`${expected.youtube_id} is not grouped as case ${caseId}.`);
   }
 }
-for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected], ['ACC-16', acc16Expected], ['ACC-17', acc17Expected], ['ACC-18', acc18Expected], ['ACC-19', acc19Expected], ['ACC-20', acc20Expected], ['ACC-21', acc21Expected], ['ACC-22', acc22Expected], ['ACC-23', acc23Expected], ['ACC-24', acc24Expected], ['ACC-25', acc25Expected], ['ACC-26', acc26Expected], ['ACC-27', acc27Expected], ['ACC-28', acc28Expected], ['ACC-29', acc29Expected]]) {
+for (const [caseId, expectedRows] of [['ACC-05', acc05Expected], ['ACC-06', acc06Expected], ['ACC-07', acc07Expected], ['ACC-08', acc08Expected], ['ACC-09', acc09Expected], ['ACC-10', acc10Expected], ['ACC-11', acc11Expected], ['ACC-12', acc12Expected], ['ACC-13', acc13Expected], ['ACC-14', acc14Expected], ['ACC-15', acc15Expected], ['ACC-16', acc16Expected], ['ACC-17', acc17Expected], ['ACC-18', acc18Expected], ['ACC-19', acc19Expected], ['ACC-20', acc20Expected], ['ACC-21', acc21Expected], ['ACC-22', acc22Expected], ['ACC-23', acc23Expected], ['ACC-24', acc24Expected], ['ACC-25', acc25Expected], ['ACC-26', acc26Expected], ['ACC-27', acc27Expected], ['ACC-28', acc28Expected], ['ACC-29', acc29Expected], ['ACC-30', acc30Expected], ['ACC-31', acc31Expected], ['ACC-32', acc32Expected]]) {
   const rows = catalog.videos.filter((item) => item.id === caseId);
   if (rows.length !== 3) fail(`${caseId} must be one lesson with three recordings.`);
   for (const expected of expectedRows) {

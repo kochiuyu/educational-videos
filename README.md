@@ -6,7 +6,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 
 ## What is listed
 
-`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-21** (Asia/Hong_Kong): **530** videos, **168** distinct lessons.
+`catalog/allowlist.json` is the source of truth. The copy in this repository is the verified catalog as of **2026-12-22** (Asia/Hong_Kong): **539** videos, **171** distinct lessons.
 
 | Collection | Lessons | Videos |
 | --- | ---: | ---: |
@@ -14,7 +14,7 @@ The public channel [https://www.youtube.com/@ChiuYuKo](https://www.youtube.com/@
 | LAE 101 | 10 | 10 |
 | Economics Shorts | 25 | 25 |
 | LAE What-is | 9 | 45 |
-| Micro Cases | 39 | 117 |
+| Micro Cases | 42 | 126 |
 | Tea Shorts | 7 | 21 |
 
 STAT lessons by module:
@@ -110,6 +110,12 @@ ACC-27, The result improved. Which warning was missed?, is the twenty-seventh Ac
 ACC-28, A market price. A design cost gap?, is the twenty-eighth Accounting case. Its three landscape recordings are English (`4uBfaidourg`, https://kochiuyu.github.io/micro-cases/market-price-design-cost-gap.html), 普通话 (`aqistPWBxmg`, https://kochiuyu.github.io/micro-cases/zh-cn/market-price-design-cost-gap.html), and 廣東話 (`B-bPp5p34UI`, https://kochiuyu.github.io/micro-cases/zh-hk/market-price-design-cost-gap.html). They share catalog id `ACC-28`. Each description is the official description text, including one trailing newline, and links that language’s `market-price-design-cost-gap.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified as Public on 21 Dec 2026. Each case page returned HTTP 200.
 
 ACC-29, One package price. Three promises?, is the twenty-ninth Accounting case. Its three landscape recordings are English (`_axLPSvqzCA`, https://kochiuyu.github.io/micro-cases/one-package-three-promises.html), 普通话 (`ZzKJWjofvNk`, https://kochiuyu.github.io/micro-cases/zh-cn/one-package-three-promises.html), and 廣東話 (`rEt5XvPFTpw`, https://kochiuyu.github.io/micro-cases/zh-hk/one-package-three-promises.html). They share catalog id `ACC-29`. Each description is the official description text, including one trailing newline, and links that language’s `one-package-three-promises.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified as Public on 21 Dec 2026. Each case page returned HTTP 200.
+
+ACC-30, A healthier ratio. A healthier business?, is the thirtieth Accounting case. Its three landscape recordings are English (`L3YLtopnBxU`, https://kochiuyu.github.io/micro-cases/ratio-rises-cash-falls.html), 普通话 (`UFyZ7wxUeJc`, https://kochiuyu.github.io/micro-cases/zh-cn/ratio-rises-cash-falls.html), and 廣東話 (`ur_FntUfw1g`, https://kochiuyu.github.io/micro-cases/zh-hk/ratio-rises-cash-falls.html). They share catalog id `ACC-30`. Each description is the official description text, including one trailing newline, and links that language’s `ratio-rises-cash-falls.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified on 22 Dec 2026: playability OK, not private, not unlisted, channel `UC0Amh8UkHvIVxPbxsrEBRMg`. Each case page returned HTTP 200.
+
+ACC-31, Half finished. How many units of work?, is the thirty-first Accounting case. Its three landscape recordings are English (`NoBx6yX3pRc`, https://kochiuyu.github.io/micro-cases/half-finished-units-of-work.html), 普通话 (`ncy6Qk-DzUQ`, https://kochiuyu.github.io/micro-cases/zh-cn/half-finished-units-of-work.html), and 廣東話 (`2saWgrWRCBY`, https://kochiuyu.github.io/micro-cases/zh-hk/half-finished-units-of-work.html). They share catalog id `ACC-31`. Each description is the official description text, including one trailing newline, and links that language’s `half-finished-units-of-work.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified on 22 Dec 2026: playability OK, not private, not unlisted, channel `UC0Amh8UkHvIVxPbxsrEBRMg`. Each case page returned HTTP 200.
+
+ACC-32, Rejects. Which loss belongs in stock?, is the thirty-second Accounting case. Its three landscape recordings are English (`v3rWXHbWZUo`, https://kochiuyu.github.io/micro-cases/rejects-which-loss-belongs-in-stock.html), 普通话 (`zTUvVzlRwgw`, https://kochiuyu.github.io/micro-cases/zh-cn/rejects-which-loss-belongs-in-stock.html), and 廣東話 (`wyYEZzMUBNU`, https://kochiuyu.github.io/micro-cases/zh-hk/rejects-which-loss-belongs-in-stock.html). They share catalog id `ACC-32`. Each description is the official description text, including one trailing newline, and links that language’s `rejects-which-loss-belongs-in-stock.html` page. `duration` is null. `hq720.jpg` returns 200, so there is no thumbnail override. Public status was independently verified on 22 Dec 2026: playability OK, not private, not unlisted, channel `UC0Amh8UkHvIVxPbxsrEBRMg`. Each case page returned HTTP 200.
 
 FIN-01, When the star sits out, is the first Finance case. Its three landscape recordings are English (`GA8-62W4ptQ`), 普通话 (`r8poa-aQMtc`), and 廣東話 (`xqgkTiDSTv4`). They share catalog id `FIN-01` and topic `Finance`. Each description is the official source text, including one trailing newline, and links that language’s `match.html` page. `duration` is null. Public status was verified from the owner’s box at 14:08 Taipei on 25 Nov 2026.
 
@@ -259,4 +265,4 @@ Built with [Astro](https://astro.build/) 5.18.2, used under the [MIT License](ht
 
 ## Embed restrictions
 
-The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 530 videos.
+The catalog does not say whether YouTube permits embedding. If a player shows that a video cannot be embedded, the page still links to the watch URL. Embed restrictions were not verified for all 539 videos.
