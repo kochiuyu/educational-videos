@@ -1,4 +1,30 @@
 {
+  "Accounting · Micro Cases": [
+    [
+      "5Tb2FHrYWgo",
+      "ACC-34 · 原型已可運作，可以確認資產嗎？（廣東話）"
+    ],
+    [
+      "4wxXWdy06Es",
+      "ACC-34 · The prototype is functional, can we recognize it as an intangible asset? (Mandarin)"
+    ],
+    [
+      "wdxkXFQ-1Bw",
+      "ACC-34 · A useful prototype. An asset already? (English)"
+    ],
+    [
+      "wPyL3sq-bxA",
+      "ACC-33 · 銷售達標，為甚麼仍未必回本？（廣東話）"
+    ],
+    [
+      "QstTJMP2eSE",
+      "ACC-33 · If You Hit Your Sales Target, Are Your Costs Actually Covered? (Mandarin)"
+    ],
+    [
+      "bOPeU92Ro0E",
+      "ACC-33 · The sales target is met. Are the costs covered? (English)"
+    ]
+  ],
   "Cantonese vocabulary": [
     [
       "h2ZI4JbzxjE",
@@ -937,6 +963,150 @@
   ],
   "Low-altitude economy · LAE": [
     [
+      "nfDPSvMMfGg",
+      "LAE What-is 23 · 咩係載荷？（粵語）"
+    ],
+    [
+      "9nEuPWA0hWo",
+      "LAE What-is 23 · What is a payload? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "5drlljS5M6c",
+      "LAE What-is 23 · 什么是载荷？（普通话）"
+    ],
+    [
+      "WI399Z9-DaE",
+      "LAE What-is 22 · What is flight termination? (English)"
+    ],
+    [
+      "V2zy_BLbXhg",
+      "LAE What-is 22 · 什么是飞行终止？（普通话）"
+    ],
+    [
+      "uQZUHOpbH-Q",
+      "LAE What-is 22 · What is flight termination? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "2L-QqEWHuek",
+      "LAE What-is 22 · What is flight termination? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "BL337LKiAi8",
+      "LAE What-is 21 · What is detect-and-avoid? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "uusZr72z0bg",
+      "LAE What-is 21 · What is detect-and-avoid? (English)"
+    ],
+    [
+      "jHu2tJH31gU",
+      "LAE What-is 21 · 咩係探測與避障？（粵語）"
+    ],
+    [
+      "xMVNeGPAuUI",
+      "LAE What-is 20 · What is Remote ID? (English)"
+    ],
+    [
+      "8C_OgP9_b5Q",
+      "LAE What-is 20 · What is Remote ID? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "N2_ZRONNa1Q",
+      "LAE What-is 20 · 咩係 Remote ID？（粵語）"
+    ],
+    [
+      "Fjo0EX0Qd2E",
+      "LAE What-is 20 · 什么是 Remote ID？（普通话）"
+    ],
+    [
+      "bjpWRbdIb3k",
+      "LAE What-is 19 · What is a geo-fence? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "mYqQY47-M8E",
+      "LAE What-is 19 · 什么是电子围栏？（普通话）"
+    ],
+    [
+      "Jvp745GOe2U",
+      "LAE What-is 19 · 咩係電子圍欄？（粵語）"
+    ],
+    [
+      "qXcsAZLa5mg",
+      "LAE What-is 18 · What is geo-awareness? (English)"
+    ],
+    [
+      "I_PWI8UZKMU",
+      "LAE What-is 18 · What is geo-awareness? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "-XX549N6GPQ",
+      "LAE What-is 18 · 什么是适飞空域辨识？（普通话）"
+    ],
+    [
+      "Y07XPkzJbc4",
+      "LAE What-is 18 · What is geo-awareness? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "ZmAFb9R9wgw",
+      "LAE What-is 17 · What is a fail-safe mechanism? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "2eJqur6whQE",
+      "LAE What-is 17 · 什么是失效安全机制？（普通话）"
+    ],
+    [
+      "_LQnxq8bX7o",
+      "LAE What-is 17 · What is a fail-safe mechanism? (English)"
+    ],
+    [
+      "17AHKJPwlb0",
+      "LAE What-is 17 · 咩係失效安全機制？（粵語）"
+    ],
+    [
+      "qVgRwN7s3hc",
+      "LAE What-is 17 · What is a fail-safe mechanism? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "mHUiw3LuynU",
+      "LAE What-is 16 · 什么是自动返航？（普通话）"
+    ],
+    [
+      "DDm2k-TDUJc",
+      "LAE What-is 16 · 咩係自動返航？（粵語）"
+    ],
+    [
+      "neGzWuzrHAA",
+      "LAE What-is 16 · What is return-to-home? (English)"
+    ],
+    [
+      "hOdGfiFcY7I",
+      "LAE What-is 16 · What is return-to-home? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "cI-W1-r6QDM",
+      "LAE What-is 16 · What is return-to-home? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "zKCjZrngYdY",
+      "LAE What-is 15 · 咩係 C2 link？（粵語）"
+    ],
+    [
+      "8o7Lwlpt5Sw",
+      "LAE What-is 15 · What is a C2 link? (English narration · bilingual slides 中英 · 繁體)"
+    ],
+    [
+      "-3qJMIpCbgk",
+      "LAE What-is 15 · What is a C2 link? (English)"
+    ],
+    [
+      "JXWWoMf8JmY",
+      "LAE What-is 15 · What is a C2 link? (English narration · bilingual slides 中英 · 简体)"
+    ],
+    [
+      "vCdI7eQS0rI",
+      "LAE What-is 15 · 什么是 C2 link？（普通话）"
+    ],
+    [
       "oSAeKEEHH9s",
       "LAE What-is 14 · 咩係視像觀察員？（粵語）"
     ],
@@ -1038,6 +1208,26 @@
     ]
   ],
   "P1 Maths": [
+    [
+      "bPwhBE1vH0U",
+      "小一数学 | 一个十和几个一（普通话） #Shorts"
+    ],
+    [
+      "ZsPvP0ZBjCA",
+      "P1 Maths | A ten and some ones #Shorts"
+    ],
+    [
+      "ohtHQPzM6bI",
+      "小一數學 | 逐一數清楚（廣東話） #Shorts"
+    ],
+    [
+      "5ZFIvJ2d51E",
+      "小一数学 | 逐一数清楚（普通话） #Shorts"
+    ],
+    [
+      "lK6JiSWcJh4",
+      "P1 Maths | Count carefully #Shorts"
+    ],
     [
       "MgIX6kl51rs",
       "1st Grade Math | Days and Months (Mandarin)"
@@ -2476,6 +2666,54 @@
     ]
   ],
   "Tea Shorts": [
+    [
+      "0Md6j5G7oFI",
+      "絲襪奶茶是因棉布濾袋得名的"
+    ],
+    [
+      "0TkH-id2qhQ",
+      "Silk-stocking milk tea is named for a cotton strainer"
+    ],
+    [
+      "SV1SILTCQKI",
+      "丝袜奶茶是因棉布滤袋得名的"
+    ],
+    [
+      "57sMkljnBYs",
+      "一次只改一項，再嘗一口"
+    ],
+    [
+      "KCpmtIsEzt0",
+      "Change one dial, then taste again"
+    ],
+    [
+      "UVRy1IRyujs",
+      "一次只改一项，再尝一口"
+    ],
+    [
+      "PC4CSpyKNJo",
+      "標題裏的那一杯，不是你這杯"
+    ],
+    [
+      "OwIbbrYg2EY",
+      "标题里的那一杯，不是你这杯"
+    ],
+    [
+      "0LyOkbG4bAA",
+      "A headline cup is not your mug"
+    ],
+    [
+      "xrwne05KxWo",
+      "凍水並不能令茶變成無咖啡因"
+    ],
+    [
+      "xVu4iBM15uk",
+      "Cold water doesn't make tea caffeine-free"
+    ],
+    [
+      "EEzWoQGWcYg",
+      "Cold water does not make tea caffeine-free"
+    ],
     [
       "rXUpvIfEn20",
       "Decaf is not caffeine-free"

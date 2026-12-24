@@ -1,4 +1,5 @@
 ---
+import archive from '../../catalog/channel-links.json';
 import ChannelLessons from '../components/ChannelLessons.astro';
 import Base from '../layouts/Base.astro';
 import CardThumb from '../components/CardThumb.astro';
@@ -81,12 +82,12 @@ const icons: Record<string,string> = {
     <form class="home-search" role="search" action={href('search')} method="get">
       <div class="field">
         <label class="sr-only" for="home-q">Search the catalog</label>
-        <input id="home-q" placeholder="Search lessons or topics" name="q" type="search" autocomplete="off" enterkeyhint="search" />
+        <input id="home-q" placeholder="Search lessons and archive" name="q" type="search" autocomplete="off" enterkeyhint="search" />
       </div>
       <button type="submit">Search</button>
     </form>
-    <a class="jump" href="#channel">New lessons ↓</a>
-    <a class="jump" href={href('archive')}>Teaching archive →</a>
+    <a class="jump" href="#channel">Featured lessons ↓</a>
+    <a class="jump" href={href('archive')}>Teaching archive · {Object.values(archive).flat().length} →</a>
     </div>
   </header>
 

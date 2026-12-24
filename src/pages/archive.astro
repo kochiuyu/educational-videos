@@ -16,8 +16,16 @@ const total = known.size - videos.length;
   <header class="page-intro" id="archive-intro">
     <h1>Teaching archive</h1>
     <p>{total} additional recordings from <a href="https://www.youtube.com/@ChiuYuKo">@ChiuYuKo</a>. Links open on YouTube. All language versions are listed here.</p>
-    <label for="archive-query">Search by title, subject or course code</label>
+    <div class="tools">
+    <div><label for="archive-query">Search by title, subject or course code</label>
     <input type="search" id="archive-query" placeholder="Try P1 Maths, LaTeX or DOTE 5110" />
+    </div>
+    <div><label for="subject">Subject or course</label>
+    <select id="subject"><option value="">All subjects</option>
+      {groups.map(([subject])=><option value={subject}>{subject}</option>)}
+    </select></div>
+    <button type="button" id="reset">Clear filters</button>
+    </div>
     <p role="status" id="archive-count"></p>
   </header>
   <div id="archive-list">
@@ -30,39 +38,56 @@ const total = known.size - videos.length;
 <script>
   const input = document.querySelector<HTMLInputElement>('#archive-query')!;
   input.value = new URLSearchParams(location.search).get('q') || '';
+  const subject = document.querySelector<HTMLSelectElement>('#subject')!;
+  subject.value = new URLSearchParams(location.search).get('subject') || '';
+  if (subject.selectedIndex < 0) subject.selectedIndex = 0;
   const list = Array.from(document.querySelectorAll<HTMLDetailsElement>('#archive-list details'), section => {
-    const heading = section.querySelector('summary')!.firstChild!.textContent!;
+    const heading = section.querySelector('summary')!.firstChild!.textContent!.trim();
     const count = section.querySelector('span')!;
     const rows = Array.from(section.querySelectorAll('li'), row =>
       ({ row, text: (heading+' '+row.textContent).toLowerCase() }));
-    return { section, rows, count };
+    return { section, rows, count, heading };
   });
   function filterArchive() {
     const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let total = 0;
-    for (const {section,rows,count} of list) {
+    const active = !!(words.length || subject.value);
+    for (const {section,rows,count,heading} of list) {
       let matches = 0;
       for (const {row,text} of rows) {
-        row.hidden = !words.every(word=>text.includes(word));
+        row.hidden = (!!subject.value && subject.value !== heading) || !words.every(word=>text.includes(word));
         if (!row.hidden) matches++;
       }
       section.hidden = !matches;
-      section.open = !!words.length && matches > 0;
+      section.open = active && matches > 0;
       count.textContent = String(matches);
       total += matches;
     }
-    document.getElementById('archive-count')!.textContent = words.length ?
+    document.getElementById('archive-count')!.textContent = active ?
       (total ? total+' matching '+(total===1?'recording':'recordings') : 'No matches. Try a shorter phrase or clear your search.') : '';
     const url = new URL(location.href);
     if (words.length) url.searchParams.set('q',input.value);
     else url.searchParams.delete('q');
-    history.replaceState(null,'',url);
+    if (subject.value) url.searchParams.set('subject',subject.value);
+    else url.searchParams.delete('subject');
+    history.replaceState(history.state,'',url);
   }
+  subject.addEventListener('change',filterArchive);
+  document.getElementById('reset')!.addEventListener('click',()=>{
+    input.value = subject.value = '';
+    filterArchive();
+    input.focus();
+  });
   input.addEventListener('input',filterArchive);
   filterArchive();
 </script>
 <style>
   :global(main:has(#archive-intro) .lang-status),:global(body:has(#archive-intro) .lang-filter) {display:none}
+  .tools {display:flex;align-items:end;gap:.8rem;flex-wrap:wrap}
+  .tools div {flex:1 1 16rem;min-width:0}
+  .tools div:first-child {flex-grow:2}
+  .tools input,.tools select,.tools button {min-height:48px;width:100%;max-width:100%}
+  .tools button {width:auto}
   label {display:block;font-weight:600;margin-bottom:.4rem}
   #archive-intro {margin-bottom:1rem}
   #archive-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:.7rem}

@@ -116,6 +116,17 @@
     var languageValue = language && 'value' in language ? language.value : '';
     var archive = document.getElementById('archive-link');
     if (archive) {
+      if (!archive.titles) {
+        archive.titles = JSON.parse(archive.dataset.index).flatMap(function (group) {
+          return group[1].map(function (title) { return (group[0] + ' ' + title).toLowerCase(); });
+        });
+      }
+      var hits = archive.titles.filter(function (title) {
+        return tokens.every(function (word) { return title.includes(word); });
+      }).length;
+      archive.textContent = !tokens.length ? 'Browse ' + hits + ' additional recordings on YouTube →' :
+        hits ? hits + (hits === 1 ? ' recording matches' : ' recordings match') + ' your keywords in the teaching archive →' :
+        'No archive matches for these keywords · Edit archive search →';
       var target = new URL(archive.href);
       if (raw) target.searchParams.set('q', raw);
       else target.searchParams.delete('q');

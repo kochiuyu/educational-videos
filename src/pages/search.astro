@@ -1,4 +1,5 @@
 ---
+import archive from '../../catalog/channel-links.json';
 import ChannelLessons from '../components/ChannelLessons.astro';
 import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -132,7 +133,10 @@ const modules = statModuleIds();
     </div>
   </form>
 
-  <p><a id="archive-link" href={href('archive')}>Search the YouTube teaching archive too →</a></p>
+  <p class="archive-tip"><a id="archive-link" data-index={JSON.stringify(Object.entries(archive).map(([subject,entries])=>[subject,entries.map(([,title])=>title)]))} href={href('archive')}>Search the YouTube teaching archive too →</a></p>
+  <style>
+    .archive-tip {padding:.8rem 1rem;border-left:4px solid var(--link);background:var(--sheet);border-radius:.35rem}
+  </style>
   <ChannelLessons search />
   <p id="result-count" class="result-count" aria-live="polite">Showing all {videoCount} videos.</p>
   <p id="empty" hidden>No additional catalog recordings match these filters.</p>

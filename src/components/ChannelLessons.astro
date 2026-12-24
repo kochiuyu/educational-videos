@@ -6,6 +6,11 @@ const { search = false } = Astro.props;
 const labels = ['English','普通话','廣東話','English + 简体','English + 繁體'];
 // Public recordings from @ChiuYuKo, grouped by lesson. Keep the language order above.
 const lessons = [
+  ['LAE What-is 23','What is a payload?','','5drlljS5M6c','nfDPSvMMfGg','','9nEuPWA0hWo'],
+  ['Accounting · ACC-34','A useful prototype. An asset already?', 'wdxkXFQ-1Bw','4wxXWdy06Es','5Tb2FHrYWgo'],
+  ['Accounting · ACC-33','The sales target is met. Are the costs covered?', 'bOPeU92Ro0E','QstTJMP2eSE','wPyL3sq-bxA'],
+  ['Tea Shorts','Silk-stocking milk tea is named for a cotton strainer','0TkH-id2qhQ','SV1SILTCQKI','0Md6j5G7oFI'],
+  ['P1 Maths','Count carefully','lK6JiSWcJh4','5ZFIvJ2d51E','ohtHQPzM6bI'],
   ['P1 Maths','Days and months','TE6CrfQuRWQ','MgIX6kl51rs','JPDKIXTstAY'],
   ['P1 Maths','Count the hours','Q5BAgKN_0wQ','FpxtioJ8XYQ','pLJ5JC3JN40'],
   ['P1 Maths','Read the clock','FfgEyalEva0','MVLTC6jz1Co','6t_s5axXRIg'],
@@ -17,20 +22,20 @@ const lessons = [
 const archived = new Set(Object.values(archive).flat().map(([id])=>id));
 const known = new Set(videos.map(v => v.youtube_id));
 for (const [, , ...ids] of lessons) {
-  for (const id of ids) {
+  for (const id of ids.filter(Boolean)) {
     if (!archived.has(id) || known.has(id) || !/^[\w-]{11}$/.test(id)) throw Error('Duplicate or invalid channel recording: ' + id);
     known.add(id);
   }
 }
 ---
 <section class="section" id="channel" aria-labelledby="channel-title" hidden={search}>
-  <h2 id="channel-title">More lessons on YouTube</h2>
+  <h2 id="channel-title">Featured lessons on YouTube</h2>
   <p class="note">Choose a recording to watch on <a href="https://www.youtube.com/@ChiuYuKo/videos">@ChiuYuKo</a>. These lessons are separate from the catalog totals.</p>
   <ul class="channel-list">
     {lessons.map(([subject,title,...ids])=>(
       <li data-subject={subject}>
         <div><span class="eyebrow">{subject}</span><h3>{title}</h3></div>
-        <div class="choices">{ids.map((id,i)=><a href={'https://www.youtube.com/watch?v='+id} aria-label={title+' · '+labels[i]+' · YouTube'}>{labels[i]}</a>)}</div>
+        <div class="choices">{ids.map((id,i)=>id && <a href={'https://www.youtube.com/watch?v='+id} aria-label={title+' · '+labels[i]+' · YouTube'}>{labels[i]}</a>)}</div>
       </li>
     ))}
   </ul>
@@ -38,8 +43,10 @@ for (const [, , ...ids] of lessons) {
 </section>
 <style>
   #channel {scroll-margin-top:1rem}
-  .channel-list {padding:0;list-style:none;background:var(--sheet);border:1px solid var(--line)}
+  .channel-list {border-radius:1rem;overflow:hidden;padding:0;list-style:none;background:var(--sheet);border:1px solid var(--line)}
   .channel-list li:not([hidden]) {display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+  .channel-list li:last-child {border:0}
+  .channel-list li:hover {background:color-mix(in srgb,var(--link) 5%,var(--sheet))}
   h3 {margin:0;font-size:1.16rem}
   .choices {display:flex;gap:.4rem;flex-wrap:wrap}
   .choices a {display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);padding:.3rem .65rem;border-radius:.35rem;font-weight:600}
